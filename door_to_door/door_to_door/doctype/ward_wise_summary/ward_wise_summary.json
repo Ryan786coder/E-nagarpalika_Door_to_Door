@@ -1,0 +1,141 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-18 12:06:06.854771",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ward",
+  "ward_name",
+  "total_consumers",
+  "column_break_jpam",
+  "total_demand",
+  "collection_efficiency",
+  "current_demand",
+  "arrear_demand",
+  "section_break_hnth",
+  "total_collection",
+  "current_collection",
+  "arrear_collection",
+  "column_break_scrc",
+  "total_outstanding",
+  "current_outstanding",
+  "arrear_outstanding"
+ ],
+ "fields": [
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward",
+   "search_index": 1
+  },
+  {
+   "fieldname": "ward_name",
+   "fieldtype": "Data",
+   "label": "Ward Name"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_demand",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Demand",
+   "precision": "2"
+  },
+  {
+   "fieldname": "column_break_jpam",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "collection_efficiency",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "Collection Efficiency"
+  },
+  {
+   "fieldname": "section_break_hnth",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_collection",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Collection",
+   "precision": "2",
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "current_collection",
+   "fieldtype": "Currency",
+   "label": "Current Collection",
+   "precision": "2"
+  },
+  {
+   "default": "0",
+   "fieldname": "arrear_collection",
+   "fieldtype": "Currency",
+   "label": "Arrear Collection",
+   "precision": "2"
+  },
+  {
+   "fieldname": "column_break_scrc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_outstanding",
+   "fieldtype": "Currency",
+   "label": "Total Outstanding",
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "current_outstanding",
+   "fieldtype": "Currency",
+   "label": "Current Outstanding"
+  },
+  {
+   "default": "0",
+   "fieldname": "arrear_outstanding",
+   "fieldtype": "Currency",
+   "label": "Arrear Outstanding"
+  },
+  {
+   "default": "0",
+   "fieldname": "current_demand",
+   "fieldtype": "Currency",
+   "label": "Current Demand",
+   "precision": "2"
+  },
+  {
+   "default": "0",
+   "fieldname": "arrear_demand",
+   "fieldtype": "Currency",
+   "label": "Arrear Demand",
+   "precision": "2"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_consumers",
+   "fieldtype": "Int",
+   "label": "Total Consumers"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-02-20 15:49:02.704908",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Ward Wise Summary",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

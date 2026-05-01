@@ -1,0 +1,62 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{ulb}-{billing_period}",
+ "creation": "2024-10-08 19:49:11.631009",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "column_break_xyvt",
+  "billing_period",
+  "billing_type_description"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "column_break_xyvt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "billing_period",
+   "fieldtype": "Link",
+   "label": "Billing Period",
+   "options": "D2D Billing Period"
+  },
+  {
+   "fieldname": "billing_type_description",
+   "fieldtype": "Data",
+   "label": "Billing Type Description"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-11-05 18:50:40.643247",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Billing Period Mapping",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

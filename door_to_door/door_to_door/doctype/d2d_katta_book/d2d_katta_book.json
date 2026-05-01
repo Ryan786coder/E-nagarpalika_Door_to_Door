@@ -1,0 +1,99 @@
+{
+ "actions": [],
+ "autoname": "format:D2D-Katta-{ulb}-{katta_no}",
+ "creation": "2026-02-26 18:51:14.437680",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "ulb_name",
+  "column_break_enya",
+  "username",
+  "user_id",
+  "section_break_owrn",
+  "katta_no",
+  "receipt_count",
+  "total_amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "search_index": 1
+  },
+  {
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "label": "ULB Name"
+  },
+  {
+   "fieldname": "column_break_enya",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "username",
+   "fieldtype": "Data",
+   "label": "Username"
+  },
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "User ID",
+   "options": "User"
+  },
+  {
+   "fieldname": "section_break_owrn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "katta_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Katta No"
+  },
+  {
+   "default": "0",
+   "fieldname": "receipt_count",
+   "fieldtype": "Int",
+   "label": "Receipt Count"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Amount",
+   "precision": "2"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-26 19:25:47.778447",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Katta Book",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

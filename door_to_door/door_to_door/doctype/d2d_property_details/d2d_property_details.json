@@ -1,0 +1,218 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-18 12:10:29.589813",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "address_details_section",
+  "zone",
+  "column_break_tylg",
+  "ward",
+  "property_segment_section",
+  "usage_factor",
+  "column_break_atzk",
+  "property_type",
+  "column_break_whxg",
+  "area",
+  "owner_details_section",
+  "name1",
+  "column_break_xfgf",
+  "father_name",
+  "column_break_lvxr",
+  "age",
+  "area_details_section",
+  "rate",
+  "column_break_zpix",
+  "open_area",
+  "column_break_plmi",
+  "built_up_area"
+ ],
+ "fields": [
+  {
+   "fieldname": "address_details_section",
+   "fieldtype": "Section Break",
+   "label": "Address Details"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Zone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_tylg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ward",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property_segment_section",
+   "fieldtype": "Section Break",
+   "label": "Property Segment"
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Data",
+   "label": "Usage Factor",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_atzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Data",
+   "label": "Property Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_whxg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Data",
+   "label": "Area",
+   "reqd": 1
+  },
+  {
+   "fieldname": "owner_details_section",
+   "fieldtype": "Section Break",
+   "label": "Owner Details"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "column_break_xfgf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "father_name",
+   "fieldtype": "Data",
+   "label": "Father Name"
+  },
+  {
+   "fieldname": "column_break_lvxr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Data",
+   "label": "Age"
+  },
+  {
+   "fieldname": "area_details_section",
+   "fieldtype": "Section Break",
+   "label": "Area Details"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Data",
+   "label": "Rate"
+  },
+  {
+   "fieldname": "column_break_zpix",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "open_area",
+   "fieldtype": "Data",
+   "label": "Open Area"
+  },
+  {
+   "fieldname": "column_break_plmi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "built_up_area",
+   "fieldtype": "Data",
+   "label": "Built-up Area"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-09 18:47:02.767271",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Property Details",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D CMO",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

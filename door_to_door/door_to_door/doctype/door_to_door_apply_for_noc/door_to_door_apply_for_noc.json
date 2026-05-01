@@ -1,0 +1,327 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-08-27 13:21:02.824900",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "details_of_applicant_tab",
+  "ulb1",
+  "old_property_id_1",
+  "colony1",
+  "usage_factor",
+  "aadhar_number",
+  "column_break_nlmc",
+  "door_to_door_id",
+  "consumer_name",
+  "address1",
+  "email_id",
+  "column_break_cs7p",
+  "old_door_to_door_id_1",
+  "ward1",
+  "property_type",
+  "samagra_id_1",
+  "column_break_f2ec",
+  "property_id_1",
+  "zone1",
+  "connection_type",
+  "mobile_number_1",
+  "naming_series",
+  "dues_details_tab",
+  "dues_details_section",
+  "total_dues",
+  "column_break_yjia",
+  "column_break_jlnp",
+  "attachments_section",
+  "attach_recipts",
+  "column_break_5dfa",
+  "description",
+  "column_break_ihpr",
+  "column_break_jlnh",
+  "section_break_sqvq",
+  "t_and_c",
+  "status",
+  "amended_from",
+  "applied_by"
+ ],
+ "fields": [
+  {
+   "fieldname": "details_of_applicant_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details of Applicant"
+  },
+  {
+   "fieldname": "ulb1",
+   "fieldtype": "Data",
+   "label": "ULB Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward1",
+   "fieldtype": "Data",
+   "label": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "samagra_id_1",
+   "fieldtype": "Data",
+   "label": "Samagra ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_nlmc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "colony1",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_number_1",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cs7p",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_id_1",
+   "fieldtype": "Data",
+   "label": "Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_f2ec",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone1",
+   "fieldtype": "Data",
+   "label": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "aadhar_number",
+   "fieldtype": "Data",
+   "label": "Aadhar Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "dues_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dues Details"
+  },
+  {
+   "fieldname": "dues_details_section",
+   "fieldtype": "Section Break",
+   "label": "Dues Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_dues",
+   "fieldtype": "Float",
+   "label": "Total Dues",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jlnp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "attach_recipts",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "column_break_5dfa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description"
+  },
+  {
+   "fieldname": "section_break_sqvq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "t_and_c",
+   "fieldtype": "Check",
+   "label": "I agree to all the terms and conditions of e-Nagarpalika."
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Data",
+   "label": "Usage Factor",
+   "read_only": 1
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address1",
+   "fieldtype": "Data",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_door_to_door_id_1",
+   "fieldtype": "Data",
+   "label": "Old Door to Door ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Data",
+   "label": "Property Type",
+   "read_only": 1
+  },
+  {
+   "default": "ULB",
+   "fieldname": "applied_by",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Applied By",
+   "options": "\nULB\nCitizen\nLegacy Connection"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "label": "Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_property_id_1",
+   "fieldtype": "Data",
+   "label": "Old Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ihpr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jlnh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Door to Door Apply for NOC",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Data",
+   "label": "Door to Door ID",
+   "read_only": 1
+  },
+  {
+   "default": "D2D-NOC-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "naming_series",
+   "options": "D2D-NOC-"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Status",
+   "options": "In Progress\nPending\nApproved\nCompleted"
+  },
+  {
+   "fieldname": "column_break_yjia",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-11-09 19:22:46.710794",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Door to Door Apply for NOC",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,32 @@
+{
+ "content": null,
+ "creation": "2024-10-07 12:54:43.890636",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 5,
+ "modified": "2025-09-10 11:53:27.265146",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "d2d-track-search",
+ "owner": "Administrator",
+ "page_name": "d2d-track-search",
+ "roles": [
+  {
+   "role": "D2D CMO"
+  },
+  {
+   "role": "D2D HOD"
+  },
+  {
+   "role": "D2D Clerk"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "NOC Track Application"
+}

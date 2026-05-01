@@ -1,0 +1,69 @@
+<style>
+    .cash-total-section {
+  overflow-x: auto; /* Horizontal scrolling for wide tables */
+  overflow-y: auto; /* Vertical scrolling for tall tables */
+  max-height: 400px; /* Limit vertical height */
+  border: 1px solid #ddd; /* Optional: Add border for clarity */
+}
+
+.styled-table {
+  width: 100%; /* Table takes full width of container */
+  border-collapse: collapse; /* Merge adjacent table cells */
+  font-size: 14px; /* Adjust font size for better readability */
+  table-layout: auto; /* Ensure flexible column widths */
+}
+
+.styled-table thead tr {
+  background-color: #f4f4f4; /* Header background */
+  position: sticky; /* Keep headers sticky */
+  top: 0; /* Sticky headers remain at the top */
+  z-index: 2; /* Ensure headers are above table rows */
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 8px 12px; /* Add padding for readability */
+  text-align: left; /* Left-align text */
+  border: 1px solid #ddd; /* Add border between cells */
+  white-space: nowrap; /* Prevent text from wrapping */
+}
+
+.styled-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9; /* Alternate row colors for readability */
+}
+
+.styled-table tbody tr:hover {
+  background-color: #f1f1f1; /* Highlight row on hover */
+}
+
+</style>
+<div class="cash-total-section" style="overflow-x: auto; max-width: 100%;">
+    <table class="styled-table">
+      <thead>
+        <tr>
+          {% for i in table_data.columns %}
+            <th>{{ i }}</th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for i in table_data.data %}
+          <tr>
+            <td>{{ i.ulb }}</td>
+            <td>{{ i.zone }}</td>
+            <td>{{ i.ward }}</td>
+            <td>{{ i.colony }}</td>
+            <td>{{ i.receipt }}</td>
+            <td>{{ i.receipt_date }}</td>
+            <td>{{ i.amount }}</td>
+            <td>{{ i.d2did }}</td>
+            <td>{{ i.applicant_name_in_english }}</td>
+            <td>{{ i.address }}</td>
+            <td>{{ i.mobile_number }}</td>
+            <td>{{ i.ass_year }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  

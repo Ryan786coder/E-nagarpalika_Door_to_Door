@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2024-10-10 13:04:19.900859",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 3,
+ "modified": "2024-11-25 12:32:39.510231",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "d2d-demand-auto-gene",
+ "owner": "Administrator",
+ "page_name": "d2d-demand-auto-gene",
+ "roles": [
+  {
+   "role": "D2D Administrator"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "D2D Demand Auto Generation By D2D ID"
+}

@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-16 15:32:34.903880",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "consumer_id",
+  "old_id",
+  "name1",
+  "address",
+  "ward",
+  "zone",
+  "colony",
+  "mobile_no",
+  "marker_id",
+  "rate",
+  "area"
+ ],
+ "fields": [
+  {
+   "fieldname": "consumer_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Consumer ID"
+  },
+  {
+   "fieldname": "old_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Old ID"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Address"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Zone ",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Phone",
+   "in_list_view": 1,
+   "label": "Mobile No."
+  },
+  {
+   "fieldname": "marker_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Marker ID"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Rate"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Area"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-07-19 12:36:04.244530",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Update Consumer Detail List",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

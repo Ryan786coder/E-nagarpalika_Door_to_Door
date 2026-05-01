@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{ulb}-{usage_factor}",
+ "creation": "2024-09-20 11:00:35.622060",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "masters_section",
+  "ulb",
+  "bhavan_type",
+  "usage_factor",
+  "usage_factor_test",
+  "custom_title",
+  "column_break_wdok",
+  "is_bulk_property_type"
+ ],
+ "fields": [
+  {
+   "fieldname": "masters_section",
+   "fieldtype": "Section Break",
+   "label": "Masters"
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Usage Factor",
+   "search_index": 1
+  },
+  {
+   "fetch_from": "usage_factor.usage_factor_name",
+   "fieldname": "usage_factor_test",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Usage Factor Text",
+   "search_index": 1
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "bhavan_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Bhavan Type",
+   "options": "D2D Property Type"
+  },
+  {
+   "fieldname": "custom_title",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Custom Title"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_bulk_property_type",
+   "fieldtype": "Check",
+   "label": "Is Bulk Property Type"
+  },
+  {
+   "fieldname": "column_break_wdok",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-09 19:25:23.177310",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Usage Factor",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1
+  },
+  {
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "usage_factor_test,usage_factor",
+ "show_name_in_global_search": 1,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "usage_factor_test"
+}

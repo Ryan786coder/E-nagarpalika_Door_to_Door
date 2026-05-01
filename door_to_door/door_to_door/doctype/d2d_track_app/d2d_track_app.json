@@ -1,0 +1,355 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-07 14:21:25.904673",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "workflow_tab",
+  "workflow__attachment_section",
+  "application_number",
+  "column_break_rnrl",
+  "applied_by",
+  "column_break_xlfq",
+  "ulb_name",
+  "workflow_section",
+  "workflow_history_html",
+  "application_details_tab",
+  "ulb",
+  "section_break_iqkg",
+  "door_to_door_id",
+  "column_break_vwgw",
+  "old_door_to_door_id",
+  "section_break_zkgt",
+  "details_of_applicant",
+  "connection_addresss_section",
+  "column_break_catm",
+  "ward",
+  "postal_code",
+  "column_break_txty",
+  "zone",
+  "locality",
+  "column_break_rkpr",
+  "colony",
+  "city",
+  "column_break_ftlj",
+  "con_house_number",
+  "correspondence_address_section",
+  "column_break_naqj",
+  "track_ward",
+  "track_postal_code",
+  "column_break_oahd",
+  "track_zone",
+  "track_locality",
+  "column_break_syoe",
+  "track_colony",
+  "track_city",
+  "column_break_aagt",
+  "track_house_number",
+  "connection_details_section",
+  "property_type",
+  "connection_type",
+  "column_break_mwbd",
+  "usage_factor_qualityin_tonkg",
+  "rate_zone",
+  "column_break_zqhz",
+  "usage_factor",
+  "column_break_dirl",
+  "rate"
+ ],
+ "fields": [
+  {
+   "fieldname": "workflow__attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Workflow / Attachment"
+  },
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Data",
+   "label": "Application Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_rnrl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applied_by",
+   "fieldtype": "Read Only",
+   "label": "Applied By"
+  },
+  {
+   "fieldname": "column_break_xlfq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "workflow_section",
+   "fieldtype": "Section Break",
+   "label": "Workflow"
+  },
+  {
+   "fieldname": "workflow_tab",
+   "fieldtype": "Tab Break",
+   "label": "Workflow"
+  },
+  {
+   "fieldname": "application_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Application Details"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Read Only",
+   "label": "ULB"
+  },
+  {
+   "fieldname": "section_break_iqkg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Read Only",
+   "label": "Door to Door ID"
+  },
+  {
+   "fieldname": "column_break_vwgw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_zkgt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details_of_applicant",
+   "fieldtype": "Table",
+   "label": "Details of Applicant",
+   "options": "D2D Track List"
+  },
+  {
+   "fieldname": "connection_addresss_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Addresss"
+  },
+  {
+   "fieldname": "con_house_number",
+   "fieldtype": "Read Only",
+   "label": "House Number"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Read Only",
+   "label": "Property Type"
+  },
+  {
+   "fieldname": "locality",
+   "fieldtype": "Read Only",
+   "label": "Locality"
+  },
+  {
+   "fieldname": "column_break_catm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Read Only",
+   "label": "Ward"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Read Only",
+   "label": "City"
+  },
+  {
+   "fieldname": "column_break_txty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Read Only",
+   "label": "Zone"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Read Only",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "column_break_rkpr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Read Only",
+   "label": "Colony"
+  },
+  {
+   "fieldname": "correspondence_address_section",
+   "fieldtype": "Section Break",
+   "label": "Correspondence Address"
+  },
+  {
+   "fieldname": "track_house_number",
+   "fieldtype": "Read Only",
+   "label": "House Number"
+  },
+  {
+   "fieldname": "track_locality",
+   "fieldtype": "Read Only",
+   "label": "Locality"
+  },
+  {
+   "fieldname": "column_break_naqj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "track_ward",
+   "fieldtype": "Read Only",
+   "label": "Ward"
+  },
+  {
+   "fieldname": "track_city",
+   "fieldtype": "Read Only",
+   "label": "City"
+  },
+  {
+   "fieldname": "column_break_oahd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "track_zone",
+   "fieldtype": "Read Only",
+   "label": "Zone"
+  },
+  {
+   "fieldname": "track_postal_code",
+   "fieldtype": "Read Only",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "column_break_syoe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "track_colony",
+   "fieldtype": "Read Only",
+   "label": "Colony"
+  },
+  {
+   "fieldname": "connection_details_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Details"
+  },
+  {
+   "fieldname": "usage_factor_qualityin_tonkg",
+   "fieldtype": "Data",
+   "label": "Usage Factor Quantity(In ton/KG)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dirl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rate_zone",
+   "fieldtype": "Read Only",
+   "label": "Rate Zone"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_zqhz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Read Only",
+   "label": "Connection Type"
+  },
+  {
+   "fieldname": "column_break_mwbd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Read Only",
+   "label": "Usage Factor"
+  },
+  {
+   "fieldname": "old_door_to_door_id",
+   "fieldtype": "Read Only",
+   "label": "Old Doorto Door ID"
+  },
+  {
+   "fieldname": "workflow_history_html",
+   "fieldtype": "HTML",
+   "label": "Workflow History "
+  },
+  {
+   "fieldname": "ulb_name",
+   "fieldtype": "Read Only",
+   "label": "City / ULB Name"
+  },
+  {
+   "fieldname": "column_break_ftlj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_aagt",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-18 12:53:39.241037",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Track App",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

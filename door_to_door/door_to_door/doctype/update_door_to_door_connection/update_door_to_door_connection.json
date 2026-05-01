@@ -1,0 +1,652 @@
+{
+ "actions": [],
+ "autoname": "D2D-UC-.YYYY.-.#####",
+ "creation": "2025-08-18 18:13:54.077241",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "applicant_details_tab",
+  "ulb",
+  "column_break_zbsl",
+  "column_break_qsfk",
+  "d2d_id",
+  "column_break_ools",
+  "bulk_property_type",
+  "is_quantity_ulb",
+  "details_of_applicant_section",
+  "applicant_name_in_english",
+  "firm_name",
+  "email_id",
+  "column_break_qvva",
+  "applicant_relationship",
+  "property_owner_name",
+  "samagra_id",
+  "column_break_qyqt",
+  "fathershusband_name_in_english",
+  "alternate_number",
+  "aadhaar_number",
+  "column_break_clrr",
+  "mobile_number",
+  "old_door_to_door_id",
+  "column_break_cnjm",
+  "property_id",
+  "old_property_id",
+  "connection_address_tab",
+  "connection_address_section",
+  "house_number_in_english",
+  "localityin_english",
+  "full_address",
+  "column_break_fjkc",
+  "ward",
+  "city",
+  "column_break_hxjd",
+  "zone",
+  "postal_code",
+  "column_break_ejty",
+  "colony",
+  "other_colony",
+  "section_break_ktpn",
+  "is_correspondence_address_same_as_connection_address",
+  "correspondence_address_section",
+  "corresondence_house_no",
+  "corresondence_locality",
+  "correspondence_full_address",
+  "column_break_pukq",
+  "corresondence_ward",
+  "corresondence_city",
+  "column_break_zorj",
+  "corresondence_zone",
+  "corresondence_postal_code",
+  "column_break_nosj",
+  "corresondence_colony",
+  "connection_details_tab",
+  "property_type",
+  "property_type_name",
+  "calculation_based_on",
+  "column_break_dddu",
+  "usage_factor",
+  "usage_factor_text",
+  "rate_zone",
+  "rate_type",
+  "column_break_hxkc",
+  "start_date",
+  "connection_type",
+  "is_area_per_sq_ft",
+  "usage_factor_quantity_section",
+  "indore_or_quantity_rate_type",
+  "from_quantity",
+  "rate",
+  "uom",
+  "column_break_xnvx",
+  "quantity_rate_type",
+  "to_quantity",
+  "usage_factor_quantity",
+  "section_break_kwmp",
+  "multiple_household",
+  "column_break_jgvj",
+  "no_of_household",
+  "column_break_pjnk",
+  "attachment_tab",
+  "comment_section",
+  "remark",
+  "column_break_sngi",
+  "column_break_uqmn",
+  "attachment_section",
+  "attachment",
+  "column_break_vrpr"
+ ],
+ "fields": [
+  {
+   "fieldname": "applicant_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "Select City/ULB Name",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_zbsl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qsfk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ools",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "details_of_applicant_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Applicant"
+  },
+  {
+   "fieldname": "applicant_name_in_english",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Proprietor Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email Id"
+  },
+  {
+   "fieldname": "column_break_qvva",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_relationship",
+   "fieldtype": "Link",
+   "label": "Applicant Relationship",
+   "options": "Relation"
+  },
+  {
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "label": "Samagra Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qyqt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fathershusband_name_in_english",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Father Name"
+  },
+  {
+   "depends_on": "eval: doc.bulk_property_type == 1",
+   "fieldname": "aadhaar_number",
+   "fieldtype": "Data",
+   "label": "Aadhaar Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_clrr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile Number",
+   "options": "Phone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "old_door_to_door_id",
+   "fieldtype": "Data",
+   "label": "Old Door to Door Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cnjm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Property Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_property_id",
+   "fieldtype": "Data",
+   "label": "Old Property Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_address_tab",
+   "fieldtype": "Tab Break",
+   "label": "Connection Address"
+  },
+  {
+   "fieldname": "connection_address_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Address"
+  },
+  {
+   "fieldname": "house_number_in_english",
+   "fieldtype": "Data",
+   "label": "House Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "localityin_english",
+   "fieldtype": "Data",
+   "label": "Locality",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_fjkc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_hxjd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "column_break_ejty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "depends_on": "eval:doc.bulk_property_type==0",
+   "fieldname": "section_break_ktpn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_correspondence_address_same_as_connection_address",
+   "fieldtype": "Check",
+   "label": "Is Correspondence Address same as Connection Address"
+  },
+  {
+   "depends_on": "eval:doc.bulk_property_type==0",
+   "fieldname": "correspondence_address_section",
+   "fieldtype": "Section Break",
+   "label": "Correspondence Address"
+  },
+  {
+   "fieldname": "corresondence_house_no",
+   "fieldtype": "Data",
+   "label": "House Number",
+   "mandatory_depends_on": "eval:doc.bulk_property_type==0",
+   "read_only_depends_on": "eval:doc.is_correspondence_address_same_as_connection_address==1"
+  },
+  {
+   "fieldname": "corresondence_locality",
+   "fieldtype": "Data",
+   "label": "Locality",
+   "mandatory_depends_on": "eval:doc.bulk_property_type==0",
+   "read_only_depends_on": "eval:doc.is_correspondence_address_same_as_connection_address==1"
+  },
+  {
+   "fieldname": "column_break_pukq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "corresondence_ward",
+   "fieldtype": "Data",
+   "label": "Ward",
+   "mandatory_depends_on": "eval:doc.bulk_property_type==0",
+   "read_only_depends_on": "eval:doc.is_correspondence_address_same_as_connection_address==1"
+  },
+  {
+   "fieldname": "corresondence_city",
+   "fieldtype": "Data",
+   "label": "City",
+   "mandatory_depends_on": "eval:doc.bulk_property_type==0",
+   "read_only_depends_on": "eval:doc.is_correspondence_address_same_as_connection_address==1"
+  },
+  {
+   "fieldname": "column_break_zorj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "corresondence_zone",
+   "fieldtype": "Data",
+   "label": "Zone",
+   "mandatory_depends_on": "eval:doc.bulk_property_type==0",
+   "read_only_depends_on": "eval:doc.is_correspondence_address_same_as_connection_address==1"
+  },
+  {
+   "fieldname": "corresondence_postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code",
+   "mandatory_depends_on": "eval:doc.bulk_property_type==0",
+   "read_only_depends_on": "eval:doc.is_correspondence_address_same_as_connection_address==1"
+  },
+  {
+   "fieldname": "column_break_nosj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "corresondence_colony",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "read_only_depends_on": "eval:doc.is_correspondence_address_same_as_connection_address==1"
+  },
+  {
+   "fieldname": "attachment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "comment_section",
+   "fieldtype": "Section Break",
+   "label": "Comment"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_sngi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_uqmn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Attachment"
+  },
+  {
+   "description": "<div style=\"color: red; font-weight: bold;\">Supported Formats: .jpg, .png, .svg, .pdf | Max File Size: 10MB</div>",
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Attachment",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_vrpr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "d2d_id",
+   "fieldtype": "Data",
+   "label": "Door To Door ID",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.colony == \"Others\"",
+   "fieldname": "other_colony",
+   "fieldtype": "Data",
+   "label": "New Colony",
+   "mandatory_depends_on": "eval:doc.colony == \"Others\""
+  },
+  {
+   "fieldname": "connection_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Connection Details"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Link",
+   "label": "Property Type",
+   "options": "D2D Property Type"
+  },
+  {
+   "fetch_from": "property_type.connection_type_text",
+   "fieldname": "property_type_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Property Type Name"
+  },
+  {
+   "fieldname": "column_break_dddu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Link",
+   "label": "Usage Factor",
+   "options": "D2D Usage Factor"
+  },
+  {
+   "fetch_from": "usage_factor.usage_factor_test",
+   "fieldname": "usage_factor_text",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Usage Factor Text"
+  },
+  {
+   "fieldname": "column_break_hxkc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Connection Start Date",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "bulk_property_type",
+   "fieldtype": "Check",
+   "label": "Bulk Property Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "full_address",
+   "fieldtype": "Small Text",
+   "label": "Full Address"
+  },
+  {
+   "fieldname": "correspondence_full_address",
+   "fieldtype": "Small Text",
+   "label": "Full Address",
+   "read_only_depends_on": "eval:doc.is_correspondence_address_same_as_connection_address==1"
+  },
+  {
+   "fieldname": "calculation_based_on",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Calculation Based On",
+   "options": "\nFixed Rate\nQuantity"
+  },
+  {
+   "depends_on": "eval:!doc.is_quantity_ulb",
+   "fieldname": "rate_zone",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Rate Zone",
+   "options": "Rate Zone"
+  },
+  {
+   "fieldname": "rate_type",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Rate Type",
+   "options": "D2D Rate Type"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Connection Type"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_area_per_sq_ft",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Area per Sq Ft"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Read Only",
+   "label": "Rate",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.property_type==\"BUL-0152\"",
+   "fieldname": "usage_factor_quantity_section",
+   "fieldtype": "Section Break",
+   "label": "Usage Factor Quantity"
+  },
+  {
+   "fieldname": "indore_or_quantity_rate_type",
+   "fieldtype": "Link",
+   "label": "Indore Or Quantity Rate Type",
+   "mandatory_depends_on": "eval:doc.bulk_property_type",
+   "options": "Quantity Rate Type"
+  },
+  {
+   "fieldname": "to_quantity",
+   "fieldtype": "Data",
+   "label": "To Quantity",
+   "read_only": 1
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "UOM",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_xnvx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quantity_rate_type",
+   "fieldtype": "Data",
+   "label": "Rate Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "from_quantity",
+   "fieldtype": "Data",
+   "label": "From Quantity",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_factor_quantity",
+   "fieldtype": "Data",
+   "label": "Usage Factor Quantity(In/Ton/Area)",
+   "mandatory_depends_on": "eval:doc.bulk_property_type"
+  },
+  {
+   "fieldname": "section_break_kwmp",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "multiple_household",
+   "fieldtype": "Select",
+   "label": "Multiple Household",
+   "options": "\nYes\nNo",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jgvj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "no_of_household",
+   "fieldtype": "Int",
+   "label": "No. of Household",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pjnk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_quantity_ulb",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Quantity ULB",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval: doc.bulk_property_type == 1",
+   "fieldname": "firm_name",
+   "fieldtype": "Data",
+   "label": "Organization Name"
+  },
+  {
+   "depends_on": "eval: doc.bulk_property_type == 1",
+   "fieldname": "property_owner_name",
+   "fieldtype": "Data",
+   "label": "Property Owner Name"
+  },
+  {
+   "depends_on": "eval: doc.bulk_property_type == 1",
+   "fieldname": "alternate_number",
+   "fieldtype": "Data",
+   "label": "Alternate Number"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-10 14:31:48.795389",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Update Door To Door Connection",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Bulk User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

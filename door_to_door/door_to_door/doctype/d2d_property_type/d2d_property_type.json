@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{connection_type}-{ulb}",
+ "creation": "2024-09-20 11:48:36.973087",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "masters_section",
+  "ulb",
+  "connection_type",
+  "connection_type_text",
+  "disabled"
+ ],
+ "fields": [
+  {
+   "fieldname": "masters_section",
+   "fieldtype": "Section Break",
+   "label": "Masters"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Connection type"
+  },
+  {
+   "fieldname": "connection_type_text",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Connection Type Text"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "default": "0",
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-20 15:18:50.390893",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Property Type",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1
+  },
+  {
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "connection_type,ulb",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "connection_type_text"
+}

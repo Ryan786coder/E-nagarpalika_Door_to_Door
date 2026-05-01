@@ -1,0 +1,106 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "DE-D2D-.########",
+ "creation": "2024-10-30 09:54:12.418215",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "d2d_id",
+  "error",
+  "fiscal_year",
+  "month",
+  "demand_generated",
+  "remark"
+ ],
+ "fields": [
+  {
+   "fieldname": "d2d_id",
+   "fieldtype": "Data",
+   "label": "D2D ID"
+  },
+  {
+   "fieldname": "error",
+   "fieldtype": "Data",
+   "label": "Error"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "fieldtype": "Data",
+   "label": "Fiscal Year"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Int",
+   "label": "Month"
+  },
+  {
+   "default": "0",
+   "fieldname": "demand_generated",
+   "fieldtype": "Check",
+   "label": "Demand Generated"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Data",
+   "label": "ULB"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-25 16:31:06.297851",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Demand Error",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

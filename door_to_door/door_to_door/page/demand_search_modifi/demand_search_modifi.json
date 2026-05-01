@@ -1,0 +1,32 @@
+{
+ "content": null,
+ "creation": "2024-09-18 15:41:25.778101",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 6,
+ "modified": "2026-01-22 17:02:42.173352",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "demand-search-modifi",
+ "owner": "Administrator",
+ "page_name": "demand-search-modifi",
+ "roles": [
+  {
+   "role": "D2D HOD"
+  },
+  {
+   "role": "D2D CMO"
+  },
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "D2D Bulk User"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Demand Modification"
+}

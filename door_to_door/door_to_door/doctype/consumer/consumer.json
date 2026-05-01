@@ -1,0 +1,107 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-16 14:36:56.284564",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "consumer_id",
+  "old_id",
+  "name1",
+  "address",
+  "ward",
+  "zome",
+  "column_break_xceq",
+  "colony",
+  "mobile_no",
+  "market_id",
+  "rate",
+  "area"
+ ],
+ "fields": [
+  {
+   "fieldname": "consumer_id",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Consumer ID"
+  },
+  {
+   "fieldname": "old_id",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Old ID"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Address"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Ward"
+  },
+  {
+   "fieldname": "zome",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Zome"
+  },
+  {
+   "fieldname": "column_break_xceq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Colony"
+  },
+  {
+   "default": "+91-",
+   "fieldname": "mobile_no",
+   "fieldtype": "Phone",
+   "in_list_view": 1,
+   "label": "Mobile No"
+  },
+  {
+   "fieldname": "market_id",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Market Id"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Rate"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Area"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-07-16 15:23:02.310360",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Consumer",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

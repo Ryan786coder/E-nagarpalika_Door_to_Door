@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>D2D {{ payment_mode }} Collection Report</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 1cm;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 10pt;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+        .header img {
+            height: 60px;
+            margin-bottom: 5px;
+        }
+        .header h1 {
+            margin: 5px 0;
+            font-size: 16pt;
+        }
+        .header p {
+            margin: 3px 0;
+            font-size: 9pt;
+            color: #555;
+        }
+        .report-info {
+            margin-bottom: 15px;
+        }
+        .report-info table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .report-info td {
+            padding: 3px 0;
+        }
+        .report-info .label {
+            font-weight: bold;
+            width: 120px;
+        }
+        table.data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 9pt;
+            table-layout: fixed;
+            word-wrap: break-word;
+        }
+        table.data-table th {
+            background-color: #f2f2f2;
+            border: 1px solid #ddd;
+            padding: 5px;
+            text-align: left;
+        }
+        table.data-table td {
+            border: 1px solid #ddd;
+            padding: 5px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        table.data-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .text-right {
+            text-align: right;
+        }
+        .text-center {
+            text-align: center;
+        }
+        .footer {
+            margin-top: 20px;
+            text-align: right;
+            font-size: 8pt;
+            color: #777;
+            border-top: 1px solid #ddd;
+            padding-top: 5px;
+        }
+        /* Column width adjustments */
+        .col-receipt { width: 10%; }
+        .col-d2did { width: 10%; }
+        .col-date { width: 8%; }
+        .col-time { width: 7%; }
+        .col-tax { width: 12%; }
+        .col-amount { width: 8%; }
+        .col-ward { width: 10%; }
+        .col-collector { width: 12%; }
+        .col-bank { width: 10%; }
+        .col-ref { width: 10%; }
+        .col-holder { width: 10%; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        {% if logo_url %}
+        <img src="{{ logo_url }}" alt="ULB Logo">
+        {% endif %}
+        <h1>{{ ulb_name }} - D2D {{ payment_mode }} Collection Report</h1>
+        <p>Generated on {{ current_datetime }}</p>
+    </div>
+
+    <div class="report-info">
+        <table>
+            <tr>
+                <td class="label">Period:</td>
+                <td>{{ from_date }} to {{ to_date }}</td>
+            </tr>
+            <tr>
+                <td class="label">Collected By:</td>
+                <td>{{ user_name }}</td>
+            </tr>
+            <tr>
+                <td class="label">Total {{ payment_mode }} Receipts:</td>
+                <td>
+                    {% set count = namespace(value=0) %}
+                    {% for txn in transactions %}
+                        {% set count.value = count.value + 1 %}
+                    {% endfor %}
+                    {{ count.value }}
+                </td>
+            </tr>
+            <tr>
+                <td class="label">Total {{ payment_mode }} Amount:</td>
+                <td>
+                    {% set total = namespace(value=0) %}
+                    {% for txn in transactions %}
+                        {% set total.value = total.value + (txn.amount|float) %}
+                    {% endfor %}
+                    ₹{{ "%.2f"|format(total.value) }}
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th class="col-receipt">Receipt No</th>
+                <th class="col-d2did">D2D ID</th>
+                <th class="col-date">Date</th>
+                <th class="col-time">Time</th>
+                <th class="col-tax">Tax Name</th>
+                <th class="col-amount text-right">Amount</th>
+                <th class="col-ward">Ward</th>
+                <th class="col-collector">Collected By</th>
+                
+                {% if payment_mode == 'Cheque' %}
+                    <th class="col-bank">Bank Name</th>
+                    <th class="col-ref">Cheque No</th>
+                    <th class="col-holder">Account Holder</th>
+                {% elif payment_mode in ['POS', 'Online'] %}
+                    <th class="col-bank">Bank Name</th>
+                    <th class="col-ref">Transaction ID</th>
+                {% endif %}
+            </tr>
+        </thead>
+        <tbody>
+            {% for txn in transactions %}
+            <tr>
+                <td class="col-receipt">{{ txn.name or '' }}</td>
+                <td class="col-d2did">{{ txn.d2did or '' }}</td>
+                <td class="col-date">{{ txn.posting_date or '' }}</td>
+                <td class="col-time">{{ txn.creation or '' }}</td>
+                <td class="col-tax">{{ txn.tax_name or '' }}</td>
+                <td class="col-amount text-right">₹{{ "%.2f"|format(txn.amount|float) }}</td>
+                <td class="col-ward">{{ txn.ward_name or txn.ward or '' }}</td>
+                <td class="col-collector">{{ txn.owner_name or txn.owner or '' }}</td>
+                
+                {% if payment_mode == 'Cheque' %}
+                    <td class="col-bank">{{ txn.bank_name or '' }}</td>
+                    <td class="col-ref">{{ txn.cheque_number or '' }}</td>
+                    <td class="col-holder">{{ txn.account_holder_name or '' }}</td>
+                {% elif payment_mode == 'POS' %}
+                    <td class="col-bank">{{ txn.bank_name or '' }}</td>
+                    <td class="col-ref">{{ txn.transaction_id or '' }}</td>
+                {% elif payment_mode == 'Online' %}
+                    <td class="col-bank">{{ txn.bank_name or '' }}</td>
+                    <td class="col-ref">{{ txn.transaction_id or '' }}</td>
+                {% endif %}
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <div class="footer">
+        Report generated by {{ user_name }} on {{ current_datetime }}
+    </div>
+</body>
+</html>

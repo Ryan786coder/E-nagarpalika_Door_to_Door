@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:[ulb]",
+ "creation": "2024-12-30 15:11:35.546872",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "day_closed",
+  "column_break_dhcn",
+  "naming_series",
+  "section_break_ecgo",
+  "weekly_day",
+  "section_break_neuz",
+  "special_days"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "columns": 3,
+   "fieldname": "weekly_day",
+   "fieldtype": "Table",
+   "label": "Weekly Day",
+   "options": "Weekly Day Close"
+  },
+  {
+   "columns": 3,
+   "fieldname": "special_days",
+   "fieldtype": "Table",
+   "label": "Special Days",
+   "options": "Special Day Close"
+  },
+  {
+   "fieldname": "column_break_dhcn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "DC-"
+  },
+  {
+   "fieldname": "section_break_ecgo",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_neuz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "day_closed",
+   "fieldtype": "Check",
+   "label": "Day Closed",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-12-30 19:06:40.583981",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Day settings",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

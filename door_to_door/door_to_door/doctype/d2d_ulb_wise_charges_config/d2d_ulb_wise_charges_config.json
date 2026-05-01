@@ -1,0 +1,147 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:ulb",
+ "creation": "2024-09-23 17:08:27.277983",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "enable_katta_posting",
+  "katta_date_as_posting_date",
+  "column_break_pcdg",
+  "billing_period",
+  "enable_bulk_property_type",
+  "section_break_uqyt",
+  "table_ulvu",
+  "section_break_hcch",
+  "naming_series",
+  "cheque_penalty_config_tab",
+  "door_to_door_cheque_bounce_config"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_pcdg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Yearly",
+   "fieldname": "billing_period",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Billing Period",
+   "options": "\nMonthly\nYearly"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_bulk_property_type",
+   "fieldtype": "Check",
+   "label": "Enable Bulk Property Type"
+  },
+  {
+   "fieldname": "section_break_uqyt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "table_ulvu",
+   "fieldtype": "Table",
+   "options": "D2D ULB Charges Child"
+  },
+  {
+   "fieldname": "section_break_hcch",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "D2DCC-"
+  },
+  {
+   "fieldname": "cheque_penalty_config_tab",
+   "fieldtype": "Tab Break",
+   "label": "Cheque Penalty Config"
+  },
+  {
+   "fieldname": "door_to_door_cheque_bounce_config",
+   "fieldtype": "Table",
+   "label": "Door to Door Cheque Bounce Config",
+   "options": "Door to Door Cheque Bounce Config"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_katta_posting",
+   "fieldtype": "Check",
+   "label": "Enable Katta Posting"
+  },
+  {
+   "default": "0",
+   "fieldname": "katta_date_as_posting_date",
+   "fieldtype": "Check",
+   "label": "Set Katta date as Posting date"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-16 19:15:57.415184",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Ulb wise charges config",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Creator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

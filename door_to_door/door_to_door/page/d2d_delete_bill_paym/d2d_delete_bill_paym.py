@@ -1,0 +1,36 @@
+import frappe
+import json
+
+@frappe.whitelist()
+def get_d2d_connections(filters):
+    filters = json.loads(filters)
+    
+    query_filters = {"freeze_connection": 0}  
+    
+    if filters.get('door_to_door_id'):
+        query_filters['name'] = filters['door_to_door_id'] 
+    if filters.get('receipt_number'):
+        query_filters['receipt_number'] = filters['receipt_number']
+    if filters.get('mobile_number'):
+        query_filters['mobile_number'] = filters['mobile_number']
+    connections = frappe.get_all('D2D Connection', fields=['*'], filters=query_filters)
+    for connection in connections:
+        if connection.get('colony'):
+            connection['colony'] = frappe.db.get_value('Colony', {'name': connection['colony']}, 'colony')
+        if connection.get('ward'):
+            connection['ward_name'] = frappe.db.get_value('Ward', {'ward': connection['ward']}, 'ward_name')
+        if connection.get('zone'):
+            connection['zone_name'] = frappe.db.get_value('Zone', {'zone': connection['zone']}, 'zone_name')
+        if connection.get('property_type'):
+            connection['property_type'] = frappe.db.get_value('D2D Property Type', {'name': connection['property_type']}, 'connection_type')
+        if connection.get('usage_factor'):
+            connection['usage_factor'] = frappe.db.get_value('D2D Usage Factor', {'name': connection['usage_factor']}, 'usage_factor_test')
+        address = ', '.join(filter(None, [
+            connection.get('house_number_in_english', None), 
+            connection.get('colony', None),
+            connection.get('ward_name', None),
+            connection.get('city', None),
+            connection.get('postal_code', None)
+        ]))
+        connection['address'] = address if address else None
+    return {'data': connections}

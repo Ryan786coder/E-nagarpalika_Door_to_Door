@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2024-10-24 13:34:56.553867",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-11-21 17:04:16.151184",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "penalty_reverse",
+ "owner": "Administrator",
+ "page_name": "penalty_reverse",
+ "roles": [
+  {
+   "role": "D2D CMO"
+  },
+  {
+   "role": "D2D HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Penalty Reverse"
+}

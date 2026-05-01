@@ -1,0 +1,510 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "AI-NOC.{ulb}.-.######",
+ "creation": "2024-08-27 18:04:07.158136",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "application_detail_tab",
+  "application_detail_section",
+  "application_no",
+  "column_break_atwc",
+  "status",
+  "section_break_ljmn",
+  "ulb",
+  "old_property_id",
+  "colony1",
+  "adhaar_number",
+  "mobile_num1",
+  "column_break_jjzl",
+  "d2d_connection_id",
+  "consumer_name",
+  "property_type",
+  "samagra_id",
+  "column_break_wnzd",
+  "property_id",
+  "ward1",
+  "connection_type",
+  "email_id",
+  "column_break_cjuh",
+  "old_door_to_door_id",
+  "zone1",
+  "usage_factor",
+  "bill_dues_section",
+  "total_dues",
+  "workflow__attachment_tab",
+  "application_number",
+  "column_break_eskv",
+  "applied_by",
+  "column_break_oysi",
+  "city_ulb",
+  "workflow_section",
+  "workflow_history_html",
+  "check_action_item",
+  "section_break_tldr",
+  "doc_verifed",
+  "attachment",
+  "remark",
+  "section_break_htpb",
+  "attach",
+  "action_tab",
+  "section_break_mysi",
+  "app_numb1",
+  "column_break_ipqg",
+  "applied_by01",
+  "column_break_hxsd",
+  "city_ulb1",
+  "section_break_cill",
+  "column_break_jhzj",
+  "column_break_blwr",
+  "column_break_gwhp",
+  "column_break_tmss",
+  "column_break_bctk",
+  "certificate_preview",
+  "column_break_vepr",
+  "certificate_e_sign",
+  "comment_section",
+  "remarks",
+  "column_break_sywt",
+  "attachment_section",
+  "attach_lize",
+  "column_break_racs",
+  "section_break_puqg",
+  "column_break_udcm",
+  "column_break_owfp",
+  "action_html_buttons"
+ ],
+ "fields": [
+  {
+   "fieldname": "application_detail_tab",
+   "fieldtype": "Tab Break",
+   "label": "Application Detail"
+  },
+  {
+   "fieldname": "section_break_ljmn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "old_property_id",
+   "fieldtype": "Data",
+   "label": "Old Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "colony1",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "adhaar_number",
+   "fieldtype": "Data",
+   "label": "Adhaar Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_num1",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jjzl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "d2d_connection_id",
+   "fieldtype": "Data",
+   "label": "D2D Connection ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Data",
+   "label": "Property Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "label": "Samagra ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wnzd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "label": "Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward1",
+   "fieldtype": "Data",
+   "label": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "label": "Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Application Detail"
+  },
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Data",
+   "label": "Application Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_atwc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "application_no",
+   "fieldtype": "HTML",
+   "label": "Application No",
+   "options": "<label>Application No:</label> <b>{{ doc.application_number }}</b>\n"
+  },
+  {
+   "fieldname": "bill_dues_section",
+   "fieldtype": "Section Break",
+   "label": "Bill Dues"
+  },
+  {
+   "fieldname": "total_dues",
+   "fieldtype": "Read Only",
+   "label": "Total Dues"
+  },
+  {
+   "fieldname": "workflow__attachment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Workflow / Attachment"
+  },
+  {
+   "fieldname": "column_break_eskv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_oysi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "workflow_section",
+   "fieldtype": "Section Break",
+   "label": "WorkFlow",
+   "options": "<style>\n    .workflow-label {\n        color: blue !important;\n        font-weight: bold; /* Optional: Makes the text bold */\n    }\n</style>\n<div class=\"workflow-label\">Workflow</div>\n"
+  },
+  {
+   "fieldname": "action_tab",
+   "fieldtype": "Tab Break",
+   "label": "Action"
+  },
+  {
+   "fieldname": "comment_section",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Comment"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_sywt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Supported Formats: .jpg, .png, .svg, .pdf | Max File Size: 10MB",
+   "fieldname": "attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "attach_lize",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "column_break_racs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_puqg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_udcm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_owfp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_html_buttons",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "zone1",
+   "fieldtype": "Data",
+   "label": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_door_to_door_id",
+   "fieldtype": "Data",
+   "label": "Old Door To Door ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Data",
+   "label": "Usage Factor",
+   "read_only": 1
+  },
+  {
+   "fieldname": "city_ulb",
+   "fieldtype": "Data",
+   "label": "City/ ULB Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_tldr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "doc_verifed",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "doc verifed"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "label": "Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_mysi",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "app_numb1",
+   "fieldtype": "Data",
+   "label": "Application Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ipqg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applied_by01",
+   "fieldtype": "Data",
+   "label": "Applied By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hxsd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "city_ulb1",
+   "fieldtype": "Data",
+   "label": "City/ ULB Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "applied_by",
+   "fieldtype": "Data",
+   "label": "Applied By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cjuh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "workflow_history_html",
+   "fieldtype": "HTML",
+   "label": "Workflow History "
+  },
+  {
+   "fieldname": "section_break_htpb",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "attach",
+   "fieldtype": "Table",
+   "label": "Application Attachement",
+   "options": "D2D Workflow Attachment"
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "attachment"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "remark"
+  },
+  {
+   "default": "0",
+   "fieldname": "check_action_item",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Updated via action item",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_cill",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_jhzj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_blwr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gwhp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bctk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.status == \"Completed\"",
+   "fieldname": "certificate_preview",
+   "fieldtype": "Button",
+   "label": "Certificate Without Sign"
+  },
+  {
+   "fieldname": "column_break_vepr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.status == \"Completed\"",
+   "fieldname": "certificate_e_sign",
+   "fieldtype": "Button",
+   "label": "E-Sign"
+  },
+  {
+   "fieldname": "column_break_tmss",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Data",
+   "label": "ULB",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-25 18:07:18.845465",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Action item",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Accountant",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-09 13:55:57.680721",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "year",
+  "door_to_door_id",
+  "demand_id",
+  "column_break_lads",
+  "type",
+  "amount",
+  "is_paid"
+ ],
+ "fields": [
+  {
+   "fieldname": "year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Year",
+   "options": "Fiscal Year",
+   "read_only": 1
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Door To Door ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "demand_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Demand ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lads",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "FEES\nPENALTY",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_paid",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Paid",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-09 14:00:39.224294",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Delete Demand Modification Yearly",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

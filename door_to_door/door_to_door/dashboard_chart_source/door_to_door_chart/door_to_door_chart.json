@@ -1,0 +1,13 @@
+{
+ "creation": "2024-12-12 09:55:53.073542",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart Source",
+ "idx": 0,
+ "modified": "2024-12-12 09:55:53.073542",
+ "modified_by": "Administrator",
+ "module": "door_to_door",
+ "name": "Door to Door Chart",
+ "owner": "Administrator",
+ "source_name": "Door to Door Chart",
+ "timeseries": 0
+}

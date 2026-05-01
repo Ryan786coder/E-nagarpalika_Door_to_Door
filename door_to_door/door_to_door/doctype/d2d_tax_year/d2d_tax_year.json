@@ -1,0 +1,70 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-16 14:25:54.555858",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "seq",
+  "sdate",
+  "yeartext",
+  "column_break_ufwp",
+  "edesc",
+  "edate"
+ ],
+ "fields": [
+  {
+   "fieldname": "seq",
+   "fieldtype": "Int",
+   "label": "SEQ"
+  },
+  {
+   "fieldname": "column_break_ufwp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "edesc",
+   "fieldtype": "Data",
+   "label": "EDESC"
+  },
+  {
+   "fieldname": "sdate",
+   "fieldtype": "Date",
+   "label": "SDATE"
+  },
+  {
+   "fieldname": "yeartext",
+   "fieldtype": "Date",
+   "label": "YEARTEXT"
+  },
+  {
+   "fieldname": "edate",
+   "fieldtype": "Date",
+   "label": "EDATE"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-16 14:32:22.761995",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Tax Year",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

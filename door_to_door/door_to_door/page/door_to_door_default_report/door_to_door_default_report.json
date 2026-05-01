@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2025-09-09 18:02:20.636251",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-01-29 12:51:09.053282",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "door-to-door-default-report",
+ "owner": "Administrator",
+ "page_name": "door-to-door-default-report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "D2D CMO"
+  },
+  {
+   "role": "D2D Bulk User"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Door To Door Defaulter Report"
+}

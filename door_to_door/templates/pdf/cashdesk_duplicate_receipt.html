@@ -1,0 +1,275 @@
+<style type="text/css">
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    .header-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 0;
+        margin-bottom: 10px;
+        position: relative;
+    }
+
+    .logo-container {
+        position: absolute;
+        left: 0;
+        top: 0%;
+        transform: translateY(-50%);
+        width: 60px;
+    }
+
+    .logo-container img {
+        max-width: 60px;
+        height: auto;
+       
+    }
+
+    .header-text {
+        text-align: center;
+    }
+
+    .receipt-title {
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 2px;
+    }
+
+    .receipt-subtitle {
+        font-size: 13px;
+        font-weight: bold;
+    }
+
+    .receipt-meta {
+        font-size: 10px;
+        color: #555;
+        text-align: right;
+        margin: 5px 0;
+    }
+
+    .receipt-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 10px;
+        margin-bottom: 15px;
+    }
+
+    .receipt-table td {
+        border: 1px solid #333;
+        padding: 4px 6px;
+        vertical-align: top;
+    }
+
+    .address-cell {
+        white-space: pre-wrap;
+    }
+
+    .signatures {
+        width: 100%;
+        margin-top: 15px;
+        font-size: 10px;
+    }
+
+    .signatures td {
+        border: none;
+        padding-top: 20px;
+    }
+
+    .signature-line {
+        display: inline-block;
+        width: 80%;
+        border-bottom: 1px dotted #333;
+    }
+
+    .note {
+        color: red;
+        font-weight: bold;
+        font-size: 11px;
+        padding-top: 10px;
+    }
+
+    .copy-separator {
+        text-align: center;
+        font-size: 11px;
+        margin: 20px 0;
+        border-top: 1px dashed #666;
+        padding-top: 10px;
+    }
+    
+    .duplicate-heading {
+        color: red;
+        font-weight: bold;
+        text-align: center;
+        font-size: 14px;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+    }
+</style>
+{% set total_due = (context.total_arrear_balance|float or 0) + (context.total_balance_fees|float or 0) %}
+{% set remaining_to_pay =  total_due - (context.total_payable|float or 0)  %}
+
+{% if context.is_citizen %}
+    {% set copies = [_("Customer Copy")] %}
+{% else %}
+    {% set copies = [_("Customer Copy"), _("Office Copy")] %}
+{% endif %}
+
+{% for copy in copies %}
+
+<div class="d2d-watermark-container">
+    <div class="d2d-watermark-overlay">
+
+        {% if context.duplicate and loop.first %}
+        <div class="duplicate-heading">{{ _("Duplicate Receipt") }}</div>
+        {% endif %}
+
+        <!-- Header -->
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="{{ context.logo_url }}" alt="Logo">
+            </div>
+            <div class="header-text">
+                <div class="receipt-title">{{ _("Garbage Charges / SWM Receipt") }}</div>
+                <div class="receipt-subtitle">{{ _(context.ulb_name) }}</div>
+            </div>
+            
+                    <div class="receipt-meta">{{ copy }}</div>
+                    <div class="receipt-meta">{{ _("Date") }}: {{ context.current_date }}</div>
+        </div>
+
+        <!-- Receipt Table -->
+        <table class="receipt-table">
+            <tr>
+                <td><strong>{{ _("Receipt No.") }}</strong></td>
+                <td>{{ context.receipt_no }}</td>
+                <td><strong>{{ _("Connection Number", context="D2DReceiptLabel") }}</strong></td>
+                <td>{{ context.d2d_id }}</td>
+            </tr>
+            {% if context.katta_no %}
+            <tr>
+                <td><strong>{{ _("Katta No.") }}</strong></td>
+                <td>{{ context.katta_no }}</td>
+               
+                <td><strong>{{ _("Katta Receipt Date") }}</strong></td>
+                <td>{{ context.katta_receipt_date }}</td>
+            </tr>
+            <tr>
+                <td><strong>{{ _("Katta Receipt No.") }}</strong></td>
+                <td>{{ context.katta_receipt }}</td>
+                <td><strong>{{ _("Katta Collection User") }}</strong></td>
+                <td>{{ context.katta_collection_user }}</td>
+            </tr>
+            {% endif %}
+            <tr>
+                <td><strong>{{ _("Property ID") }}</strong></td>
+                <td>{{ context.property_id }}</td>
+                <td><strong>{{ _("Bhavan Type") }}</strong></td>
+                <td>{{ context.prop_type }}</td>
+            </tr>
+            <tr>
+                <td><strong>{{ _("Proprietor Name") if context.bulk_property_type else _("Name") }}</strong></td>
+                <td colspan="3">
+                    {% if context.firm_name and context.bulk_property_type == 0 %}
+                        {{ context.firm_name }} C/O {{ context.owner_name }}
+                    {% else %}
+                        {{ context.owner_name }}
+                    {% endif %}
+                </td>
+            </tr>
+            <tr>
+                <td><strong>{{ _("Old Connection ID") }}</strong></td>
+                <td>{{ context.d2d_oldid }}</td>
+                <td><strong>{{ _("Zone/Ward") }}</strong></td>
+                <td>{{ context.zone }} / {{ context.ward }}</td>
+            </tr>
+            <tr>
+                <td><strong>{{ _("Address") }}</strong></td>
+                <td colspan="3" class="address-cell">{{ context.address }}</td>
+            </tr>
+            <tr>
+                <td><strong>{{ _("Mobile") }}</strong></td>
+                <td>{{ context.mobile_number }}</td>
+                <td><strong>{{ _("Email") }}</strong></td>
+                <td>{{ context.email_id }}</td>
+            </tr>
+            <tr>
+                <td><strong>{{ _("Fees") }}</strong></td>
+                <td>{{ context.total_balance_fees}}</td>
+                <td><strong>{{ _("Arrears") }}</strong></td>
+                <td>{{ context.total_arrear_balance }}</td>
+            </tr>
+            <tr>
+                <td><strong>{{ _("Advance") }}</strong></td>
+                <td>{{ "%.2f"|format(context.total_advance_credit|float) }}</td>
+                <td><strong>{{ _("Total (Fees + Arrears)") }}</strong></td>
+                <td>{{ "%.2f"|format(total_due) }}</td>
+            </tr>
+            <tr>
+                <td><strong>{{ _("Total Paid") }}</strong></td>
+                <td>{{ context.total_payable }}</td>
+                <td><strong>{{ _("Payment Type") }}</strong></td>
+                <td>{{ context.payment_type }}</td>
+            </tr>
+            <tr>
+                <td><strong>{{ _("Remaining Amount To Be Paid") }}</strong></td>
+                <td>{{ "%.2f"|format(remaining_to_pay if remaining_to_pay >= 0 else 0) }}</td>
+                <td><strong>{{ _("User ID") }}</strong></td>
+                <td>{{ context.user_id }}</td>
+            </tr>
+         {% if context.bulk_property_type %}
+        <tr>
+            <td><strong>{{ _("Organization Name") }}</strong></td>
+            <td>{{ context.firm_name or _('N/A') }}</td>
+            <td><strong>{{ _("Property Owner Name") }}</strong></td>
+            <td>{{ context.property_owner_name or _('N/A') }}</td>
+        </tr>
+        <tr>
+            <td><strong>{{ _("Usage Factor") }}</strong></td>
+            <td>{{ context.usage_factor or _('N/A') }}</td>
+            <td><strong>{{ _("Alternate Mobile No.") }}</strong></td>
+            <td>{{ context.alternate_mobile or _('N/A') }}</td>
+        </tr>
+        {% endif %}
+
+        <tr>
+            <td><strong>{{ _("Posting Date") }}</strong></td>
+            <td>{{ context.posting_date or _('N/A') }}</td>
+            <td><strong>{{ _("Bulk Connection") }}</strong></td>
+            <td>{{ _("Yes") if context.bulk_property_type else _("No") }}</td>
+        </tr>
+
+            <tr>
+                <td><strong>{{ _("Remark") }}</strong></td>
+                <td colspan="3">{{ context.remark }}</td>
+            </tr>
+        </table>
+
+        <table class="signatures">
+            <tr>
+                <td><strong>{{ _("Cashier Signature") }}:</strong> <span class="signature-line"></span></td>
+                <td style="text-align: right;"><strong>{{ _("Depositor Signature") }}:</strong> <span class="signature-line"></span></td>
+            </tr>
+            {% if context.payment_type == "Cheque" %}
+            <tr>
+                <td colspan="2" class="note">
+                    {{ _("Note :- Payment receipt applicable after approval of cheque") }}
+                </td>
+            </tr>
+            {% endif %}
+        </table>
+    </div>
+</div>
+
+{% if not context.bulk_property_type %}
+{% if not loop.last %}
+<div class="copy-separator">
+    {{ _("--- Cut Here ---") }}
+</div>
+
+{% endif %}
+{%else %}
+<div style="margin-top: 10px;"></div>
+{% endif %}
+
+{% endfor %}

@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2024-11-05 18:58:33.954381",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-11-05 19:37:18.683251",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "under-developments",
+ "owner": "Administrator",
+ "page_name": "under-developments",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Under Development"
+}

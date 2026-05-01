@@ -1,0 +1,150 @@
+<style>
+    .certificate {
+    max-width: 100%;
+    max-height:100%;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #000;
+    font-size:12;
+}
+.certificate-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.certificate-header h1 {
+    font-size: 1.5em;
+    margin: 0;
+}
+.certificate-header .date {
+    text-align: right;
+    font-size: 1em;
+    margin-top: 5px;
+}
+.certificate-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 1.3em;
+    text-decoration: underline;
+}
+.certificate-content {
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+.certificate-content strong {
+    font-weight: bold;
+}
+.highlight {
+    font-weight: bold;
+    color: #201b1b; /* Highlight text in red */
+}
+.footer {
+    margin-top: 20px;
+    font-size: 0.9em;
+    text-align: center;
+    color: #0e0d0d
+}
+.watermark-container {
+    position: relative;
+    background-image: url('/files/logo.png'); /* Adjust the path as needed */
+    background-size: 510px;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 1;
+    z-index: 1;
+}
+
+.watermark-overlay {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+    padding: 10px;
+}
+
+
+</style>
+
+
+<div class="watermark-container">
+    <div class="watermark-overlay">
+        
+  <div class="certificate" style="border: 2px solid black; padding: 20px; border-radius: 10px; margin: 20px;">
+    <div class="certificate-header">
+    <br>
+    <h1><strong>{{ template_data.main_data.ulb_name or "" }}</strong></h1><br><br>
+
+    <div style="display: flex; justify-content: space-between; align-items: center; margin: 0 10px;">
+        <table style="width: 100%; margin-bottom: 10px; font-size: 13px;">
+            <tr>
+                <td style="text-align: left;">
+                    <strong>{{ _("Certificate No.") }}</strong> {{ template_data.main_data.certificate_no or "" }}
+                </td>
+                <td style="text-align: right;">
+                    <strong>{{ _("Date:") }}</strong> {{ frappe.utils.formatdate(frappe.utils.today(), "dd.MM.yyyy") }}
+                </td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+<div class="certificate-title">
+    <strong>{{ _("No Dues Certificate") }}</strong>
+</div>
+
+<div class="certificate-content">
+    <p>
+        This certifies that  
+        <strong>{{ template_data.main_data.consumer_name or "" }}</strong> 
+        is registered on the <strong>e-nagar palika</strong> portal with the address 
+        <span class="highlight">
+            {{ _("Zone-") }}{{ template_data.main_data.zone or "" }}, 
+            {{ _("Ward-") }} {{ template_data.main_data.ward or "" }}, 
+            {{ _("H/No.") }} {{ template_data.main_data.house_no_english or "" }}, 
+            {{ _("Locality") }} {{ template_data.main_data.localityin_english or "" }}, 
+            {{ _("Colony-") }} {{ template_data.main_data.colony or "" }}, 
+            {{ _("City-") }} {{ template_data.main_data.city or "" }}, 
+            {{ _("Pincode-") }} {{ template_data.main_data.postal_code or "" }}
+        </span>
+    </p>
+
+    <p>
+        Door To Door Connection ID 
+        <strong>{{ template_data.main_data.d2d_id or "" }}</strong> 
+        with the following Usage Details:
+    </p>
+
+    <ul>
+        <li><strong>Connection Type:</strong> {{ template_data.main_data.property_type or "" }}</li>
+        <li><strong>Rate Zone:</strong> {{ template_data.main_data.rate_zone or "" }}</li>
+        <li><strong>Usage factor:</strong> {{ template_data.main_data.usage_factor or "" }}</li>
+        <li><strong>Rate Type:</strong> {{ template_data.main_data.rate_type or "" }}</li>
+    </ul>
+
+    <p>There are no pending charges or other dues registered for the said consumer on the <strong>e-nagar palika</strong> portal.</p><br>
+
+    <p style="text-align: center;">This No Dues Certificate is issued in accordance with the applicant’s request.</p>
+</div>
+
+<br><br>
+
+<div class="footer">
+    <p style="text-align: right; font-size: 15px; margin-right: 100px; margin-top: 150px;">
+        {{ _("E-sign") }}
+    </p>
+    <p style="text-align:right;font-size:15px; margin-right:10px;">
+        {{ _('Door To Door Revenue Officer') }}
+    </p>
+    <p style="text-align:right;font-size:15px; margin-right:20px;">
+        {{ template_data.main_data.ulb_name or "" }}
+    </p>
+</div>
+
+<br><br><br><br>
+
+<p style="text-align:center; font-size: 13px;">
+    <b>Note: {{ _('this is a system generated receipt/certificate and does not need a signature...') }}</b>
+</p>
+
+</div>
+
+</div>
+</div>

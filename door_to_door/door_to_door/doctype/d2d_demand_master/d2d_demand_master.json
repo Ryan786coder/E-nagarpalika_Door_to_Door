@@ -1,0 +1,360 @@
+{
+ "actions": [],
+ "autoname": "DDM-.ulb.-.YY.-.########",
+ "creation": "2024-09-24 13:21:02.168612",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "add_deamnd_section",
+  "system_generated",
+  "d2did",
+  "ass_year",
+  "zmonth",
+  "due_date",
+  "status",
+  "ref_no",
+  "reference_document_type",
+  "column_break_fsuu",
+  "demand_generation_method",
+  "oldid",
+  "ulb",
+  "zone",
+  "ward",
+  "bill_year",
+  "posting_date",
+  "remark",
+  "docnumber",
+  "fees_section_section",
+  "fees_type",
+  "column_break_ekoh",
+  "amount",
+  "clearing_section_section",
+  "clearing_date",
+  "transaction_id",
+  "column_break_gbzi",
+  "clearing_time",
+  "reason",
+  "clear",
+  "delete_demand_section",
+  "document_reversed",
+  "reversed_by",
+  "reversed_remark",
+  "delete_demand",
+  "column_break_smar",
+  "reversed_date",
+  "reversed_time"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "label": "Amount",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "oldid",
+   "fieldtype": "Data",
+   "label": "Door To Door Old Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "ZONE",
+   "options": "Zone",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "bill_year",
+   "fieldtype": "Data",
+   "label": "Billing Year",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "zmonth",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "read_only": 1
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "label": "Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ref_no",
+   "fieldtype": "Data",
+   "label": "Reference Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "clearing_date",
+   "fieldtype": "Date",
+   "label": "Clearing Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "clearing_time",
+   "fieldtype": "Time",
+   "label": "Clearing Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "ass_year",
+   "fieldtype": "Link",
+   "label": "Financial Year",
+   "options": "Fiscal Year",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "add_deamnd_section",
+   "fieldtype": "Section Break",
+   "label": "Add Demand"
+  },
+  {
+   "fieldname": "delete_demand_section",
+   "fieldtype": "Section Break",
+   "label": "Reverse Or Delete Demand"
+  },
+  {
+   "fieldname": "document_reversed",
+   "fieldtype": "Data",
+   "label": "Document Reversed Or Delete",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reversed_date",
+   "fieldtype": "Date",
+   "label": "Reversed Or Delete Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reversed_time",
+   "fieldtype": "Time",
+   "label": "Reversed Or Delete Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reversed_by",
+   "fieldtype": "Data",
+   "label": "Reversed Or Delete By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reversed_remark",
+   "fieldtype": "Small Text",
+   "label": "Reversed Or Delete Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "d2did",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Door To Door Id",
+   "options": "D2D Connection",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_demand",
+   "fieldtype": "Check",
+   "label": "Delete Demand",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "system_generated",
+   "fieldtype": "Check",
+   "label": "System Generated",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_fsuu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fees_section_section",
+   "fieldtype": "Section Break",
+   "label": "Fees Section"
+  },
+  {
+   "fieldname": "column_break_ekoh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clearing_section_section",
+   "fieldtype": "Section Break",
+   "label": "Clearing Section"
+  },
+  {
+   "fieldname": "column_break_gbzi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_smar",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "clear",
+   "fieldtype": "Check",
+   "label": "clear",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Select",
+   "label": "Reason",
+   "options": "\nSettlement split\nAutomated\nVia Modification\nD2D Disconnection\nD2D Reconnection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference_document_type",
+   "fieldtype": "Link",
+   "label": "Reference Document Type",
+   "options": "DocType",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fees_type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": "\nFEES\nPENALTY",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Data",
+   "label": "Transaction ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "demand_generation_method",
+   "fieldtype": "Select",
+   "label": "Demand Generation Method",
+   "options": "\nAuto Generated\nD2D New Connection\nD2D Demand Modification\nUnpaid Demand Penalty\nClearing Engine",
+   "read_only": 1
+  },
+  {
+   "fieldname": "docnumber",
+   "fieldtype": "Data",
+   "label": "Document Number",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-09 12:27:07.797111",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Demand Master",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,212 @@
+<html>
+<head>
+    <style>      
+        @media print {
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 10px; /* Smaller font size for better fit */
+            }
+
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+                table-layout: fixed;
+            }
+
+
+
+    .header-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 0;
+        margin-bottom: 10px;
+        position: relative;
+    }
+
+    .logo-container {
+        flex: 0 0 auto;
+        margin-right: 10px;
+    }
+
+    .logo-container img {
+        max-width: 60px;
+        height: auto;
+    }
+
+    .header-text {
+        flex: 1;
+        text-align: center;
+    }
+
+    .receipt-title {
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 2px;
+    }
+
+    .receipt-subtitle {
+        font-size: 13px;
+        font-weight: bold;
+    }
+
+    .receipt-meta {
+        flex: 0 0 auto;
+        text-align: right;
+        font-size: 11px;
+        color: #333;
+    }
+
+
+
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 4px; /* Reduced padding */
+                font-size: 10px; /* Smaller font size */
+                word-wrap: break-word; /* Break long words */
+                white-space: normal; /* Allow wrapping */
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+        }
+
+            .highlight {
+                background-color:  #f9f7fa ;
+            }
+            .clearfix::after {
+                content: "";
+                display: table;
+                clear: both;
+            }.heading {
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.9rem;
+        }
+        .receipt-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+        .summary-table th, 
+        .summary-table td {
+            border: 1px solid #ddd;
+            padding: 5px 8px;
+            text-align: right;
+        }
+
+        .summary-table th {
+            background-color: #e8d7f3;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .summary-table td:first-child {
+            text-align: left;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .total-highlight {
+            background-color: #fca311;
+            font-weight: bold;
+            padding: 5px;
+            color: black;
+        }
+        .receipt-subtitle {
+            font-size: 13px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header-container">
+    <div class="header-text">
+        <div class="logo-container">
+            <img src="{{ logo_url }}" alt="Logo">
+        </div>
+        <div class="receipt-title">{{ type }} {{ _('Arrear Correction Report') }}</div>
+        <div class="receipt-subtitle"> {{ ulb }} {{ _(ulb_name) }}</div>
+    </div>
+
+    <div class="receipt-meta">
+        <div><b>{{ _('Correction Date') }}</b></div>
+        <div>{{ from_date }} {{ _('to') }} {{ to_date }}</div>
+    </div>
+</div>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{_('S.No')}}</th>
+                <th>{{_('Door To Door ID')}}</th>
+                <th>
+                    {% if is_bulk %}
+                        Proprietor Name
+                    {% else %}
+                        Consumer Name
+                    {% endif %} 
+                </th>
+                <th>{{_('Year')}}</th>
+                <th>{{_('Month')}}</th>
+                <th>{{_('Type')}}</th>
+                <th>{{_('Amount')}}</th>
+                <th>{{_('Ward')}}</th>
+                <th>{{_('Zone')}}</th>
+                <th>{{_('Colony')}}</th>
+                <th>{{_('Address')}}</th>
+                <th>{{_('Modified By')}}</th>
+                <th>{{_('Modified On')}}</th>
+                <th>{{_('Remarks')}}</th>
+
+
+
+
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ (transaction.d2d_id) or '' }}</td>
+                <td>{{ (transaction.consumer_name) or '' }}</td>
+                <td>{{ (transaction.year) or '' }}</td>
+                <td>{{ (transaction.month) or '' }}</td>
+                <td>{{ (transaction.type) or '' }}</td>
+                <td>{{ "%.2f"|format(transaction.amount) if transaction.amount else "0.00" }}</td>
+                <td>{{ (transaction.ward) or '' }}</td>
+                <td>{{ (transaction.zone) or '' }}</td>
+                <td>{{ (transaction.colony) or '' }}</td>
+                <td>{{ (transaction.address) or '' }}</td>
+                <td>{{ (transaction.modified_by) or '' }}</td>
+                <td>{{ (transaction.modified) or '' }}</td>
+                <td>{{ (transaction.remark) or '' }}</td>
+
+
+
+            </tr>
+            {% endfor %}
+        </tbody>
+        
+    </table>
+</body>
+</html>

@@ -1,0 +1,185 @@
+{
+ "actions": [],
+ "autoname": "format:CH-.##########",
+ "creation": "2024-12-27 13:43:39.808961",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "docnumber",
+  "oldid",
+  "year_ass",
+  "amount",
+  "tax_code",
+  "tax_name",
+  "receipt_no",
+  "receipt_date",
+  "remark",
+  "column_break_prlh",
+  "d2did",
+  "ulb",
+  "zmonth",
+  "ward",
+  "posting_date",
+  "posting_time",
+  "posted_by",
+  "type",
+  "credit_master_id",
+  "advances_recieved_section",
+  "balance_credit",
+  "column_break_jrir",
+  "cleared"
+ ],
+ "fields": [
+  {
+   "fieldname": "docnumber",
+   "fieldtype": "Int",
+   "label": "Doc Number",
+   "length": 25
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "posting_time",
+   "fieldtype": "Time",
+   "label": "Posting Time"
+  },
+  {
+   "fieldname": "posted_by",
+   "fieldtype": "Data",
+   "label": "Posted By"
+  },
+  {
+   "fieldname": "tax_code",
+   "fieldtype": "Data",
+   "label": "Tax Code"
+  },
+  {
+   "fieldname": "tax_name",
+   "fieldtype": "Data",
+   "label": "Tax Name"
+  },
+  {
+   "fieldname": "receipt_no",
+   "fieldtype": "Data",
+   "label": "Receipt No"
+  },
+  {
+   "fieldname": "receipt_date",
+   "fieldtype": "Int",
+   "label": "Receipt Date"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "d2did",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "D2D ID",
+   "options": "D2D Connection"
+  },
+  {
+   "fieldname": "oldid",
+   "fieldtype": "Data",
+   "label": "Door To Door Old ID"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "year_ass",
+   "fieldtype": "Link",
+   "label": "Assessment Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "zmonth",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12"
+  },
+  {
+   "fieldname": "column_break_prlh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "advances_recieved_section",
+   "fieldtype": "Section Break",
+   "label": "Advances Recieved"
+  },
+  {
+   "fieldname": "column_break_jrir",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cleared",
+   "fieldtype": "Check",
+   "label": "Cleared"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "label": "Entry Type",
+   "options": "\nCM\nPayment"
+  },
+  {
+   "fieldname": "balance_credit",
+   "fieldtype": "Float",
+   "label": "Balance Credit"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "credit_master_id",
+   "fieldtype": "Data",
+   "label": "Credit Master ID"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-25 14:56:54.364063",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Credit History",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

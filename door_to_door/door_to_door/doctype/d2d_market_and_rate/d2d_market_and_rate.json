@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-16 15:33:06.761500",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "number_of_house_hold",
+  "property_type",
+  "connection_type",
+  "rate_zone",
+  "rate"
+ ],
+ "fields": [
+  {
+   "fieldname": "number_of_house_hold",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Number of House Hold"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Property Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Connection Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rate_zone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Rate Zone"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Rate"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-12-10 14:59:45.426590",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Market and Rate",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

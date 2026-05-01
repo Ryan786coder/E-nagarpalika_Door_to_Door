@@ -1,0 +1,165 @@
+{
+ "actions": [],
+ "creation": "2025-08-20 12:19:17.421146",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "ward",
+  "zone",
+  "failed_d2d_id",
+  "create_job",
+  "specific_demands",
+  "indore_bulk",
+  "column_break_wxtw",
+  "assessment_year",
+  "billing_type",
+  "posting_date",
+  "month",
+  "bill_date",
+  "due_date",
+  "d2d_id",
+  "exclude_d2d_id",
+  "start_renewal"
+ ],
+ "fields": [
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Assessment Year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "default": "0",
+   "fieldname": "create_job",
+   "fieldtype": "Check",
+   "label": "Create Job"
+  },
+  {
+   "fieldname": "column_break_wxtw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "fieldname": "start_renewal",
+   "fieldtype": "Button",
+   "label": "Start Renewal"
+  },
+  {
+   "default": "0",
+   "fieldname": "specific_demands",
+   "fieldtype": "Check",
+   "label": "Specific Demands"
+  },
+  {
+   "fieldname": "failed_d2d_id",
+   "fieldtype": "Long Text",
+   "label": "Failed Door To Door ID",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.specific_demands == '1'",
+   "fieldname": "d2d_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Door To Door ID",
+   "mandatory_depends_on": "eval:doc.specific_demands == '1'",
+   "options": "D2D Connection"
+  },
+  {
+   "fieldname": "exclude_d2d_id",
+   "fieldtype": "Long Text",
+   "label": "Exclude Door To Door ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Select",
+   "label": "Billing Type",
+   "options": "\nYearly\nMonthly",
+   "reqd": 1
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "mandatory_depends_on": "eval:doc.billing_type == \"Monthly\"",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "read_only_depends_on": "eval:doc.billing_type == \"Yearly\""
+  },
+  {
+   "fieldname": "bill_date",
+   "fieldtype": "Date",
+   "label": "Bill Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.ulb==\"0152\"",
+   "fieldname": "indore_bulk",
+   "fieldtype": "Check",
+   "label": "Indore Bulk"
+  },
+  {
+   "default": "now",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-13 19:40:32.684051",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Door To Door Demand Generation Tool",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

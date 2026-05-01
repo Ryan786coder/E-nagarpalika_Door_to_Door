@@ -1,0 +1,114 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-06 13:36:10.107646",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "assessment_year",
+  "ulb_name",
+  "section_break_klrz",
+  "total_demand",
+  "current_year_demand",
+  "arrear_demand",
+  "column_break_oqgr",
+  "total_credit",
+  "current_year_credit",
+  "arrear_credit",
+  "section_break_hpdr",
+  "ward_wise_summary"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "label": "Assessment Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "section_break_klrz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_demand",
+   "fieldtype": "Currency",
+   "label": "Total Demand"
+  },
+  {
+   "fieldname": "current_year_demand",
+   "fieldtype": "Currency",
+   "label": "Current Year Demand"
+  },
+  {
+   "fieldname": "arrear_demand",
+   "fieldtype": "Currency",
+   "label": "Arrear Demand"
+  },
+  {
+   "fieldname": "column_break_oqgr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_credit",
+   "fieldtype": "Currency",
+   "label": "Total Credit"
+  },
+  {
+   "fieldname": "current_year_credit",
+   "fieldtype": "Currency",
+   "label": "Current Year Credit"
+  },
+  {
+   "fieldname": "arrear_credit",
+   "fieldtype": "Currency",
+   "label": "Arrear Credit"
+  },
+  {
+   "fieldname": "section_break_hpdr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ward_wise_summary",
+   "fieldtype": "Table",
+   "label": "Ward Wise Summary",
+   "options": "Ward Wise Summary"
+  },
+  {
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "ULB Name"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-19 15:15:20.244403",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D ULB Demand Collection Summary",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

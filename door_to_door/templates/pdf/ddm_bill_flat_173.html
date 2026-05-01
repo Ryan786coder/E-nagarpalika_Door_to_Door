@@ -1,0 +1,160 @@
+{% set d2d_conn = frappe.get_doc("D2D Connection", doc.d2did) if doc.d2did else None %}
+{% set ulb = frappe.get_doc("ULB", doc.ulb) if doc.ulb else None %}
+
+<div class="d2d-watermark-container">
+  <div class="d2d-watermark-overlay">
+    <div style="font-family: 'Noto Sans Devanagari', sans-serif; margin-bottom: 40px; border: 2px solid black; padding: 20px; border-radius: 6px;">  
+
+      <!-- Header -->
+      <div style="display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 10px;">
+        <img src="{{ logo_url }}" alt="Logo" style="max-width: 80px; height: auto; margin-bottom: 5px;">
+        <h6 style="margin: 0; font-size: 12px;">{{doc.ulb}} : {{ ulb.ulb_name or '' }}</h6>
+        <p style="margin: 0; font-size: 11px;">(Under Section 173 of the Madhya Pradesh Municipal Corporation Act, 1956)</p>
+      </div>
+
+      <!-- Bill Info -->
+      <table style="width: 100%; border-collapse: collapse; font-size: 10px; margin-bottom: 10px;">
+        <tr>
+          <td style="text-align: left; padding: 4px;"><b>{{_("Bill Number")}}</b>: {{doc.name}}</td>
+          <td style="text-align: center; padding: 4px;"><b>{{_("Solid Waste User Fee Bill")}}</b></td>
+          <td style="text-align: right; padding: 4px;">
+            <b>{{_("Account Opening Date")}}</b>: {{ d2d_conn.start_date.strftime('%d-%m-%Y') if d2d_conn.start_date else '' }}
+          </td>
+        </tr>
+      </table>
+
+      <!-- Connection & Dates Table -->
+      <table style="border: 1px solid black; border-collapse: collapse; width: 100%; font-size: 10px; margin-bottom: 15px;">
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Connection Number")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{doc.d2did or ''}}</td>
+        </tr>
+        <tr>
+        {% if d2d_conn.bulk_property_type %} 
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Proprietor Name")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{d2d_conn.applicant_name_in_english or doc.consumer_name}}</td>
+        {% else %}
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Consumer Name")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{doc.consumer_name or ''}}</td>
+        {% endif %}
+        </tr>
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Bill Date")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{nowdate or ''}}</td>
+        </tr>
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Current Billing Period")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{doc.fiscal_year or ''}}</td>
+        </tr>
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Zone")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{doc.zone or ''}}</td>
+        </tr>
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Property ID")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{ d2d_conn.property_id  or '' if d2d_conn else '' }}</td>
+        </tr>
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Trade License ID")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{ d2d_conn.trade_id or '' if d2d_conn else '' }}</td>
+        </tr>
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Ward")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{doc.ward or ''}}</td>
+        </tr>
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Address")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{doc.address or ''}}</td>
+        </tr>
+        {% if d2d_conn.bulk_property_type %} 
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Firm Name")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{d2d_conn.firm_name or ''}}</td>
+        </tr>
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; width: 50%;">{{_("Property Owner Name")}}</th>
+          <td style="border: 1px solid black; padding: 6px; width: 50%;">{{d2d_conn.property_owner_name or ''}}</td>
+        </tr>
+        {% endif %}
+      </table>
+
+      <!-- Amount Details Table -->
+      <table style="border: 1px solid black; border-collapse: collapse; width: 100%; font-size: 10px; margin-bottom: 15px;">
+        <tr style="background-color: #f9f9f9;">
+          <th style="border: 1px solid black; padding: 6px; text-align: center;" colspan="4">{{_("Amount Details")}}</th>
+        </tr>
+        <tr>
+          <th style="border: 1px solid black; padding: 6px; text-align: left; width: 40%;">{{_("Description")}}</th>
+          <th style="border: 1px solid black; padding: 6px; text-align: right; width: 20%;">{{_("Current Year")}}</th>
+          <th style="border: 1px solid black; padding: 6px; text-align: right; width: 20%;">{{_("Arrear")}}</th>
+          <th style="border: 1px solid black; padding: 6px; text-align: right; width: 20%;">{{_("Total")}}</th>
+        </tr>
+        <tr>
+          <td style="border: 1px solid black; padding: 6px;">{{_("Fees Amount")}}</td>
+          <td style="border: 1px solid black; padding: 6px; text-align: right;">{{ (doc.fees_amount|float|default(0)) }}</td>
+          <td style="border: 1px solid black; padding: 6px; text-align: right;">{{ (doc.fees_amount_arrear|float|default(0)) }}</td>
+          <td style="border: 1px solid black; padding: 6px; text-align: right;">{{ ((doc.fees_amount|float|default(0)) + (doc.fees_amount_arrear|float|default(0))) }}</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid black; padding: 6px;">{{_("Penalty")}}</td>
+          <td style="border: 1px solid black; padding: 6px; text-align: right;">{{ (doc.penalty|float|default(0)) }}</td>
+          <td style="border: 1px solid black; padding: 6px; text-align: right;">{{ (doc.penalty_arrear|float|default(0)) }}</td>
+          <td style="border: 1px solid black; padding: 6px; text-align: right;">{{ ((doc.penalty|float|default(0)) + (doc.penalty_arrear|float|default(0))) }}</td>
+        </tr>
+        <tr style="background-color: #e9e9e9;">
+          <th style="border: 1px solid black; padding: 6px; text-align: left;">{{_("Total Amount Payable")}}</th>
+          <th style="border: 1px solid black; padding: 6px; text-align: right;">{{ (doc.total_current_amount|float|default(0)) }}</th>
+          <th style="border: 1px solid black; padding: 6px; text-align: right;">{{ (doc.total_current_amount_arrear|float|default(0)) }}</th>
+          <th style="border: 1px solid black; padding: 6px; text-align: right; font-weight: bold;">{{ (doc.amount|float|default(0)) }}</th>
+        </tr>
+      </table>
+
+      <div style="font-size: 9px; margin-top: 10px;">
+      <p>1. अंतिम तिथि के पूर्व देयक का भुगतान करें, अन्यथा म.प्र. नगर पालिक निगम अधिनियम 1956 की धारा 174/175 के तहत वसूली की कार्यवाही की जाएगी।</p>
+      <p>2. उपरोक्त देयक का भुगतान यदि आपके द्वारा निगम कोष में किया गया है, तो उक्त देयक निरस्त माना जाएगा।</p>
+      <p>3. करदाताओं से अनुरोध है कि भुगतान के समय अपना मोबाइल नंबर अवश्य दें, जिससे कि भुगतान की जानकारी आपको एसएमएस द्वारा दी जा सके।</p>
+      <p>4. सभी प्रकार के कर/सेवा शुल्क/देयक का भुगतान नगर पालिका निगम/परिषद/पालिका के नकद काउंटर पर अथवा सहायक राजस्व निरीक्षक के पास किया जा सकता है।</p>
+      </div>
+
+      <div style="text-align: right; margin-top: 15px; font-size: 10px;">
+        <b>{{_("Revenue Officer")}}</b><br>
+        {{ulb.ulb_name or ''}}
+      </div>
+
+      <hr style="border: 1px dashed black; margin: 15px 0;">
+
+      <!-- Office Copy -->
+      <div style="padding: 10px; border: 1px solid black; border-radius: 4px; font-size: 10px; margin-top: 10px;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+          <b>{{ulb.ulb_name or ''}}</b>
+          <span>{{_("Office Copy")}}</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+          <span><b>{{d2d_conn.applicant_name_in_english or ''}}</b></span>
+          <br>
+          <span>{{_("Mobile")}}: {{d2d_conn.mobile_number or ''}}</span>
+        </div>
+        <div style="text-align: right;">
+          {{_("Connection No.")}}: {{doc.d2did or ''}}
+        </div>
+        <table style="border: 1px solid black; border-collapse: collapse; width: 100%; margin-top: 10px;">
+          <tr>
+            <td style="padding: 6px; text-align: center; border: 1px solid black; background-color: #f9f9f9;"><b>{{ _("Amount Details") }}</b></td>
+          </tr>
+          <tr>
+            <td style="padding: 6px; text-align: center; border: 1px solid black;">
+              <div style="font-size: 9px; margin-bottom: 5px;">
+                <span>{{_("Current Year")}}: {{ (doc.total_current_amount|float|default(0)) }}</span> |
+                <span>{{_("Arrear")}}: {{ (doc.total_current_amount_arrear|float|default(0)) }}</span>
+              </div>
+              <div style="font-size: 11px; font-weight: bold;">
+                {{ _("Total Payable") }}: {{ (doc.amount|float|default(0)) }}
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+    </div>
+  </div>
+</div>

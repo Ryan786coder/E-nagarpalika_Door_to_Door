@@ -1,0 +1,428 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-16 12:35:20.997342",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_criteria_section",
+  "ulb",
+  "enp_connection_id",
+  "zone",
+  "colony",
+  "property_id",
+  "tab_break_ue4w",
+  "old_id",
+  "ward",
+  "mobile_number",
+  "consumer_name",
+  "search",
+  "clear",
+  "section_break_bktv",
+  "list",
+  "section_break_njrx",
+  "connection_id",
+  "ulb",
+  "column_break_dhja",
+  "connection_old_id",
+  "details_of_applicant_section",
+  "table_yzbz",
+  "connection_address_section",
+  "house_number_in_english",
+  "house_number_in_hindi",
+  "ward1",
+  "colony1",
+  "postal_code",
+  "column_break_ipg1",
+  "locality_in_hindi",
+  "locality_in_english",
+  "zone1",
+  "city1",
+  "corresondence_address_section",
+  "house_number_in_english1",
+  "house_number_in_hindi1",
+  "ward2",
+  "colony2",
+  "postal_code2",
+  "column_break_zcnj",
+  "locality_in_english1",
+  "localityin_hindi1",
+  "zone2",
+  "city2",
+  "market_and_rates_section",
+  "property_type",
+  "rate_zone",
+  "rate",
+  "column_break_l0yk",
+  "connection_type",
+  "usage_factor_quantity_in_tonkgarea",
+  "market_and_rates_list_section",
+  "table_rnrj",
+  "comment_section",
+  "remark",
+  "attachment_section",
+  "other_document",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "Company"
+  },
+  {
+   "fieldname": "enp_connection_id",
+   "fieldtype": "Data",
+   "label": "ENP Connection ID"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "label": "Property ID"
+  },
+  {
+   "fieldname": "old_id",
+   "fieldtype": "Data",
+   "label": "Old ID"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Phone",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "tab_break_ue4w",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "clear",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "section_break_bktv",
+   "fieldtype": "Section Break",
+   "label": "List"
+  },
+  {
+   "fieldname": "list",
+   "fieldtype": "Table",
+   "options": "D2D Update Consumer Detail List"
+  },
+  {
+   "fieldname": "section_break_njrx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "connection_id",
+   "fieldtype": "Data",
+   "label": "Connection ID"
+  },
+  {
+   "fieldname": "connection_old_id",
+   "fieldtype": "Data",
+   "label": "Connection Old ID"
+  },
+  {
+   "fieldname": "column_break_dhja",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "Select City/ULB Name",
+   "options": "Company"
+  },
+  {
+   "fieldname": "details_of_applicant_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Applicant"
+  },
+  {
+   "fieldname": "table_yzbz",
+   "fieldtype": "Table",
+   "options": "D2D Details of Applicant List"
+  },
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "connection_address_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Address"
+  },
+  {
+   "fieldname": "house_number_in_english",
+   "fieldtype": "Data",
+   "label": "House Number (In English)"
+  },
+  {
+   "fieldname": "house_number_in_hindi",
+   "fieldtype": "Data",
+   "label": "House Number (In Hindi)"
+  },
+  {
+   "fieldname": "ward1",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1
+  },
+  {
+   "fieldname": "colony1",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Colony",
+   "options": "Colony",
+   "reqd": 1
+  },
+  {
+   "fieldname": "zone1",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "city1",
+   "fieldtype": "Link",
+   "label": "City",
+   "options": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ipg1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Postal Code",
+   "options": "Postal Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "locality_in_hindi",
+   "fieldtype": "Data",
+   "label": "Locality(In Hindi)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "locality_in_english",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Locality(In English)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "corresondence_address_section",
+   "fieldtype": "Section Break",
+   "label": "Corresondence Address"
+  },
+  {
+   "fieldname": "house_number_in_english1",
+   "fieldtype": "Data",
+   "label": "House Number (In English)"
+  },
+  {
+   "fieldname": "house_number_in_hindi1",
+   "fieldtype": "Data",
+   "label": "House Number (In Hindi)"
+  },
+  {
+   "fieldname": "ward2",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1
+  },
+  {
+   "fieldname": "postal_code2",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Postal Code",
+   "options": "Postal Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "colony2",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Colony",
+   "options": "Colony",
+   "reqd": 1
+  },
+  {
+   "fieldname": "locality_in_english1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Locality(In English)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "localityin_hindi1",
+   "fieldtype": "Data",
+   "label": "Locality(In Hindi)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "zone2",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "city2",
+   "fieldtype": "Link",
+   "label": "City",
+   "options": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_zcnj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "market_and_rates_section",
+   "fieldtype": "Section Break",
+   "label": "Market and Rates"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Data",
+   "label": "Property Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rate_zone",
+   "fieldtype": "Link",
+   "label": "Rate Zone",
+   "options": "Rate Zone",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Read Only",
+   "label": "Rate",
+   "reqd": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "label": "Connection Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "usage_factor_quantity_in_tonkgarea",
+   "fieldtype": "Data",
+   "label": "Usage Factor Quantity (In ton/KG/Area)"
+  },
+  {
+   "fieldname": "column_break_l0yk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "market_and_rates_list_section",
+   "fieldtype": "Section Break",
+   "label": "Market and Rates List"
+  },
+  {
+   "fieldname": "table_rnrj",
+   "fieldtype": "Table",
+   "options": "D2D Market and Rate"
+  },
+  {
+   "fieldname": "comment_section",
+   "fieldtype": "Section Break",
+   "label": "Comment"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "other_document",
+   "fieldtype": "Attach",
+   "label": "Other Document",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "D2D Update Consumer Detail",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-07-19 13:07:16.773165",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Update Consumer Detail",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

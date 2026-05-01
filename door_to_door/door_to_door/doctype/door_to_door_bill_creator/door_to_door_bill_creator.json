@@ -1,0 +1,216 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-18 13:09:35.353996",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "billing_type",
+  "d2d_id",
+  "column_break_rrdc",
+  "assessment_year",
+  "month",
+  "column_break_jpfd",
+  "ward",
+  "bill_date",
+  "column_break_rpjm",
+  "zone",
+  "due_date",
+  "section_break_logs",
+  "processing_status",
+  "total_connections",
+  "column_break_stats",
+  "bills_created",
+  "bills_updated",
+  "column_break_errors",
+  "error_count",
+  "processing_start_time",
+  "column_break_time",
+  "processing_end_time",
+  "processing_duration",
+  "section_break_details",
+  "processing_log",
+  "error_log"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_rrdc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assessment Year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "bill_date",
+   "fieldtype": "Date",
+   "label": "Bill Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_jpfd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Month",
+   "mandatory_depends_on": "eval:doc.billing_type == \"Monthly\"",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "read_only_depends_on": "eval:doc.billing_type == \"Yearly\""
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Select",
+   "label": "Billing Type",
+   "options": "\nYearly\nMonthly",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_logs",
+   "fieldtype": "Section Break",
+   "label": "Processing Status & Logs",
+   "read_only": 1
+  },
+  {
+   "fieldname": "processing_status",
+   "fieldtype": "Select",
+   "label": "Processing Status",
+   "options": "\nPending\nIn Progress\nCompleted\nFailed\nPartially Completed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_connections",
+   "fieldtype": "Int",
+   "label": "Total Connections",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_stats",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bills_created",
+   "fieldtype": "Int",
+   "label": "Bills Created",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bills_updated",
+   "fieldtype": "Int",
+   "label": "Bills Updated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_errors",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "error_count",
+   "fieldtype": "Int",
+   "label": "Error Count",
+   "read_only": 1
+  },
+  {
+   "fieldname": "processing_start_time",
+   "fieldtype": "Datetime",
+   "label": "Processing Start Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_time",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "processing_end_time",
+   "fieldtype": "Datetime",
+   "label": "Processing End Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "processing_duration",
+   "fieldtype": "Data",
+   "label": "Processing Duration",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_details",
+   "fieldtype": "Section Break",
+   "label": "Detailed Logs"
+  },
+  {
+   "fieldname": "processing_log",
+   "fieldtype": "Long Text",
+   "label": "Processing Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "error_log",
+   "fieldtype": "Long Text",
+   "label": "Error Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "column_break_rpjm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "d2d_id",
+   "fieldtype": "Link",
+   "label": "Door To Door ID",
+   "options": "D2D Connection"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-12 15:52:54.201562",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Door To Door Bill Creator",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

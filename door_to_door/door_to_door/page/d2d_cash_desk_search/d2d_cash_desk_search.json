@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2024-09-02 10:45:36.634921",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 9,
+ "modified": "2025-09-09 18:19:04.285070",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "d2d-cash-desk-search",
+ "owner": "Administrator",
+ "page_name": "d2d-cash-desk-search",
+ "roles": [
+  {
+   "role": "D2D Clerk"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Searching"
+}

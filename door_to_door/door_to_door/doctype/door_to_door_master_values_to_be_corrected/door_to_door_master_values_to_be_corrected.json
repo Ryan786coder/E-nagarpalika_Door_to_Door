@@ -1,0 +1,105 @@
+{
+ "actions": [],
+ "creation": "2025-08-25 11:59:21.049683",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb_city_code",
+  "d2d_id_registration_number",
+  "d2d_child_table_number",
+  "reference_doctype",
+  "column_break_fpgq",
+  "field_name",
+  "current_value",
+  "new_value",
+  "d2d_child_table_record_deleted"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "label": "ULB City Code",
+   "options": "ULB",
+   "search_index": 1
+  },
+  {
+   "fieldname": "d2d_id_registration_number",
+   "fieldtype": "Data",
+   "label": "Door To Door Registration Number",
+   "search_index": 1
+  },
+  {
+   "fieldname": "d2d_child_table_number",
+   "fieldtype": "Data",
+   "label": "Door To Door Table Number"
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Select",
+   "label": "Reference Doctype",
+   "options": "D2D Connection"
+  },
+  {
+   "fieldname": "column_break_fpgq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "field_name",
+   "fieldtype": "Data",
+   "label": "Field Name"
+  },
+  {
+   "fieldname": "current_value",
+   "fieldtype": "Data",
+   "label": "Current Value"
+  },
+  {
+   "fieldname": "new_value",
+   "fieldtype": "Data",
+   "label": "New Value"
+  },
+  {
+   "default": "0",
+   "fieldname": "d2d_child_table_record_deleted",
+   "fieldtype": "Check",
+   "label": "Door To Door Child Table Record Deleted",
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-14 18:42:11.810691",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Door To Door Master Values To Be Corrected",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

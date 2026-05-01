@@ -1,0 +1,220 @@
+
+
+<style type="text/css">
+    .d2d-watermark-container {
+        position: relative;
+        background-image: url('/assets/door_to_door/images/logo.png');
+        background-size: 150px;
+        background-repeat: no-repeat;
+        background-position: 350px 200px;
+        opacity: 1;
+        z-index: 1;
+    }
+  
+    .d2d-watermark-overlay {
+        position: relative;
+        z-index: 2;
+        background-color: rgba(255, 255, 255, 0.8);
+        padding: 10px;
+    }
+  </style>
+  
+
+
+
+<div class="d2d-watermark-container">
+    <div class="d2d-watermark-overlay">
+      
+    <div style="display: flex;width: 100%;box-sizing: border-box;align-items: center;justify-content: center;text-align: center;height: 80px;margin: 10px 0;">
+        <img src="/assets/door_to_door/images/logo.png" alt="Logo" style=" max-width: 80px;height: auto;">
+    </div>
+    <div style="width: 100%;margin: 0 auto;font-family: Arial, sans-serif;font-size: 13px !important;padding: 0px;">
+        <div style="text-align: center;font-weight: bold;font-size: 13px !important;">Garbage Charges / SWM Receipt</div>
+        <div style="text-align: center;margin-bottom: 1px;font-size: 11px !important;"><strong>{{ noc_doc.ulb1 if  noc_doc.ulb1 else 'N/A' }}</strong></div>
+        <h6 style="text-align: right; margin-right: 20px; color: gray; margin: 0; padding: 0;">{{_("Customer Copy")}}</h6>
+        <h6 style="text-align: right; margin-right: 20px; color: gray; margin: 0; padding: 0;">{{_("Date")}} : {{ current_date if current_date else 'N/A' }}</h6>
+        
+        <div style="height: 20px;"></div>
+        <table style="width: 100%;border-collapse: collapse;margin-bottom: 2px;font-size: 10px !important;">
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Receipt No.")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_number if noc_number else 'N/A' }}</td>
+                              
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Connection Number")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ d2d_id if d2d_id else 'N/A' }}</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Property ID") }}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.property_id_1 if noc_doc.property_id_1 else 'N/A' }}</td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Bhavan Type") }}</strong></td>
+       
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.property_type if noc_doc.property_type else 'N/A' }}</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Name")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">
+                    {{ noc_doc.consumer_name[:15] if noc_doc.consumer_name else 'N/A'}}
+
+                </td> 
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>Old Connection ID</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.old_door_to_door_id_1 if noc_doc.old_door_to_door_id_1 else 'N/A' }}</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Address")}}</strong></td>
+                <td  style="border: 1px solid black;padding: 1px;text-align: left;"colspan="3" class="d2d-address-cell">{{ noc_doc.address1 if noc_doc.address1 else 'N/A' }}, {{ noc_doc.colony1 if noc_doc.colony1 else 'N/A' }}</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Mobile")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.mobile_number_1 if noc_doc.mobile_number_1 else 'N/A' }}</td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Email")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.email_id if  noc_doc.email_id else 'N/A' }}</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Zone/Ward")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.zone1 if noc_doc.zone1 else 'N/A' }} / {{ noc_doc.ward1 if noc_doc.ward1 else 'N/A' }}</td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Cashier ID")}} </strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">&nbsp;</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Fees") }}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Arrears") }}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Current Total(Fees+Arrears)") }}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Total Paid") }}</strong></td>
+
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ total_balance_fees if total_balance_fees else '0.0' }}</td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ total_arrear_balance if total_arrear_balance else '0.0' }}</td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">   
+                    {% set total_due = (total_balance_fees|float + total_arrear_balance|float) %}
+                    {{ total_due if total_due else '0.0' }}
+                </td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">   
+                    {% set total_due = (total_balance_fees|float + total_arrear_balance|float) %}
+                    {{ total_due if total_due else '0.0' }}
+                </td>             
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Payment Type") }}</strong></td>
+                <td  style="border: 1px solid black;padding: 1px;text-align: left;"colspan="3">{{  payment_type if payment_type else 'N/A'}}</td>
+            </tr>
+        </table>
+ 
+        <table class="d2d-table-container" style="border: none; width: 100%; margin-top: 10px;">
+            <tr style="border: none; margin-bottom: 0;">
+                <td colspan="2" style="text-align: left; border: none; padding: 0; margin: 0;font-size: 10px">
+                    <span style="font-weight: bold;">Remark:</span> {{ remark if remark else 'N/A' }}
+                </td>
+            </tr>
+
+            <tr style="border: none;">
+                <td colspan="2" style="border: none; height: 20px;"></td> 
+            </tr>
+            <tr style="border: none;">
+                <td style="text-align: left; border: none; width: 50%;font-size: 10px"><strong>Cashier Signature:</strong> _ _ _ _ _ _ _ _ _ _ _ _</td>
+                <td style="text-align: right; border: none; width: 50%;font-size: 10px"><strong>Depositor Signature:</strong> _ _ _ _ _ _ _ _ _ _ _ _</td>
+            </tr>
+        </table>
+        
+    </div>
+    </div>
+</div>
+
+<p>------------------------------------------------------------------------------------------------------------------------------------------------------------</p>
+
+<div class="d2d-watermark-container">
+    <div class="d2d-watermark-overlay">
+      
+    <div style="display: flex;width: 100%;box-sizing: border-box;align-items: center;justify-content: center;text-align: center;height: 80px;margin: 10px 0;">
+        <img src="/assets/door_to_door/images/logo.png" alt="Logo" style=" max-width: 80px;height: auto;">
+    </div>
+    <div style="width: 100%;margin: 0 auto;font-family: Arial, sans-serif;font-size: 13px !important;padding: 0px;">
+        <div style="text-align: center;font-weight: bold;font-size: 13px !important;">Garbage Charges / SWM Receipt</div>
+        <div style="text-align: center;margin-bottom: 1px;font-size: 11px !important;"><strong>{{ noc_doc.ulb1 if  noc_doc.ulb1 else 'N/A' }}</strong></div>
+        <h6 style="text-align: right; margin-right: 20px; color: gray; margin: 0; padding: 0;">{{_("Office Copy")}}</h6>
+        <h6 style="text-align: right; margin-right: 20px; color: gray; margin: 0; padding: 0;">{{_("Date")}} : {{ current_date if current_date else 'N/A' }}</h6>
+        
+        <div style="height: 20px;"></div>
+        <table style="width: 100%;border-collapse: collapse;margin-bottom: 2px;font-size: 10px !important;">
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Receipt No.")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_number if noc_number else 'N/A' }}</td>
+                              
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Connection Number")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ d2d_id if d2d_id else 'N/A' }}</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Property ID") }}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.property_id_1 if noc_doc.property_id_1 else 'N/A' }}</td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Bhavan Type") }}</strong></td>
+       
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.property_type if noc_doc.property_type else 'N/A' }}</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Name")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">
+                    {{ noc_doc.consumer_name[:15] if noc_doc.consumer_name else 'N/A'}}
+                </td> 
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>Old Connection ID</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.old_door_to_door_id_1 if noc_doc.old_door_to_door_id_1 else 'N/A' }}</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Address")}}</strong></td>
+                <td  style="border: 1px solid black;padding: 1px;text-align: left;"colspan="3" class="d2d-address-cell">{{ noc_doc.address1 if noc_doc.address1 else 'N/A' }}, {{ noc_doc.colony1 if noc_doc.colony1 else 'N/A' }}</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Mobile")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.mobile_number_1 if noc_doc.mobile_number_1 else 'N/A' }}</td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Email")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.email_id if  noc_doc.email_id else 'N/A' }}</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Zone/Ward")}}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ noc_doc.zone1 if noc_doc.zone1 else 'N/A' }} / {{ noc_doc.ward1 if noc_doc.ward1 else 'N/A' }}</td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Cashier ID")}} </strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">&nbsp;</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Fees") }}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Arrears") }}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Current Total(Fees+Arrears)") }}</strong></td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Tota Paid") }}</strong></td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ total_balance_fees if total_balance_fees else '0.0' }}</td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">{{ total_arrear_balance if total_arrear_balance else '0.0' }}</td>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">   
+                    {% set total_due = (total_balance_fees|float + total_arrear_balance|float) %}
+                    {{ total_due if total_due else '0.0' }}
+                </td> 
+                <td style="border: 1px solid black;padding: 1px;text-align: left;">   
+                    {% set total_due = (total_balance_fees|float + total_arrear_balance|float) %}
+                    {{ total_due if total_due else '0.0' }}
+                </td> 
+
+            </tr>
+            <tr>
+                <td style="border: 1px solid black;padding: 1px;text-align: left;"><strong>{{ _("Payment Type") }}</strong></td>
+                <td  style="border: 1px solid black;padding: 1px;text-align: left;"colspan="3">{{  payment_type if payment_type else 'N/A'}}</td>
+            </tr>
+        </table>
+ 
+        <table class="d2d-table-container" style="border: none; width: 100%; margin-top: 10px;">
+            <tr style="border: none; margin-bottom: 0;">
+                <td colspan="2" style="text-align: left; border: none; padding: 0; margin: 0;font-size: 10px">
+                    <span style="font-weight: bold;">Remark:</span> {{ remark if remark else 'N/A' }}
+                </td>
+            </tr>
+
+            <tr style="border: none;">
+                <td colspan="2" style="border: none; height: 20px;"></td> 
+            </tr>
+            <tr style="border: none;">
+                <td style="text-align: left; border: none; width: 50%;font-size: 10px"><strong>Cashier Signature:</strong> _ _ _ _ _ _ _ _ _ _ _ _</td>
+                <td style="text-align: right; border: none; width: 50%;font-size: 10px"><strong>Depositor Signature:</strong> _ _ _ _ _ _ _ _ _ _ _ _</td>
+            </tr>
+        </table>
+        
+    </div>
+    </div>
+</div>

@@ -1,0 +1,468 @@
+{
+ "charts": [
+  {
+   "chart_name": "D2D Application Type Chart",
+   "label": "Application Type"
+  },
+  {
+   "chart_name": "D2D Payment Type",
+   "label": "Payment Type"
+  }
+ ],
+ "content": "[{\"id\":\"zEahZ9hzpM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Door To Door Number Card\",\"col\":12}},{\"id\":\"np1n9S9hLV\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"D2D Action Item\",\"col\":12}},{\"id\":\"zErMLY4rM7\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Quick Services<b></b></span>\",\"col\":12}},{\"id\":\"qPrGel8ZHX\",\"type\":\"card\",\"data\":{\"card_name\":\"Cash Desk \",\"col\":4}},{\"id\":\"1RBaVvSdTB\",\"type\":\"card\",\"data\":{\"card_name\":\"Corrections and Modifications\u2028\",\"col\":4}},{\"id\":\"Uj04htDEOr\",\"type\":\"card\",\"data\":{\"card_name\":\"Apply Request / Action\",\"col\":4}},{\"id\":\"hwa8Y-jRzt\",\"type\":\"card\",\"data\":{\"card_name\":\"Download / Print\",\"col\":4}},{\"id\":\"I4Hpy0Tum3\",\"type\":\"card\",\"data\":{\"card_name\":\"Accountant / Document Reverse\",\"col\":4}},{\"id\":\"USWklYViuA\",\"type\":\"card\",\"data\":{\"card_name\":\"MIS Report\",\"col\":4}},{\"id\":\"PqPfdr3xQa\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Dashboard<b></b></span>\",\"col\":12}},{\"id\":\"XiGufknDqV\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Application Type\",\"col\":6}},{\"id\":\"3qDtnbqv2e\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Payment Type\",\"col\":6}}]",
+ "creation": "2024-08-23 11:26:11.601625",
+ "custom_blocks": [
+  {
+   "custom_block_name": "D2D Action Item",
+   "label": "D2D Action Item"
+  },
+  {
+   "custom_block_name": "Door To Door Number Card",
+   "label": "Door To Door Number Card"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "assets",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Door To Door",
+ "links": [
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Create Demand",
+   "link_count": 0,
+   "link_to": "d2d-demand-auto-gene",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "add_notes",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk ",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#169439",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk(Bill Payment)",
+   "link_count": 0,
+   "link_to": "d2d-cash-desk-search",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "My Collection Report",
+   "link_count": 0,
+   "link_to": "my_collection_report",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "contract_delete",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Download / Print",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#FC6161",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bill Download",
+   "link_count": 0,
+   "link_to": "d2d-bill-download",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Download Duplicate Receipt",
+   "link_count": 0,
+   "link_to": "d2d-duplicate-receipt",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Billing Status",
+   "link_count": 0,
+   "link_to": "d2d_billing_status_s",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "account_balance",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Accountant / Document Reverse",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#734500",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cheque Payment Approve",
+   "link_count": 0,
+   "link_to": "cheque-payment-appro",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Accountant Collection Report",
+   "link_count": 0,
+   "link_to": "accountant_collection_report",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Day Closure",
+   "link_count": 0,
+   "link_to": "day_closure",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reverse Receipt",
+   "link_count": 0,
+   "link_to": "reverse-payment-rece",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "select_check_box",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Apply Request / Action",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#ABA632",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Apply for NOC",
+   "link_count": 0,
+   "link_to": "d2d-apply-for-noc",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Action Item",
+   "link_count": 0,
+   "link_to": "d2d-action-search",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Track Application",
+   "link_count": 0,
+   "link_to": "d2d-track-search",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "NOC Digital Signature",
+   "link_count": 0,
+   "link_to": "digital-signature-1",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "New",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Create New Connection",
+   "link_count": 0,
+   "link_to": "D2D Create New Connection",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "recommend",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Corrections and Modifications\u2028",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#2F9BB2",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Demand Modification ",
+   "link_count": 0,
+   "link_to": "demand-search-modifi",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Credit Modification",
+   "link_count": 0,
+   "link_to": "credit-modification",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Update in Connection Detail ",
+   "link_count": 0,
+   "link_to": "d2d-search-update-co",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Freeze/Unfreeze Connection",
+   "link_count": 0,
+   "link_to": "d2d-freeze-connection",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "recommend_green",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "MIS Report",
+   "link_count": 8,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#169439",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Consumer list (Zone / Ward wise)",
+   "link_count": 0,
+   "link_to": "d2d_consumer_mis",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Collection report (Zone / Ward wise)",
+   "link_count": 0,
+   "link_to": "collection-ward-zone",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Online payment collection report",
+   "link_count": 0,
+   "link_to": "d2d-online-payment-c",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Demand Vs collection (Zone / Ward wise)",
+   "link_count": 0,
+   "link_to": "d2d_demand_vs_coln",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Arrear Correction Report",
+   "link_count": 0,
+   "link_to": "d2d-arrear-correctio",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Defaulter Report",
+   "link_count": 0,
+   "link_to": "door-to-door-default-report",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Receipt Reversal Report",
+   "link_count": 0,
+   "link_to": "mis-d2d-receipt-reve",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "D2D Collection Summary",
+   "link_count": 0,
+   "link_to": "D2D Collection Summary Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "D2D Credit Master",
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-02-23 16:40:38.673407",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Door To Door",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "D2D Administrator"
+  },
+  {
+   "role": "D2D CMO"
+  },
+  {
+   "role": "D2D Clerk"
+  },
+  {
+   "role": "D2D HOD"
+  },
+  {
+   "role": "D2D Accountant"
+  }
+ ],
+ "sequence_id": 26.0,
+ "shortcuts": [],
+ "title": "Door To Door",
+ "workspace_icon": "/assets/enp_theme/images/d2d.svg"
+}

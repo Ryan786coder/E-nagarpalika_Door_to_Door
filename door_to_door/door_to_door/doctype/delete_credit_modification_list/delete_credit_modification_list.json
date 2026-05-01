@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "creation": "2025-07-23 16:00:30.141923",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "fiscal_year",
+  "month",
+  "receipt_date",
+  "credit_id",
+  "column_break_xeoi",
+  "receipt_number",
+  "fees_amount",
+  "door_to_door_id"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Month",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Receipt Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fees_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Fees Amount",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_xeoi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receipt_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Receipt Number",
+   "length": 25,
+   "read_only": 1
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Data",
+   "label": "Door To Door ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "credit_id",
+   "fieldtype": "Data",
+   "label": "Credit ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fiscal_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Fiscal Year",
+   "options": "Fiscal Year",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-07-31 11:41:05.558091",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Delete Credit Modification List",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

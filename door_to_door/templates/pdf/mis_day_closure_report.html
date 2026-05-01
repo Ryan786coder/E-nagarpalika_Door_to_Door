@@ -1,0 +1,89 @@
+<html>
+<head>
+    <style>      
+        @media print {
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 12px;
+            }
+            #header {
+                background: #D8BFD8;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 20px;
+                font-size: 24px;
+                border-radius: 5px;
+            }
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+            }
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 8px;
+                font-size: 12px;
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+        }
+        .highlight {
+            background-color: #FFB400;
+        }
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <p id="header">{{ _('Door To Door Day Closure Report') }}</p>
+    <div class="clearfix" style="margin-bottom:20px;">
+        <div class="highlight" style="width:20%; float: left;">
+            <p><b>{{ _('Day Closure Date') }}</b></p>
+        </div>
+        <div style="float: left; width:30%;">
+            <p>{{ day_closure_date }}</p>
+        </div>
+    </div>
+
+    {% if title == "collection_summary" %}
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{ _('Transaction ID') }}</th>
+                <th>{{ _('Door to Door ID') }}</th>
+                <th>{{ _('Name') }}</th>
+                <th>{{ _('Mobile No.') }}</th>
+                <th>{{ _('Total Amount') }}</th>
+                <th>{{ _('Transaction Date') }}</th>
+                <th>{{ _('Day Closure Status') }}</th>
+                <th>{{ _('Day Closure Date') }}</th>
+                <th>{{ _('Day Closure By') }}</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ transaction.name or '' }}</td>
+                <td>{{ transaction.d2did or '' }}</td>
+                <td>{{ transaction.applicant_name_in_english or '' }}</td>
+                <td>{{ transaction.mobile_number or '' }}</td>
+                <td>{{ transaction.amount or '' }}</td>
+                <td>{{ transaction.posting_date or '' }}</td>
+                <td>{{ transaction.is_day_closed or '' }}</td>
+                <td>{{ transaction.day_closure_date or '' }}</td>
+                <td>{{ transaction.day_closure_by or '' }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>  
+    {% endif %}
+</body>
+</html>

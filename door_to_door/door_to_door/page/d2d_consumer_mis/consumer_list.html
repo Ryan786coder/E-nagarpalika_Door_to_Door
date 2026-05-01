@@ -1,0 +1,64 @@
+
+<div class="cash-total-section">
+    <div class="styled-table">
+        <table style="width: 100%; border-collapse: collapse;">
+            <thead>
+                <tr>
+                    <th style="width: 100px;">ULB Code</th>
+                    <th style="width: 120px;">Connection ID</th>
+                    <th style="width: 200px;">Consumer Name</th>
+                    <th style="width: 200px;">Amount</th>
+                    <th style="width: 80px;">  Ward  </th>
+                    <th style="width: 80px;">  Zone  </th>
+                    <th style="width: 120px;">  Colony  </th>
+                    <th style="width: 180px;">Address</th>
+                    <th style="width: 150px;">Mobile No.</th>
+                    <th style="width: 150px;">Old ID</th>
+                    <th style="width: 150px;">Property ID</th>
+                    <th></th>
+                    
+                    <!-- <th style="width: 80px;"> View</th> -->
+
+                    <!-- <th style="width: 100px;">Transaction Date</th>
+                    <th style="width: 100px;">Transaction Time</th>
+                    <th style="width: 120px;">Day Closure Status</th>
+                    <th style="width: 100px;">Closure Date</th> -->
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in table_data.data %}
+                <tr data-transaction_date="{{ row.transaction_date }}" data-name="{{ row.name }}"
+                data-transaction_time="{{ row.transaction_time }}" 
+                data-day_closure_status="{{ row.day_closure_status }}" 
+                data-closure_date="{{ row.closure_date }}" 
+                onclick="handleRowClick(event)">
+                    <td>{{ row.ulb }}</td>
+                    <td>{{ row.name }}</td>
+                    <td>{{ row.applicant_name_in_english }}</td>
+                    <td>{{ row.rate }}</td>
+                    <td>{{row.ward}}</td>
+                    <td>{{row.zone}}</td>
+                    <td>{{row.colony}}</td>
+                    <td>{{ row.address }}</td>
+                    <td>{{ row.mobile_number }}</td>
+                    <td>{{ row.old_door_to_door_id }}</td>
+                    <td>{{ row.property_id }}</td>
+        
+                    <td>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 2a8 8 0 105.3 14.3l5.4 5.4a1 1 0 001.4-1.4l-5.4-5.4A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/>
+                        </svg>
+                    </td>
+                    
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <!-- <div class="pagination-controls">
+        <button class="prev">Previous</button>
+        <span id="page-info"></span>
+        <button class="next">Next</button>
+    </div> -->
+    
+</div>

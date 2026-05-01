@@ -1,0 +1,344 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:AI-CI-{application_number}-{######}",
+ "creation": "2025-09-24 12:46:28.492426",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "application_detail_tab",
+  "application_detail_section",
+  "application_no",
+  "column_break_atwc",
+  "status",
+  "section_break_ljmn",
+  "ulb",
+  "colony1",
+  "adhaar_number",
+  "start_date",
+  "column_break_jjzl",
+  "d2d_connection_id",
+  "consumer_name",
+  "samagra_id",
+  "column_break_wnzd",
+  "property_id",
+  "ward1",
+  "connection_type",
+  "column_break_cjuh",
+  "zone1",
+  "mobile_num1",
+  "email_id",
+  "action_tab",
+  "section_break_mysi",
+  "application_number",
+  "column_break_ipqg",
+  "applied_by",
+  "column_break_hxsd",
+  "city_ulb",
+  "section_break_tnyg",
+  "preview_document",
+  "section_break_rlmd",
+  "property_type",
+  "column_break_msxg",
+  "rate_type",
+  "column_break_gjfv",
+  "rate_zone",
+  "rate",
+  "column_break_xgfm",
+  "usage_factor",
+  "usage_factor_text",
+  "section_break_xaun",
+  "document_status",
+  "column_break_jzcu"
+ ],
+ "fields": [
+  {
+   "fieldname": "application_detail_tab",
+   "fieldtype": "Tab Break",
+   "label": "Application Detail"
+  },
+  {
+   "fieldname": "application_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Application Detail"
+  },
+  {
+   "fieldname": "application_no",
+   "fieldtype": "HTML",
+   "label": "Application No",
+   "options": "<label>Application No:</label> <b>{{ doc.application_number }}</b>\n"
+  },
+  {
+   "fieldname": "column_break_atwc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "label": "Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_ljmn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "colony1",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "adhaar_number",
+   "fieldtype": "Data",
+   "label": "Adhaar Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_num1",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jjzl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "d2d_connection_id",
+   "fieldtype": "Data",
+   "label": "D2D Connection ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "label": "Samagra ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wnzd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "label": "Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward1",
+   "fieldtype": "Data",
+   "label": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "label": "Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cjuh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone1",
+   "fieldtype": "Data",
+   "label": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Usage Factor",
+   "options": "D2D Usage Factor"
+  },
+  {
+   "fieldname": "applied_by",
+   "fieldtype": "Data",
+   "label": "Applied By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "city_ulb",
+   "fieldtype": "Data",
+   "label": "City/ ULB Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "action_tab",
+   "fieldtype": "Tab Break",
+   "label": "Action",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_mysi",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_ipqg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hxsd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_xaun",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "document_status",
+   "fieldtype": "Select",
+   "label": "Document Status",
+   "options": "\nIn Progress\nApproved\nRejected",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Data",
+   "label": "Application Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jzcu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_rlmd",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_xgfm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Property Type",
+   "options": "D2D Property Type"
+  },
+  {
+   "fieldname": "column_break_msxg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rate_type",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Rate Type",
+   "options": "D2D Rate Type"
+  },
+  {
+   "fieldname": "column_break_gjfv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rate_zone",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Rate Zone",
+   "options": "Rate Zone"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Rate"
+  },
+  {
+   "fetch_from": "usage_factor.usage_factor_test",
+   "fieldname": "usage_factor_text",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Usage Factor Text",
+   "options": "D2D Usage Factor"
+  },
+  {
+   "fieldname": "section_break_tnyg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "preview_document",
+   "fieldtype": "Button",
+   "label": "Preview Document"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Data",
+   "label": "Start Date",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-07 12:32:21.175162",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Citizen Side Action Item",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

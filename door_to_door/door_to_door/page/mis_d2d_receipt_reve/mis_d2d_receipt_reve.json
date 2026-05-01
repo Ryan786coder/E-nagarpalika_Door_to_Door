@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-11-21 12:14:45.532583",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-11-28 15:29:15.105058",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "mis-d2d-receipt-reve",
+ "owner": "Administrator",
+ "page_name": "mis-d2d-receipt-reve",
+ "roles": [
+  {
+   "role": "D2D Administrator"
+  },
+  {
+   "role": "D2D CMO"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "MIS D2D Receipt Reverse "
+}

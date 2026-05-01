@@ -1,0 +1,70 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-16 14:33:52.687634",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tax_code",
+  "taxheaddesc",
+  "cr_gl",
+  "column_break_wwqy",
+  "taxheaddesc_hi",
+  "dr_gl"
+ ],
+ "fields": [
+  {
+   "fieldname": "tax_code",
+   "fieldtype": "Data",
+   "label": "Tax Code"
+  },
+  {
+   "fieldname": "taxheaddesc",
+   "fieldtype": "Data",
+   "label": "Taxheaddesc"
+  },
+  {
+   "fieldname": "column_break_wwqy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "taxheaddesc_hi",
+   "fieldtype": "Data",
+   "label": "Taxheaddesc(in Hindi)"
+  },
+  {
+   "fieldname": "cr_gl",
+   "fieldtype": "Data",
+   "label": "Cr GL"
+  },
+  {
+   "fieldname": "dr_gl",
+   "fieldtype": "Data",
+   "label": "Dr GL "
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-16 14:55:15.505300",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Tax Code",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

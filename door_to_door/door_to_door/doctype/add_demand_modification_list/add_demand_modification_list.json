@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-09-24 15:31:06.605872",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_olwr",
+  "month",
+  "posting_date",
+  "column_break_pzyh",
+  "type",
+  "amount",
+  "section_break_r4wv",
+  "column_break_ctsp",
+  "document_type",
+  "door_to_door_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Month",
+   "options": "\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar"
+  },
+  {
+   "fieldname": "document_type",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Document Type"
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Door To Door ID"
+  },
+  {
+   "fieldname": "column_break_pzyh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_r4wv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_ctsp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_olwr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "FEES\nPENALTY"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount"
+  },
+  {
+   "default": "now",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-19 18:43:04.192457",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Add Demand Modification List",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

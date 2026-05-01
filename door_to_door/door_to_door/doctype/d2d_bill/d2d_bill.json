@@ -1,0 +1,241 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "DB-.{ulb}.-.############",
+ "creation": "2025-09-18 16:20:21.781679",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "d2d_id",
+  "reversed",
+  "column_break_yyns",
+  "month",
+  "assessment_year",
+  "active",
+  "section_break_xmgo",
+  "bill_date",
+  "consumer_name",
+  "aadhar_number",
+  "mobile_number",
+  "property_type",
+  "rate_zone",
+  "rate_type",
+  "usage_factor",
+  "column_break_oqln",
+  "due_date",
+  "address",
+  "ward",
+  "zone",
+  "colony",
+  "connection_date",
+  "billing_type"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB",
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "reversed",
+   "fieldtype": "Check",
+   "label": "reversed",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_yyns",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "search_index": 1
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "label": "Assessment Year",
+   "options": "Fiscal Year",
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_xmgo",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "bill_date",
+   "fieldtype": "Date",
+   "label": "Bill Date"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "aadhar_number",
+   "fieldtype": "Data",
+   "label": "Aadhar Number"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "column_break_oqln",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "connection_date",
+   "fieldtype": "Date",
+   "label": "Connection Date"
+  },
+  {
+   "fieldname": "d2d_id",
+   "fieldtype": "Link",
+   "label": "D2D ID",
+   "options": "D2D Connection",
+   "search_index": 1
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Data",
+   "label": "Property Type",
+   "options": "D2D Property Type"
+  },
+  {
+   "fieldname": "rate_zone",
+   "fieldtype": "Data",
+   "label": "Rate Zone",
+   "options": "Rate Zone"
+  },
+  {
+   "fieldname": "rate_type",
+   "fieldtype": "Data",
+   "label": "Rate Type",
+   "options": "D2D Rate Type"
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Data",
+   "label": "Usage Factor",
+   "options": "D2D Usage Factor"
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Select",
+   "label": "Billing Type",
+   "options": "\nYearly\nMonthly"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-22 12:29:49.454992",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Bill",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Administrator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

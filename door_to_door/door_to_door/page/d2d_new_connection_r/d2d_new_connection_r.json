@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-08-21 12:53:37.110813",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-09-09 18:52:06.222865",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "d2d-new-connection-r",
+ "owner": "Administrator",
+ "page_name": "d2d-new-connection-r",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "D2D CMO"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "D2D New Connection Report"
+}

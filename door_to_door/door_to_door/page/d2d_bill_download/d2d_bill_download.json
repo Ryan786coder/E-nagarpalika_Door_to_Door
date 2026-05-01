@@ -1,0 +1,32 @@
+{
+ "content": null,
+ "creation": "2024-10-24 18:28:21.010069",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 3,
+ "modified": "2025-09-10 11:47:11.654591",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "d2d-bill-download",
+ "owner": "Administrator",
+ "page_name": "d2d-bill-download",
+ "roles": [
+  {
+   "role": "D2D Clerk"
+  },
+  {
+   "role": "D2D HOD"
+  },
+  {
+   "role": "D2D CMO"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Bill Download"
+}

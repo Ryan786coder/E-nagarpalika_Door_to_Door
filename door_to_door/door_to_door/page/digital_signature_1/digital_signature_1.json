@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2025-09-23 18:28:50.164870",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-09-23 18:28:50.164870",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "digital-signature-1",
+ "owner": "Administrator",
+ "page_name": "digital-signature-1",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "D2D CMO"
+  },
+  {
+   "role": "D2D Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Digital Signature"
+}

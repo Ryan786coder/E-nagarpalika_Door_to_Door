@@ -1,0 +1,93 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-17 16:35:43.898466",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "name_in_english",
+  "name_in_hindi",
+  "fatherhusband_namein_english",
+  "fatherhusband_namein_hindi",
+  "mobile_number",
+  "email_id",
+  "samagra_id",
+  "aadhaar_number",
+  "property_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "name_in_english",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name in English",
+   "reqd": 1
+  },
+  {
+   "fieldname": "name_in_hindi",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name in Hindi",
+   "reqd": 1
+  },
+  {
+   "fieldname": "fatherhusband_namein_english",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Father/Husband Name(In English)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "fatherhusband_namein_hindi",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Father/Husband Name(In Hindi)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Phone",
+   "in_list_view": 1,
+   "label": "Mobile Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Email ID"
+  },
+  {
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Samagra ID"
+  },
+  {
+   "fieldname": "aadhaar_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Aadhaar Number"
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Property ID",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-07-17 16:57:09.003010",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Details of Applicant List",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

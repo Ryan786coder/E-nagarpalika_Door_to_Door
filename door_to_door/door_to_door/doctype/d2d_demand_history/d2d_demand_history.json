@@ -1,0 +1,399 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-12-27 13:47:18.693011",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "add_deamnd_section",
+  "system_generated",
+  "docnumber",
+  "d2did",
+  "seq",
+  "ass_year",
+  "zmonth",
+  "due_date",
+  "status",
+  "ref_no",
+  "posting_date",
+  "tran_id",
+  "demand_master_id",
+  "column_break_fsuu",
+  "oldid",
+  "ulb",
+  "zone",
+  "ward",
+  "bill_year",
+  "bill_date",
+  "remark",
+  "create_date",
+  "create_by",
+  "create_time",
+  "fees_section_section",
+  "doc_type",
+  "fees_amount",
+  "penalty_amount",
+  "column_break_ekoh",
+  "fees_type",
+  "amount",
+  "clearing_section_section",
+  "cleared",
+  "clearing_date",
+  "column_break_gbzi",
+  "clearing_time",
+  "clear",
+  "delete_demand_section",
+  "document_reversed",
+  "reversed_by",
+  "reversed_remark",
+  "delete_demand",
+  "column_break_smar",
+  "reversed_date",
+  "reversed_time",
+  "settlement",
+  "settlement_fees",
+  "balance_fees",
+  "column_break_srfl",
+  "settlement_penalty",
+  "balance_penalty",
+  "arrear_section_section",
+  "arrear_fees",
+  "column_break_ryzr",
+  "arrear_balance",
+  "column_break_qrtg",
+  "settlement_arrear"
+ ],
+ "fields": [
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "label": "Total Amount"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "oldid",
+   "fieldtype": "Data",
+   "label": "Door To Door Old Id"
+  },
+  {
+   "fieldname": "seq",
+   "fieldtype": "Data",
+   "label": "SEQ"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "ZONE",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "bill_year",
+   "fieldtype": "Data",
+   "label": "Billing Year",
+   "search_index": 1
+  },
+  {
+   "fieldname": "zmonth",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12"
+  },
+  {
+   "fieldname": "bill_date",
+   "fieldtype": "Date",
+   "label": "Bill Date"
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date"
+  },
+  {
+   "fieldname": "doc_type",
+   "fieldtype": "Data",
+   "label": "Document Type"
+  },
+  {
+   "fieldname": "fees_type",
+   "fieldtype": "Select",
+   "label": "Fees Type",
+   "options": "Fees\nPenalty\nFees&Penalty"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "label": "Status"
+  },
+  {
+   "fieldname": "create_time",
+   "fieldtype": "Time",
+   "label": "Create Time"
+  },
+  {
+   "fieldname": "create_by",
+   "fieldtype": "Data",
+   "label": "Create By"
+  },
+  {
+   "fieldname": "ref_no",
+   "fieldtype": "Data",
+   "label": "Ref No"
+  },
+  {
+   "default": "0",
+   "fieldname": "cleared",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cleared",
+   "search_index": 1
+  },
+  {
+   "fieldname": "clearing_date",
+   "fieldtype": "Date",
+   "label": "Clearing Date"
+  },
+  {
+   "fieldname": "clearing_time",
+   "fieldtype": "Time",
+   "label": "Clearing Time"
+  },
+  {
+   "fieldname": "tran_id",
+   "fieldtype": "Data",
+   "label": "Tran Id"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "ass_year",
+   "fieldtype": "Link",
+   "label": "Financial Year",
+   "options": "Fiscal Year",
+   "search_index": 1
+  },
+  {
+   "fieldname": "add_deamnd_section",
+   "fieldtype": "Section Break",
+   "label": "Add Demand"
+  },
+  {
+   "fieldname": "delete_demand_section",
+   "fieldtype": "Section Break",
+   "label": "Delete Demand"
+  },
+  {
+   "fieldname": "document_reversed",
+   "fieldtype": "Data",
+   "label": "Document Reversed"
+  },
+  {
+   "fieldname": "reversed_date",
+   "fieldtype": "Date",
+   "label": "Reversed Date"
+  },
+  {
+   "fieldname": "reversed_time",
+   "fieldtype": "Time",
+   "label": "Reversed Time"
+  },
+  {
+   "fieldname": "reversed_by",
+   "fieldtype": "Data",
+   "label": "Reversed By"
+  },
+  {
+   "fieldname": "reversed_remark",
+   "fieldtype": "Small Text",
+   "label": "Reversed Remark"
+  },
+  {
+   "fieldname": "docnumber",
+   "fieldtype": "Int",
+   "label": "Doc Number",
+   "length": 25,
+   "options": "D2D Connection"
+  },
+  {
+   "fieldname": "d2did",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Door To Door Id",
+   "options": "D2D Connection",
+   "search_index": 1
+  },
+  {
+   "fieldname": "create_date",
+   "fieldtype": "Date",
+   "label": "Create Date"
+  },
+  {
+   "fieldname": "fees_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Fees Amount",
+   "search_index": 1
+  },
+  {
+   "fieldname": "penalty_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Penalty Amount",
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_demand",
+   "fieldtype": "Check",
+   "label": "Delete Demand"
+  },
+  {
+   "fieldname": "settlement",
+   "fieldtype": "Section Break",
+   "label": "Settlement"
+  },
+  {
+   "fieldname": "settlement_fees",
+   "fieldtype": "Currency",
+   "label": "Settlement Fees",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_srfl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "settlement_penalty",
+   "fieldtype": "Float",
+   "label": "Settlement Penalty",
+   "search_index": 1
+  },
+  {
+   "fieldname": "balance_fees",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Balance_fees",
+   "search_index": 1
+  },
+  {
+   "fieldname": "balance_penalty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Balance Penalty",
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "system_generated",
+   "fieldtype": "Check",
+   "label": "System Generated"
+  },
+  {
+   "fieldname": "column_break_fsuu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fees_section_section",
+   "fieldtype": "Section Break",
+   "label": "Fees Section"
+  },
+  {
+   "fieldname": "column_break_ekoh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clearing_section_section",
+   "fieldtype": "Section Break",
+   "label": "Clearing Section"
+  },
+  {
+   "fieldname": "column_break_gbzi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_smar",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "arrear_section_section",
+   "fieldtype": "Section Break",
+   "label": "Arrear Section"
+  },
+  {
+   "fieldname": "arrear_fees",
+   "fieldtype": "Data",
+   "label": "Arrear Fees"
+  },
+  {
+   "fieldname": "column_break_ryzr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "arrear_balance",
+   "fieldtype": "Data",
+   "label": "Balance Arrear"
+  },
+  {
+   "fieldname": "column_break_qrtg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "settlement_arrear",
+   "fieldtype": "Data",
+   "label": "Settlement Arrear"
+  },
+  {
+   "default": "0",
+   "fieldname": "clear",
+   "fieldtype": "Check",
+   "label": "clear"
+  },
+  {
+   "fieldname": "demand_master_id",
+   "fieldtype": "Data",
+   "label": "Demand Master ID"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-01-06 17:40:01.986478",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Demand History",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

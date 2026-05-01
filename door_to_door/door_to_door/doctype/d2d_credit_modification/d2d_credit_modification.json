@@ -1,0 +1,340 @@
+{
+ "actions": [],
+ "autoname": "CMD2D-.#########",
+ "creation": "2025-02-06 18:52:22.865037",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_tab",
+  "consumer_detail_section",
+  "ulb",
+  "ward",
+  "column_break_ijlw",
+  "d2d_id",
+  "colony",
+  "column_break_psju",
+  "old_id",
+  "address",
+  "column_break_rfjy",
+  "consumer_name",
+  "zone",
+  "section_break_dirc",
+  "add_credit",
+  "column_break_mdnh",
+  "delete_credit",
+  "add_credit_section",
+  "credit_list_add_table",
+  "delete_credit_list",
+  "credit_list_delete_table",
+  "comment_section",
+  "remark",
+  "column_break_jsxy",
+  "total_amount",
+  "attach_document_section",
+  "attach_document",
+  "column_break_qhmd",
+  "column_break_jlhl",
+  "d_attach_document",
+  "amended_from",
+  "door_to_door_id",
+  "naming_series",
+  "section_break_fvfq",
+  "column_break_eqxd",
+  "column_break_vdnv",
+  "column_break_wkrk",
+  "column_break_cjds",
+  "column_break_asug",
+  "add_credit_button",
+  "delete_credit_button"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_tab",
+   "fieldtype": "Tab Break",
+   "label": "Search"
+  },
+  {
+   "fieldname": "consumer_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Consumer Details"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ijlw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 2,
+   "fieldname": "d2d_id",
+   "fieldtype": "Link",
+   "label": "Door To Door ID",
+   "options": "D2D Connection",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_rfjy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_psju",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "old_id",
+   "fieldtype": "Data",
+   "label": "Old D2D ID",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_dirc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "column_break_mdnh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "comment_section",
+   "fieldtype": "Section Break",
+   "label": "Comment"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attach_document_section",
+   "fieldtype": "Section Break",
+   "label": "Attach Document"
+  },
+  {
+   "description": "<div style=\"color: red; font-weight: bold;\">Supported Formats: .jpg, .png, .svg, .pdf | Max File Size: 10MB</div>",
+   "fieldname": "attach_document",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Attach Document",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qhmd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jlhl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.delete_demand==1",
+   "fieldname": "d_attach_document",
+   "fieldtype": "Section Break",
+   "label": "Attach Document"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "D2D Demand Modification",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Door to Door ID",
+   "read_only": 1
+  },
+  {
+   "default": "DMND-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "series",
+   "options": "DMND-"
+  },
+  {
+   "fieldname": "section_break_fvfq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_eqxd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vdnv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wkrk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_cjds",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_asug",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "add_credit",
+   "fieldtype": "Check",
+   "label": "Add Credit"
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_credit",
+   "fieldtype": "Check",
+   "label": "Delete Credit"
+  },
+  {
+   "depends_on": "eval:doc.add_credit==1;",
+   "fieldname": "add_credit_section",
+   "fieldtype": "Section Break",
+   "label": "Add Credit"
+  },
+  {
+   "depends_on": "eval:doc.add_credit && doc.__islocal",
+   "fieldname": "add_credit_button",
+   "fieldtype": "Button",
+   "label": "Add Credit"
+  },
+  {
+   "depends_on": "eval:doc.delete_credit && doc.__islocal",
+   "fieldname": "delete_credit_button",
+   "fieldtype": "Button",
+   "label": "Delete Credit"
+  },
+  {
+   "depends_on": "eval:doc.delete_credit==1",
+   "fieldname": "delete_credit_list",
+   "fieldtype": "Section Break",
+   "label": "Delete List"
+  },
+  {
+   "fieldname": "column_break_jsxy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "read_only": 1
+  },
+  {
+   "depends_on": "add_credit",
+   "fieldname": "credit_list_add_table",
+   "fieldtype": "Table",
+   "options": "D2D Add Credit Modification List"
+  },
+  {
+   "depends_on": "delete_credit",
+   "fieldname": "credit_list_delete_table",
+   "fieldtype": "Table",
+   "options": "Delete Credit Modification List"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-25 15:28:42.973876",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Credit Modification",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

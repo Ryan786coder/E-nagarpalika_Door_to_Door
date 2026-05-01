@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2024-11-09 21:27:17.184183",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-11-21 17:04:46.059405",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "d2d-delete-bill-paym",
+ "owner": "Administrator",
+ "page_name": "d2d-delete-bill-paym",
+ "roles": [
+  {
+   "role": "D2D HOD"
+  },
+  {
+   "role": "D2D CMO"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Delete Bill Payment Receipt"
+}

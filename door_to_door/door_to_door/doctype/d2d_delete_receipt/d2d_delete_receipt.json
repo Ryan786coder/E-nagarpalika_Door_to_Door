@@ -1,0 +1,233 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-17 12:14:09.513917",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "delete_receipt_section",
+  "connection_id",
+  "search",
+  "column_break_swhv",
+  "reciept_number",
+  "column_break_lzok",
+  "mobile_number",
+  "list_section",
+  "list",
+  "receipt_detail_list",
+  "details_of_transaction_section",
+  "receipt_no",
+  "receipt_date",
+  "transaction_time",
+  "payment_mode",
+  "paid_amount",
+  "remark",
+  "column_break_oiyd",
+  "tr_connection_id",
+  "owner_name",
+  "address",
+  "mobile_no",
+  "rebate",
+  "column_break_sppa",
+  "ward",
+  "zone",
+  "colony",
+  "email",
+  "lok_adalat_discount",
+  "comment_section",
+  "tr_remark",
+  "section_break_cgck",
+  "attach_document"
+ ],
+ "fields": [
+  {
+   "fieldname": "delete_receipt_section",
+   "fieldtype": "Section Break",
+   "label": "Delete Receipt"
+  },
+  {
+   "fieldname": "connection_id",
+   "fieldtype": "Data",
+   "label": "Connection ID"
+  },
+  {
+   "fieldname": "column_break_swhv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reciept_number",
+   "fieldtype": "Data",
+   "label": "Reciept Number"
+  },
+  {
+   "fieldname": "column_break_lzok",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "list_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "list",
+   "fieldtype": "Table",
+   "label": "List",
+   "options": "D2D list"
+  },
+  {
+   "fieldname": "receipt_detail_list",
+   "fieldtype": "Table",
+   "label": "Receipt Detail List",
+   "options": "D2D Receipt Detail List"
+  },
+  {
+   "fieldname": "details_of_transaction_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Transaction"
+  },
+  {
+   "fieldname": "receipt_no",
+   "fieldtype": "Read Only",
+   "label": "Receipt No."
+  },
+  {
+   "fieldname": "receipt_date",
+   "fieldtype": "Read Only",
+   "label": "Receipt Date"
+  },
+  {
+   "fieldname": "transaction_time",
+   "fieldtype": "Read Only",
+   "label": "Transaction Time"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Read Only",
+   "label": "Payment Mode"
+  },
+  {
+   "fieldname": "paid_amount",
+   "fieldtype": "Read Only",
+   "label": "Paid Amount"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Read Only",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "column_break_oiyd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tr_connection_id",
+   "fieldtype": "Read Only",
+   "label": "Connection ID"
+  },
+  {
+   "fieldname": "owner_name",
+   "fieldtype": "Read Only",
+   "label": "Owner Name"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Read Only",
+   "label": "Address"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Read Only",
+   "label": "Mobile No."
+  },
+  {
+   "fieldname": "rebate",
+   "fieldtype": "Read Only",
+   "label": "Rebate "
+  },
+  {
+   "fieldname": "column_break_sppa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Read Only",
+   "label": "Ward"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Read Only",
+   "label": "Zone"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Read Only",
+   "label": "Colony"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Read Only",
+   "label": "Email"
+  },
+  {
+   "fieldname": "lok_adalat_discount",
+   "fieldtype": "Read Only",
+   "label": "Lok Adalat Discount"
+  },
+  {
+   "fieldname": "comment_section",
+   "fieldtype": "Section Break",
+   "label": "Comment"
+  },
+  {
+   "fieldname": "tr_remark",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_cgck",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "attach_document",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Attach Document",
+   "reqd": 1
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-17 15:18:04.292720",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Delete Receipt",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

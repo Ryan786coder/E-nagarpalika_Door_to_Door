@@ -1,0 +1,43 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Custom HTML Block",
+  "html": "<div id=\"task_table_container\">\n  <h3>Action Item</h3>\n  <table class=\"table table-bordered table-condensed\" id=\"task_table\"></table>\n</div>\n",
+  "modified": "2025-01-22 17:29:05.109838",
+  "name": "D2D Action Item",
+  "private": 0,
+  "roles": [
+   {
+    "parent": "D2D Action Item",
+    "parentfield": "roles",
+    "parenttype": "Custom HTML Block",
+    "role": "System Manager"
+   },
+   {
+    "parent": "D2D Action Item",
+    "parentfield": "roles",
+    "parenttype": "Custom HTML Block",
+    "role": "D2D CMO"
+   },
+   {
+    "parent": "D2D Action Item",
+    "parentfield": "roles",
+    "parenttype": "Custom HTML Block",
+    "role": "D2D HOD"
+   }
+  ],
+  "script": "frappe.call({\n    method: \"door_to_door.api.action_item.get_pending_action\",\n    args: {},\n    callback: function (response) {\n        if (response.message) {\n            const [doorToDoorRegisters, actionItems] = response.message; // Destructure the response\n            if (doorToDoorRegisters && actionItems) {\n                populateTaskTable(doorToDoorRegisters, actionItems);\n            } else {\n                console.error(\"Invalid response structure: Missing required data.\");\n            }\n        } else {\n            console.error(\"No task list data found.\");\n        }\n    },\n    error: function (xhr, status, error) {\n        console.error(\"Error fetching task list:\", error);\n    }\n});\n\nfunction populateTaskTable(doorToDoorRegisters, actionItems) {\n    doorToDoorRegisters = doorToDoorRegisters.slice(0, 5);\n    var taskTable = root_element.querySelector(\"#task_table\");\n    var tableHTML = `\n        <style>\n            #task_table {\n                width: 100%;\n                margin: 20px 0;\n                border-collapse: collapse;\n                border-radius: 12px;\n                border: 1px solid #e0e0e0;\n            }\n            #task_table th, #task_table td {\n                padding: 12px 15px;\n                text-align: left;\n                border: 1px solid #e0e0e0;\n            }\n            #task_table th {\n                background-color: #eef2ff;\n                border-bottom: 2px solid #e0e0e0;\n                font-weight: 600;\n            }\n            #task_table tr:hover {\n                background-color: #f5f5f5;\n            }\n            .status-badge {\n                display: inline-block;\n                padding: 5px 10px;\n                border-radius: 12px;\n                font-size: 12px;\n                font-weight: bold;\n                color: white;\n            }\n            .status-under-review {\n                background-color: #174897;\n            }\n            .status-approved {\n                background-color: #28a745;\n            }\n        </style>\n        <table id=\"task_table\">\n            <thead>\n                <tr>\n                    <th width=\"13%\">Type</th>\n                    <th width=\"22%\">Application No / Temp No</th>\n                    <th width=\"22%\">Applicant Name</th>\n                    <th width=\"13%\">Status</th>\n                </tr>\n            </thead>\n            <tbody>\n    `;\n\n    doorToDoorRegisters.forEach(function (task) {\n        const actionItem = actionItems.find(item => item.noc_application_id === task.name);\n        tableHTML += `\n            <tr class=\"clickable-row\" data-task-id=\"${task.name}\" data-action-item=\"${actionItem?.action_item_name || ''}\">\n                <td>NOC</td>\n                <td>${task.name}</td>\n                <td>${task.consumer_name}</td>\n                <td>${task.workflow_state}</td>\n            </tr>\n        `;\n    });\n\n    tableHTML += `</tbody></table>`;\n    taskTable.innerHTML = tableHTML;\n\n    // Attach event listeners for each row\n    taskTable.querySelectorAll(\".clickable-row\").forEach(function (row) {\n        row.addEventListener(\"click\", function () {\n            const taskId = this.getAttribute(\"data-task-id\");\n            const actionItemName = this.getAttribute(\"data-action-item\");\n\n            if (actionItemName) {\n                // Redirect to the existing action item\n                window.location.href = `/app/action-item/${actionItemName}`;\n            } else {\n                console.error(`No action item found for task ID: ${taskId}`);\n            }\n        });\n    });\n}\n",
+  "style": ".status-indicator {\n        background-color: transparent;\n        color: var(--primary);\n    }"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Custom HTML Block",
+  "html": "<div id=\"task_summary_container\">\n  <table class=\"table table-bordered table-condensed\" id=\"task_table\"></table>\n</div>",
+  "modified": "2025-08-19 16:23:04.921139",
+  "name": "Door To Door Number Card",
+  "private": 0,
+  "roles": [],
+  "script": "frappe.call({\n    method: \"door_to_door.api.action_item.get_combined_action_counts\",\n    callback: function (response) {\n        if (response.message) {\n            populateTaskSummary(response.message);\n        } else {\n            console.error(\"No task data found.\");\n        }\n    },\n    error: function (xhr, status, error) {\n        console.error(\"Error fetching task list:\", error);\n    },\n});\n\nfunction populateTaskSummary(tasks) {\n    if (tasks && Object.keys(tasks).length !== 0) {\n        getSummaryCardHtml(tasks);\n    } else {\n        getEmptyState();\n    }\n}\n\nfunction getEmptyState() {\n    var container = root_element.querySelector(\"#task_summary_container\");\n    var taskSummary = root_element.querySelector(\"#task_summary\");\n\n    if (taskSummary) {\n        container.removeChild(taskSummary);\n    }\n    var para = document.createElement('p');\n    para.innerHTML = \"No Data\";\n    container.appendChild(para);\n}\n\nfunction getSummaryCardHtml(tasks) {\n    var container = root_element.querySelector(\"#task_summary_container\");\n    var summaryHTML = `\n        <style>\n            .summary-card {\n                background-color: #ffffff;\n                padding: 20px;\n                border-radius: 20px;\n                border: 1px solid #000000;\n                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);\n                text-align: center;\n                margin: 10px;\n                color: #333;\n                cursor: pointer;\n                transition: transform 0.2s ease;\n                display: flex;\n                flex-direction: column;\n                justify-content: center;\n                align-items: center;\n                width: 230px;\n                height: 100px;\n            }\n            .summary-card:hover {\n                transform: scale(1.05);\n                box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);\n            }\n            .card-title {\n                font-size: 14px;\n                font-weight: 600;\n                color: #174897;\n                text-align: center;\n            }\n            .card-count {\n                font-size: 36px;\n                font-weight: bold;\n                color: #174897;\n            }\n            .card-row {\n                display: flex;\n                flex-wrap: wrap;\n                gap: 10px;\n                justify-content: flex-start;\n            }\n            .card-row .summary-card {\n                flex: 1 1 22%;\n                max-width: 22%;\n            }\n        </style>\n        <div class=\"card-row\">\n    `;\n    \n    Object.entries(tasks).forEach(([status, count]) => {\n        summaryHTML += `\n            <div class=\"summary-card\" onclick=\"redirectToFilteredList('${status}')\">\n                <div class=\"card-title\">${status}</div>\n                <div class=\"card-count\">${count}</div>\n            </div>\n        `;\n    });\n\n    summaryHTML += `</div>`;\n    container.innerHTML = summaryHTML;\n}\n\n// ✅ Corrected: filter by status field\nwindow.redirectToFilteredList = function(status) {\n    frappe.set_route(\"List\", \"Action item\", { status: status });\n};\n",
+  "style": ""
+ }
+]

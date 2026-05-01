@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-09-24 11:37:52.628967",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-09-24 11:38:34.210006",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "citizen-action-item",
+ "owner": "Administrator",
+ "page_name": "citizen-action-item",
+ "roles": [
+  {
+   "role": "D2D Clerk"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Citizen Action Item"
+}

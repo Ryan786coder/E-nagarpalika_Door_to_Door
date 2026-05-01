@@ -1,0 +1,111 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-16 16:48:49.343591",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "consumer_id",
+  "old_id",
+  "name1",
+  "address",
+  "ward",
+  "zone",
+  "colony",
+  "mobile_no",
+  "property_type",
+  "connection_usage_sub_type",
+  "rate_zone",
+  "quantity_in_ton_kg_area"
+ ],
+ "fields": [
+  {
+   "fieldname": "consumer_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Consumer ID"
+  },
+  {
+   "fieldname": "old_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Old ID"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Address"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Zone ",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile No"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Property Type"
+  },
+  {
+   "fieldname": "connection_usage_sub_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Connection usage sub type"
+  },
+  {
+   "fieldname": "rate_zone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Rate Zone"
+  },
+  {
+   "fieldname": "quantity_in_ton_kg_area",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Quantity (In Ton, KG, Area)"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-07-18 15:04:57.004743",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Cashdesk Screen List",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

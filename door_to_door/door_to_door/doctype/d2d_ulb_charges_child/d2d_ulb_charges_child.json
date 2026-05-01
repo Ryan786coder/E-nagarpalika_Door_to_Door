@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-09-23 17:11:10.541272",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "tax_code",
+  "tax_code_description",
+  "tax_code_description_hindi",
+  "credit_account",
+  "debit_account",
+  "debit",
+  "credit"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "tax_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tax Code"
+  },
+  {
+   "columns": 1,
+   "fieldname": "tax_code_description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tax Code description"
+  },
+  {
+   "columns": 1,
+   "fieldname": "tax_code_description_hindi",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tax Code Description Hindi"
+  },
+  {
+   "columns": 2,
+   "fieldname": "credit_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Credit Account",
+   "options": "Account"
+  },
+  {
+   "columns": 2,
+   "fieldname": "debit_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Debit Account",
+   "options": "Account"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "debit",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Debit"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "credit",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Credit"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-11-25 15:47:10.134204",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D ULB Charges Child",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

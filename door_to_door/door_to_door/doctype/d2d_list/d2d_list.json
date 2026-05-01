@@ -1,0 +1,117 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-17 12:25:09.098849",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "column_break_vykt",
+  "consumer_id",
+  "old_id",
+  "name1",
+  "address",
+  "ward",
+  "zone",
+  "colony",
+  "mobile_no",
+  "market_id",
+  "rate",
+  "area"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_vykt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "consumer_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Consumer ID"
+  },
+  {
+   "columns": 1,
+   "fieldname": "old_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Old ID"
+  },
+  {
+   "columns": 1,
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name"
+  },
+  {
+   "columns": 1,
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Address"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ward"
+  },
+  {
+   "columns": 1,
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Zone "
+  },
+  {
+   "columns": 1,
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Colony"
+  },
+  {
+   "columns": 1,
+   "fieldname": "mobile_no",
+   "fieldtype": "Phone",
+   "in_list_view": 1,
+   "label": "Mobile No"
+  },
+  {
+   "columns": 1,
+   "fieldname": "market_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Market ID"
+  },
+  {
+   "columns": 1,
+   "fieldname": "rate",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Rate"
+  },
+  {
+   "columns": 1,
+   "fieldname": "area",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Area"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-07-17 12:33:34.562414",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D list",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

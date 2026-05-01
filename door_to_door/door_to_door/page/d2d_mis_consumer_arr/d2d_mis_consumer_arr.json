@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2024-11-18 17:13:24.736086",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 2,
+ "modified": "2025-09-18 13:06:39.313487",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "d2d_mis_consumer_arr",
+ "owner": "Administrator",
+ "page_name": "d2d_mis_consumer_arr",
+ "roles": [
+  {
+   "role": "D2D CMO"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Consumer List"
+}

@@ -1,0 +1,23 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2024-11-12 15:17:37.479026",
+  "name": "Forward",
+  "workflow_action_name": "Forward"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2024-06-07 11:56:36.282953",
+  "name": "Reject",
+  "workflow_action_name": "Reject"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2024-06-07 11:56:36.269745",
+  "name": "Approve",
+  "workflow_action_name": "Approve"
+ }
+]

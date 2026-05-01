@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-19 16:01:33.495225",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "rate_category",
+  "rate_type",
+  "rate",
+  "rate_in_eng",
+  "rate_in_hi"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "Company"
+  },
+  {
+   "fieldname": "rate_category",
+   "fieldtype": "Select",
+   "label": "Rate Category"
+  },
+  {
+   "fieldname": "rate_type",
+   "fieldtype": "Select",
+   "label": "Rate Type"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "label": "Rate"
+  },
+  {
+   "fieldname": "rate_in_eng",
+   "fieldtype": "Data",
+   "label": "Rate In Eng"
+  },
+  {
+   "fieldname": "rate_in_hi",
+   "fieldtype": "Data",
+   "label": "Rate In Hi"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-19 16:04:29.494984",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Master Rate",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

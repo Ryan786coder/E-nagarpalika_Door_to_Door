@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>D2D Collection Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 7pt;
+            line-height: 1.1;
+            color: #333;
+            margin: 0;
+            padding: 2mm;
+        }
+        .container {
+            width: 100%;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 3px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 3px;
+        }
+        .logo {
+            display: inline-block;
+            margin-bottom: 2px;
+        }
+        .logo img {
+            height: 35px;
+        }
+        .title {
+            text-align: center;
+        }
+        .title h2 {
+            margin: 1px 0;
+            font-size: 10pt;
+        }
+        .title h4 {
+            margin: 1px 0;
+            font-size: 8pt;
+            font-weight: normal;
+        }
+        .summary {
+            margin-bottom: 3px;
+            font-size: 7pt;
+            text-align: center;
+        }
+        .transaction-table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            font-size: 7pt;
+        }
+        .transaction-table th {
+            background-color: #f2f2f2;
+            padding: 2px;
+            text-align: left;
+            border: 1px solid #ddd;
+            font-weight: bold;
+            word-break: break-word;
+            white-space: normal;
+        }
+        .transaction-table td {
+            padding: 2px;
+            border: 1px solid #ddd;
+            word-break: break-word;
+            white-space: normal;
+            font-size: 8.5pt; 
+            font-weight: bold;
+        }
+        .amount {
+            text-align: left;
+        }
+        .footer {
+            margin-top: 3px;
+            text-align: right;
+            font-size: 6pt;
+            color: #666;
+        }
+        .bottom-summary-wrapper {
+            margin-top: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 4px;
+        }
+
+        .bottom-summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 7pt;
+        }
+
+        .bottom-summary-table th {
+            background-color: #f5f5f5;
+            padding: 6px;
+            border: 1px solid #ccc;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .bottom-summary-table td {
+            padding: 6px;
+            border: 1px solid #ccc;
+            text-align: right;
+            background-color: #fafafa;
+            font-size: 8.5pt; 
+            font-weight: bold; 
+        }
+
+        @page {
+            size: A4 portrait;
+            margin: 2mm;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            {% if logo_url %}
+            <div class="logo">
+                <img src="{{ logo_url }}" alt="ULB Logo">
+            </div>
+            {% endif %}
+            <div class="title">
+                <h2>{{ ulb_name }} - D2D Collection</h2>
+                <h4>
+                {{ payment_mode }} Transactions: {{ from_date }} to {{ to_date }}
+                {% if user_name %}
+                    | User : {{ user_name }}
+                {% endif %}
+                </h4>
+            </div>
+        </div>
+
+        <div class="summary">
+            <strong>Generated:</strong> {{ current_datetime }} | 
+            <strong>Total:</strong> {{ "₹{:,.2f}".format(grand_total) }} 
+        </div>
+
+        <table class="transaction-table">
+            <thead>
+                <tr>
+                    <th width="30px">{{_('S.No')}}</th>
+                    <th width="8%">Receipt No</th>
+                    <th width="8%">Date</th>
+                    <th width="15%">{{ consumer_label or 'Consumer' }}</th>
+                    
+                    {% if is_bulk_user %}
+                        <th width="10%">Organization Name</th>
+                        <th width="8%">Usage Factor</th>
+                        <th width="10%">Bulk Generaters</th>
+                    {% endif %}
+                    
+                    <th width="10%">Door To Door ID</th>
+                    <th width="10%">Zone</th>
+                    <th width="10%">Ward</th>
+                    <th width="10%">Amount</th>
+                    <th width="10%">Owner</th>
+
+                    {% if excel_type == 'Cheque' %}
+                        <th width="10%">Bank Name</th>
+                        <th width="10%">Cheque Number</th>
+                        <th width="10%">Cheque Status</th>
+                        <th width="10%">Cheque Issue Date</th>
+                        <th width="12%">Account Holder Name</th>
+                        <th width="12%">Cheque Approved Date</th>
+                        <th width="12%">Transaction ID</th>
+                    {% elif excel_type == 'POS' %}
+                        <th width="12%">POS Ref No</th>
+                        <th width="10%">POS Bank</th>
+                        <th width="10%">Transaction Date</th>
+                    {% elif excel_type == 'UPI' %}
+                        <th width="12%">UPI Txn No</th>
+                        <th width="10%">UPI Bank</th>
+                        <th width="10%">ePay Mobile Number</th>
+                        <th width="12%">Organization</th>
+                        <th width="10%">UPI Date</th>
+                        <th width="12%">Gateway</th>
+                    {% elif excel_type in ['RTGS', 'NEFT', 'Other'] %}
+                        <th width="12%">Payment Date</th>
+                        <th width="12%">Reference No</th>
+                        <th width="15%">Account Holder</th>
+                        <th width="15%">Bank Name</th>
+                    {% endif %}
+
+                    <th width="8%">Payment Mode</th>
+                    <th width="10%">Remark</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for txn in transactions %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ txn.name }}</td>
+                    <td>{{ txn.posting_date }}</td>
+                    <td>{{ txn.consumer_name or '' }}</td>
+                    {% if is_bulk_user %}
+                        <td>{{ txn.organization_name or '' }}</td>
+                        <td>{{ txn.usage_factor or '' }}</td>
+                        <td>{{ "Yes" if txn.is_bulk_connection else "No" }}</td>
+                    {% endif %}
+                    <td>{{ txn.d2did or txn.d2d_id or '' }}</td>
+                    <td>{{ txn.zone or '' }}</td>
+                    <td>{{ txn.ward or '' }}</td>
+                    <td class="amount">{{ txn.formatted_amount or "₹0.00" }}</td>
+                    <td>{{ txn.owner_name or '' }}</td>
+
+                    {% if excel_type == 'Cheque' %}
+                        <td>{{ txn.bank_name_main or '' }}</td>
+                        <td>{{ txn.cheque_number1 or '' }}</td>
+                        <td>{{ txn.cheque_status or '' }}</td>
+                        <td>{{ txn.cheque_issue_date or '' }}</td>
+                        <td>{{ txn.account_holder_name_main or '' }}</td>
+                        <td>{{ txn.cheque_approved_date or '' }}</td>
+                        <td>{{ txn.transaction_id or '' }}</td>
+                    {% elif excel_type == 'POS' %}
+                        <td>{{ txn.cm_pos_reference_number or '' }}</td>
+                        <td>{{ txn.cm_pos_bank_name or '' }}</td>
+                        <td>{{ txn.cm_transcation_date or '' }}</td>
+                    {% elif excel_type == 'UPI' %}
+                        <td>{{ txn.upi_transaction_no or '' }}</td>
+                        <td>{{ txn.upi_bank or '' }}</td>
+                        <td>{{ txn.cm_upi_mobile_number or '' }}</td>
+                        <td>{{ txn.organization_name or '' }}</td>
+                        <td>{{ txn.cm_upi_bank_date or '' }}</td>
+                        <td>{{ txn.cm_upi_payment_gateway or '' }}</td>
+                    {% elif excel_type in ['RTGS', 'NEFT', 'Other'] %}
+                        <td>{{ txn.other_payment_date or '' }}</td>
+                        <td>{{ txn.other_payment_reference_number or '' }}</td>
+                        <td>{{ txn.other_payment_acc_holder_name or '' }}</td>
+                        <td>{{ txn.other_payment_bank_name or '' }}</td>
+                    {% endif %}
+
+                    <td>{{ txn.credit_type or '' }}</td>
+                    <td>{{ txn.remarks or '' }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        {% if accountant_report %}
+        <div class="bottom-summary-wrapper">
+            <table class="bottom-summary-table">
+                <tr>
+                    <th>Current Year Fees</th>
+                    <th>Arrear Fees</th>
+                    <th>Penalty Fees</th>
+                    <th>Advance</th>
+                    <th>Partial Payment</th>
+                    <th>Total</th>
+                </tr>
+                <tr>
+                    <td>{{ current_year_fees_total }}</td>
+                    <td>{{ arrear_fees_total }}</td>
+                    <td>{{ penalty_fees_total }}</td>
+                    <td>{{ advance_total }}</td>
+                    <td>{{ partial_payment }}</td>
+                    <td>{{ grand_total_payable }}</td>
+                </tr>
+            </table>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

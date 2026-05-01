@@ -1,0 +1,189 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "RCF-.#####.",
+ "creation": "2024-09-23 13:03:47.737107",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "billing_period",
+  "column_break_kbti",
+  "type",
+  "naming_series",
+  "demand_calculation_based_on_section",
+  "property_type",
+  "column_break_nark",
+  "usage_factor",
+  "column_break_urgx",
+  "rate_zone",
+  "column_break_zhtw",
+  "rate_type",
+  "section_break_ksiy",
+  "table_zeym"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "column_break_kbti",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Data",
+   "label": "Type"
+  },
+  {
+   "default": "RCF-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "RCF-"
+  },
+  {
+   "fieldname": "billing_period",
+   "fieldtype": "Link",
+   "label": "Billing Period",
+   "options": "D2D Billing Period Mapping"
+  },
+  {
+   "fieldname": "section_break_ksiy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "table_zeym",
+   "fieldtype": "Table",
+   "options": "Rate Config Child"
+  },
+  {
+   "fieldname": "demand_calculation_based_on_section",
+   "fieldtype": "Section Break",
+   "label": "Demand Calculation Based On"
+  },
+  {
+   "default": "0",
+   "fieldname": "property_type",
+   "fieldtype": "Check",
+   "label": "Connection Type"
+  },
+  {
+   "fieldname": "column_break_nark",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "usage_factor",
+   "fieldtype": "Check",
+   "label": "Usage Factor"
+  },
+  {
+   "fieldname": "column_break_urgx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "rate_zone",
+   "fieldtype": "Check",
+   "label": "Rate Zone"
+  },
+  {
+   "fieldname": "column_break_zhtw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "rate_type",
+   "fieldtype": "Check",
+   "label": "Rate Type"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-27 17:37:06.518432",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Rate Configuration Master",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

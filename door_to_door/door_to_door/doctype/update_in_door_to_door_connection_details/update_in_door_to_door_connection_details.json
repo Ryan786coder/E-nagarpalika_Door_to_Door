@@ -1,0 +1,440 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-29 15:27:41.241712",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "details_of_applicant_tab",
+  "details_of_applicant_section",
+  "name1",
+  "samagra_id_1",
+  "old_property_id_1",
+  "door_to_door_id",
+  "column_break_nlmc",
+  "father_name",
+  "aadhar_number",
+  "old_door_to_door_id",
+  "column_break_cs7p",
+  "mobile_number_1",
+  "property_id_1",
+  "column_break_f2ec",
+  "email_id",
+  "connection_address_tab",
+  "house_number",
+  "locality",
+  "column_break_dwet",
+  "ward1",
+  "city",
+  "column_break_mkou",
+  "zone1",
+  "postal_code",
+  "column_break_jygf",
+  "colony1",
+  "correspondence_address_tab",
+  "house_number1",
+  "locality1",
+  "column_break_bvvo",
+  "ward2",
+  "city2",
+  "column_break_dqhc",
+  "zone2",
+  "postal_code1",
+  "column_break_aeyv",
+  "colony2",
+  "connection_details_tab",
+  "connection_details_section",
+  "property_type",
+  "usage_factor_quantityintonarea",
+  "column_break_kzam",
+  "rate_zone",
+  "rate",
+  "column_break_zupz",
+  "connection_type",
+  "column_break_hxgi",
+  "usage_factor",
+  "household_details_section",
+  "multiple_household",
+  "column_break_pszj",
+  "no_of_household",
+  "dues_details_tab",
+  "comment_section",
+  "remark",
+  "attechment",
+  "amended_from",
+  "save"
+ ],
+ "fields": [
+  {
+   "fieldname": "details_of_applicant_tab",
+   "fieldtype": "Tab Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "old_property_id_1",
+   "fieldtype": "Data",
+   "label": "Old Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "colony1",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "options": "Colony",
+   "reqd": 1
+  },
+  {
+   "fieldname": "aadhar_number",
+   "fieldtype": "Data",
+   "label": "Aadhar Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_nlmc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cs7p",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward1",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1
+  },
+  {
+   "fieldname": "samagra_id_1",
+   "fieldtype": "Data",
+   "label": "Samagra ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_f2ec",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_id_1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Property ID",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "zone1",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "mobile_number_1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile Number",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "dues_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "connection_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Connection Details"
+  },
+  {
+   "fieldname": "correspondence_address_tab",
+   "fieldtype": "Tab Break",
+   "label": "Correspondence Address"
+  },
+  {
+   "fieldname": "connection_address_tab",
+   "fieldtype": "Tab Break",
+   "label": "Connection Address"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "father_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Father Name",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "locality",
+   "fieldtype": "Data",
+   "label": "Locality",
+   "reqd": 1
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Link",
+   "label": "Postal Code",
+   "options": "Postal Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "house_number",
+   "fieldtype": "Data",
+   "label": "House Number"
+  },
+  {
+   "fieldname": "column_break_dwet",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mkou",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jygf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "house_number1",
+   "fieldtype": "Data",
+   "label": "House Number"
+  },
+  {
+   "fieldname": "locality1",
+   "fieldtype": "Data",
+   "label": "Locality",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_bvvo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward2",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1
+  },
+  {
+   "fieldname": "city2",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_dqhc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone2",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "postal_code1",
+   "fieldtype": "Link",
+   "label": "Postal Code",
+   "options": "Postal Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_aeyv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "colony2",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "options": "Colony",
+   "reqd": 1
+  },
+  {
+   "fieldname": "connection_details_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Details"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Select",
+   "label": "Property Type",
+   "options": "Commercial\nResidential",
+   "reqd": 1
+  },
+  {
+   "fieldname": "usage_factor_quantityintonarea",
+   "fieldtype": "Data",
+   "label": "Usage Factor Quantity(In/Ton/Area)"
+  },
+  {
+   "fieldname": "column_break_kzam",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rate_zone",
+   "fieldtype": "Data",
+   "label": "Rate Zone",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Data",
+   "label": "Rate",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_zupz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Select",
+   "label": "Connection Type",
+   "options": "Commercial\nResidential",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_hxgi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Select",
+   "label": "Usage Factor",
+   "options": "Ton\nArea",
+   "reqd": 1
+  },
+  {
+   "fieldname": "household_details_section",
+   "fieldtype": "Section Break",
+   "label": "Household Details"
+  },
+  {
+   "fieldname": "multiple_household",
+   "fieldtype": "Select",
+   "label": "Multiple Household",
+   "options": "Yes\nNo",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_pszj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.multiple_household=='Yes'",
+   "fieldname": "no_of_household",
+   "fieldtype": "Select",
+   "label": "No. of Household",
+   "options": "1\n2\n3\n4\n5",
+   "reqd": 1
+  },
+  {
+   "fieldname": "comment_section",
+   "fieldtype": "Section Break",
+   "label": "Comment"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attechment",
+   "fieldtype": "Attach",
+   "label": "Attechment",
+   "reqd": 1
+  },
+  {
+   "fieldname": "details_of_applicant_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Applicant"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Update in Door To Door Connection Details",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "save",
+   "fieldtype": "Button",
+   "label": "Save"
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Door To Door ID"
+  },
+  {
+   "fieldname": "old_door_to_door_id",
+   "fieldtype": "Data",
+   "label": "Old Door To Door ID"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-11-11 17:17:32.884016",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Update in Door To Door Connection Details",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1
+  },
+  {
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

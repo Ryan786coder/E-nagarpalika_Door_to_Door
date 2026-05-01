@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-07 15:29:49.779802",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "user_id__name",
+  "remark",
+  "comment_date",
+  "commnet_time",
+  "current_status",
+  "display_attachment"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "user_id__name",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "User ID / Name"
+  },
+  {
+   "columns": 1,
+   "fieldname": "remark",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Remark"
+  },
+  {
+   "columns": 1,
+   "fieldname": "comment_date",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Comment Date"
+  },
+  {
+   "columns": 1,
+   "fieldname": "commnet_time",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Commnet Time"
+  },
+  {
+   "columns": 1,
+   "fieldname": "current_status",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Current Status"
+  },
+  {
+   "columns": 1,
+   "fieldname": "display_attachment",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Display Attachment"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-10-07 15:33:30.800864",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Track App Level1",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

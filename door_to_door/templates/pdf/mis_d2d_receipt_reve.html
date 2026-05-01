@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <style>
+        @page {
+            size: A4 landscape;
+            margin: 10mm;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 5mm;
+            font-size: 8pt;
+            color: #333;
+        }
+        .container {
+            width: 100%;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 5mm;
+            padding-bottom: 2mm;
+            border-bottom: 1px solid #ddd;
+        }
+        .header h2 {
+            margin: 2mm 0;
+            font-size: 12pt;
+            color: #2c3e50;
+        }
+        .header h4 {
+            margin: 1mm 0;
+            font-size: 10pt;
+            color: #555;
+        }
+        .transaction-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 3mm;
+            page-break-inside: auto;
+            font-size: 8pt;
+        }
+        .transaction-table th {
+            background-color: #f2f2f2;
+            padding: 2px;
+            text-align: center;
+            border: 1px solid #ddd;
+            font-weight: bold;
+            word-break: break-word;
+            white-space: normal;
+        }
+        .transaction-table td {
+            padding: 2px;
+            border: 1px solid #ddd;
+            text-align: center;
+            word-break: break-word;
+            white-space: normal;
+        }
+        .amount {
+            text-align: right;
+            font-family: monospace;
+        }
+        .footer {
+            margin-top: 3mm;
+            text-align: right;
+            font-size: 7pt;
+            color: #666;
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 2mm;
+        }
+        .logo img {
+            max-height: 20mm;
+            max-width: 100%;
+        }
+        .page-break {
+            page-break-after: always;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                {% if logo_url %}
+                <img src="{{ logo_url }}" alt="ULB Logo">
+                {% endif %}
+            </div>
+            <h2>D2D Receipt Reversal Report</h2>
+            <h4>Period: {{ from_date }} to {{ to_date }}</h4>
+        </div>
+        
+        <table class="transaction-table">
+            <thead>
+                <tr>
+                    <th style="width: 4%;">S.No</th>
+                    <th style="width: 8%;">ULB Code</th>
+                    <th style="width: 10%;">ULB Name</th>
+                    <th style="width: 10%;">Receipt No.</th>
+                    <th style="width: 10%;">Connection ID</th>
+                    <th style="width: 15%;">Consumer Name</th>
+                    <th style="width: 8%;">Amount (₹)</th>
+                    <th style="width: 8%;">Reversed By</th>
+                    <th style="width: 10%;">User Name</th>
+                    <th style="width: 10%;">Reversed Date</th>
+                    <th style="width: 15%;">Remarks</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for transaction in transactions %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ transaction.ulb or '' }}</td>
+                    <td>{{ transaction.ulb_name or '' }}</td>
+                    <td>{{ transaction.receipt_no or '' }}</td>
+                    <td>{{ transaction.d2d_id or '' }}</td>
+                    <td>{{ transaction.consumer_name or '' }}</td>
+                    <td class="amount">{{ '%.2f' | format(transaction.amount or 0.00) }}</td>
+                    <td>{{ transaction.modified_by or '' }}</td>
+                    <td>{{ transaction.user_name or '' }}</td>
+                    <td>{{ transaction.modified or '' }}</td>
+                    <td>{{ transaction.reverse_remarks or '' }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        
+        <div class="footer">
+            <p>Generated on: {{ frappe.utils.now_datetime().strftime('%d-%m-%Y %H:%M:%S') }} | Page <span class="page-number"></span></p>
+        </div>
+    </div>
+    
+    <script type="text/javascript">
+        // Add page numbers
+        var pageCount = document.getElementsByClassName('transaction-table').length;
+        var pageNumbers = document.getElementsByClassName('page-number');
+        for (var i = 0; i < pageNumbers.length; i++) {
+            pageNumbers[i].textContent = i + 1 + ' of ' + pageCount;
+        }
+    </script>
+</body>
+</html>

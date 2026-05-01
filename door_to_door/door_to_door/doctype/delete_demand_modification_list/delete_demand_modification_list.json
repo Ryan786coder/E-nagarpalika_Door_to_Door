@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "creation": "2025-07-09 16:29:22.150082",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_olwr",
+  "month",
+  "door_to_door_id",
+  "demand_id",
+  "column_break_pzyh",
+  "type",
+  "amount",
+  "is_paid"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_olwr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Month",
+   "options": "\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pzyh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "FEES\nPENALTY",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Door To Door ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "demand_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Demand ID",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_paid",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Paid",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-09 13:57:44.311778",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Delete Demand Modification List",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

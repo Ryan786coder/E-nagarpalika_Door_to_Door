@@ -1,0 +1,593 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-16 16:24:36.306209",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_criteria_section",
+  "ulb",
+  "enp_connection_id",
+  "zone",
+  "colony",
+  "consumer_name",
+  "property_id",
+  "search",
+  "column_break_brqp",
+  "old_id",
+  "ward",
+  "mobile_number",
+  "address",
+  "rental_id",
+  "samagra_id",
+  "clear",
+  "list_section",
+  "table_mjax",
+  "cashdesk_section",
+  "check_and_download_monthwise_leger",
+  "column_break_brtw",
+  "download_yearwise_ledger",
+  "column_break_crlo",
+  "download_duplicate_receipt",
+  "column_break_oxmn",
+  "download_bill_hindienglish",
+  "consumer_detail_section",
+  "consumer_ulb",
+  "consumer_property_id",
+  "consumer_address",
+  "consumer_ward",
+  "connection_type",
+  "connection_size",
+  "consumer_samagra_id",
+  "gst_number",
+  "column_break_xuqa",
+  "door_to_door_id",
+  "consumer_old_id",
+  "con_consumer_name",
+  "consumer_zone",
+  "connection_usage_type",
+  "consumer_colony",
+  "connection_usage_sub_type",
+  "adhaar_number",
+  "email_id",
+  "consumer_mobile_no",
+  "payment_type_section",
+  "parcial_payment",
+  "column_break_tdmv",
+  "advance_payment",
+  "current_month_amount_detail_section",
+  "current_fees_column",
+  "fees_amount",
+  "current_fees",
+  "column_break_uijc",
+  "penalty",
+  "arrears_detail_section",
+  "arrears_fees_amount",
+  "arrears_current_fees",
+  "column_break_bzkz",
+  "arrears_penalty",
+  "lok_adalat_discount_section",
+  "total_penalty",
+  "apply_lok_adalat",
+  "total_dues",
+  "discount_amount",
+  "column_break_kyek",
+  "previus_year__penalty",
+  "total_penalty1",
+  "calculate_lok_adalat_discount",
+  "total_payable_after_discount",
+  "advance_and_total_payable_section",
+  "advance",
+  "column_break_ayyu",
+  "total_payable",
+  "payment_method_section",
+  "cash",
+  "column_break_bipe",
+  "cheque",
+  "column_break_adyc",
+  "pos",
+  "column_break_qdmc",
+  "epay",
+  "column_break_ddiw",
+  "upiqr",
+  "section_break_bhii",
+  "remark",
+  "section_break_cnuj",
+  "pay",
+  "download_receipt_in_english",
+  "column_break_phkk",
+  "download_receipt_in_hindi"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "Company"
+  },
+  {
+   "fieldname": "enp_connection_id",
+   "fieldtype": "Data",
+   "label": "ENP Connection ID"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Link",
+   "label": "Property ID",
+   "options": "D2D Property Details"
+  },
+  {
+   "fieldname": "column_break_brqp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "old_id",
+   "fieldtype": "Data",
+   "label": "Old ID"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address"
+  },
+  {
+   "fieldname": "rental_id",
+   "fieldtype": "Data",
+   "label": "Rental ID"
+  },
+  {
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "label": "Samagra ID"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "clear",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "list_section",
+   "fieldtype": "Section Break",
+   "label": "List"
+  },
+  {
+   "fieldname": "table_mjax",
+   "fieldtype": "Table",
+   "options": "D2D Cashdesk Screen List"
+  },
+  {
+   "fieldname": "cashdesk_section",
+   "fieldtype": "Section Break",
+   "label": "Cashdesk"
+  },
+  {
+   "fieldname": "check_and_download_monthwise_leger",
+   "fieldtype": "Button",
+   "label": "Check & Download Monthwise Leger"
+  },
+  {
+   "fieldname": "column_break_brtw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "download_yearwise_ledger",
+   "fieldtype": "Button",
+   "label": "Download Yearwise Ledger"
+  },
+  {
+   "fieldname": "column_break_crlo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "download_duplicate_receipt",
+   "fieldtype": "Button",
+   "label": "Download Duplicate Receipt"
+  },
+  {
+   "fieldname": "column_break_oxmn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "download_bill_hindienglish",
+   "fieldtype": "Button",
+   "label": "Download Bill Hindi/English"
+  },
+  {
+   "fieldname": "consumer_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Consumer Detail "
+  },
+  {
+   "fieldname": "consumer_ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "consumer_property_id",
+   "fieldtype": "Read Only",
+   "label": "Property ID"
+  },
+  {
+   "fieldname": "column_break_xuqa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Read Only",
+   "label": "Door to Door ID"
+  },
+  {
+   "fieldname": "consumer_old_id",
+   "fieldtype": "Read Only",
+   "label": "Old ID"
+  },
+  {
+   "fieldname": "con_consumer_name",
+   "fieldtype": "Read Only",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "consumer_address",
+   "fieldtype": "Read Only",
+   "label": "Address"
+  },
+  {
+   "fieldname": "consumer_zone",
+   "fieldtype": "Read Only",
+   "label": "Zone"
+  },
+  {
+   "fieldname": "consumer_ward",
+   "fieldtype": "Read Only",
+   "label": "Ward"
+  },
+  {
+   "fieldname": "consumer_colony",
+   "fieldtype": "Read Only",
+   "label": "Colony"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Read Only",
+   "label": "Connection type"
+  },
+  {
+   "fieldname": "connection_usage_type",
+   "fieldtype": "Read Only",
+   "label": "Connection Usage Type"
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Read Only",
+   "label": "Connection size"
+  },
+  {
+   "fieldname": "connection_usage_sub_type",
+   "fieldtype": "Read Only",
+   "label": "Connection Usage Sub Type"
+  },
+  {
+   "fieldname": "consumer_samagra_id",
+   "fieldtype": "Read Only",
+   "label": "Samagra ID"
+  },
+  {
+   "fieldname": "gst_number",
+   "fieldtype": "Read Only",
+   "label": "GST Number"
+  },
+  {
+   "fieldname": "adhaar_number",
+   "fieldtype": "Read Only",
+   "label": "Adhaar Number"
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID"
+  },
+  {
+   "fieldname": "consumer_mobile_no",
+   "fieldtype": "Phone",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "payment_type_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Type"
+  },
+  {
+   "default": "0",
+   "fieldname": "parcial_payment",
+   "fieldtype": "Check",
+   "label": "Parcial Payment"
+  },
+  {
+   "fieldname": "column_break_tdmv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "advance_payment",
+   "fieldtype": "Check",
+   "label": "Advance Payment"
+  },
+  {
+   "fieldname": "current_month_amount_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Current Month Amount Detail"
+  },
+  {
+   "fieldname": "fees_amount",
+   "fieldtype": "Currency",
+   "label": "Fees Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_uijc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "penalty",
+   "fieldtype": "Currency",
+   "label": "Penalty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "arrears_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Arrears Detail"
+  },
+  {
+   "fieldname": "arrears_fees_amount",
+   "fieldtype": "Currency",
+   "label": "Fees Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_fees_column",
+   "fieldtype": "Column Break",
+   "label": "Current Fees"
+  },
+  {
+   "fieldname": "current_fees",
+   "fieldtype": "Currency",
+   "label": "Current Fees",
+   "read_only": 1
+  },
+  {
+   "fieldname": "arrears_current_fees",
+   "fieldtype": "Currency",
+   "label": "Current Fees",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_bzkz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "arrears_penalty",
+   "fieldtype": "Currency",
+   "label": "Penalty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lok_adalat_discount_section",
+   "fieldtype": "Section Break",
+   "label": "Lok Adalat Discount"
+  },
+  {
+   "fieldname": "total_penalty",
+   "fieldtype": "Currency",
+   "label": "Total Penalty"
+  },
+  {
+   "fieldname": "column_break_kyek",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previus_year__penalty",
+   "fieldtype": "Currency",
+   "label": "Previus year  Penalty"
+  },
+  {
+   "fieldname": "apply_lok_adalat",
+   "fieldtype": "Button",
+   "label": "Apply Lok Adalat"
+  },
+  {
+   "fieldname": "total_dues",
+   "fieldtype": "Currency",
+   "label": "Total Dues"
+  },
+  {
+   "fieldname": "total_penalty1",
+   "fieldtype": "Currency",
+   "label": "Total Penalty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "calculate_lok_adalat_discount",
+   "fieldtype": "Button",
+   "label": "Calculate Lok Adalat Discount"
+  },
+  {
+   "fieldname": "discount_amount",
+   "fieldtype": "Currency",
+   "label": "Discount Amount"
+  },
+  {
+   "fieldname": "total_payable_after_discount",
+   "fieldtype": "Currency",
+   "label": "Total Payable After Discount"
+  },
+  {
+   "fieldname": "advance_and_total_payable_section",
+   "fieldtype": "Section Break",
+   "label": "Advance & Total Payable"
+  },
+  {
+   "fieldname": "advance",
+   "fieldtype": "Currency",
+   "label": "Advance"
+  },
+  {
+   "fieldname": "column_break_ayyu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_payable",
+   "fieldtype": "Currency",
+   "label": "Total Payable"
+  },
+  {
+   "fieldname": "payment_method_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Method"
+  },
+  {
+   "default": "0",
+   "fieldname": "cash",
+   "fieldtype": "Check",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "column_break_bipe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque",
+   "fieldtype": "Check",
+   "label": "Cheque"
+  },
+  {
+   "fieldname": "column_break_adyc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "pos",
+   "fieldtype": "Check",
+   "label": "POS"
+  },
+  {
+   "fieldname": "column_break_qdmc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "epay",
+   "fieldtype": "Check",
+   "label": "ePay"
+  },
+  {
+   "fieldname": "column_break_ddiw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "upiqr",
+   "fieldtype": "Check",
+   "label": "UPI/QR"
+  },
+  {
+   "fieldname": "section_break_bhii",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "pay",
+   "fieldtype": "Button",
+   "label": "Pay"
+  },
+  {
+   "fieldname": "download_receipt_in_english",
+   "fieldtype": "Button",
+   "label": "Download Receipt in English"
+  },
+  {
+   "fieldname": "section_break_cnuj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_phkk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "download_receipt_in_hindi",
+   "fieldtype": "Button",
+   "label": "Download Receipt in Hindi"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-03 15:32:58.404378",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Cashdesk Screen",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

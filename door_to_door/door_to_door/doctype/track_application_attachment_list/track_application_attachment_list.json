@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-07 14:53:23.818451",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "user_id__name",
+  "remark",
+  "comment_date",
+  "comment_time",
+  "current_status",
+  "display_attachment"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "user_id__name",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "User ID / Name",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "remark",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Remark",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "comment_date",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Comment Date",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "comment_time",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Comment Time",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "current_status",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Current Status",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "display_attachment",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Display Attachment",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-12-17 12:40:05.931671",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Track_application_attachment_list",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

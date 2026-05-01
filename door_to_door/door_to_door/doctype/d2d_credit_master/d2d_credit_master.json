@@ -1,0 +1,707 @@
+{
+ "actions": [],
+ "autoname": "CR-.ulb.-.YY.-.#######",
+ "creation": "2024-09-26 15:54:08.220285",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "d2did",
+  "year_ass",
+  "amount",
+  "receipt_no",
+  "cashdesk_id",
+  "remark",
+  "tax_code",
+  "tax_name",
+  "mode_of_collection",
+  "column_break_prlh",
+  "oldid",
+  "ulb",
+  "zmonth",
+  "ward",
+  "zone",
+  "posting_date",
+  "credit_type",
+  "credit_modification_no",
+  "is_credit_system_generated",
+  "docnumber",
+  "cashier_id",
+  "deletion_or_reversal_section",
+  "delete_credit",
+  "del_reason",
+  "del_remark",
+  "naming_series",
+  "column_break_hazf",
+  "is_reverse",
+  "reverse_date",
+  "reverse_by",
+  "reverse_remarks",
+  "reverse_attachment",
+  "bank_details_section",
+  "cheque_issue_date",
+  "transaction_id",
+  "other_payment_method",
+  "column_break_emas",
+  "cheque_number",
+  "account_holder_name",
+  "cheque_approved_date",
+  "column_break_rljo",
+  "cheque_status",
+  "bank_name",
+  "cheque_remark",
+  "katta_posting_details_section",
+  "katta_collection_user",
+  "is_katta_payment",
+  "column_break_dxzq",
+  "katta_no",
+  "column_break_eggc",
+  "katta_receipt_no",
+  "column_break_ytxl",
+  "katta_receipt_date",
+  "pos_section",
+  "cm_pos_reference_number",
+  "column_break_mbln",
+  "cm_pos_bank_name",
+  "column_break_xuok",
+  "cm_transcation_date",
+  "column_break_jcee",
+  "cm_last_4_digits_of_card",
+  "netbanking_transaction_details_section",
+  "upi_bank",
+  "cm_upi_bank_date",
+  "column_break_vzni",
+  "organization_name",
+  "cm_upi_mobile_number",
+  "column_break_lqay",
+  "upi_transaction_no",
+  "cm_upi_payment_gateway",
+  "other_payment_details_section",
+  "other_payment_date",
+  "column_break_rhtk",
+  "other_payment_reference_number",
+  "column_break_pynv",
+  "other_payment_acc_holder_name",
+  "column_break_fgdl",
+  "other_payment_bank_name",
+  "day_closure_section",
+  "day_closure_by",
+  "column_break_ogtl",
+  "day_closure_date",
+  "column_break_cnhd",
+  "is_day_closed",
+  "reference",
+  "column_break_aavq",
+  "auto_day_closed",
+  "section_break_cbru",
+  "cr_date",
+  "column_break_fkqc",
+  "receipt_date"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "receipt_no",
+   "fieldtype": "Data",
+   "label": "Receipt No",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "del_reason",
+   "fieldtype": "Data",
+   "label": "Del Reason",
+   "read_only": 1
+  },
+  {
+   "fieldname": "del_remark",
+   "fieldtype": "Small Text",
+   "label": "Del Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "d2did",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "D2D ID",
+   "options": "D2D Connection",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "oldid",
+   "fieldtype": "Data",
+   "label": "Door To Door Old ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "year_ass",
+   "fieldtype": "Link",
+   "label": "Assessment Year",
+   "options": "Fiscal Year",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "zmonth",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_credit",
+   "fieldtype": "Check",
+   "label": "Delete Credit",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_prlh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "deletion_or_reversal_section",
+   "fieldtype": "Section Break",
+   "label": "Deletion or reversal "
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hazf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "credit_type",
+   "fieldtype": "Select",
+   "label": "Credit Type",
+   "options": "\nCash\nCheque\nPOS\nUPI\nOther\nNEFT\nRTGS",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "bank_details_section",
+   "fieldtype": "Section Break",
+   "label": "Bank Details"
+  },
+  {
+   "fieldname": "cheque_issue_date",
+   "fieldtype": "Data",
+   "label": "Cheque Issue date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Data",
+   "label": "Transaction ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "other_payment_method",
+   "fieldtype": "Data",
+   "label": "Other Payment Method",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_emas",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "account_holder_name",
+   "fieldtype": "Data",
+   "label": "Account Holder Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_rljo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_status",
+   "fieldtype": "Select",
+   "label": "Cheque Status",
+   "options": "\nPending\nSuccess\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_credit_system_generated",
+   "fieldtype": "Check",
+   "label": "Is Credit System Generated",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "credit_modification_no",
+   "fieldtype": "Data",
+   "label": "Credit Modification No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "day_closure_section",
+   "fieldtype": "Section Break",
+   "label": "Day Closure"
+  },
+  {
+   "fieldname": "day_closure_by",
+   "fieldtype": "Data",
+   "label": "Day Closure By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ogtl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "day_closure_date",
+   "fieldtype": "Date",
+   "label": "Day Closure Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cnhd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_day_closed",
+   "fieldtype": "Check",
+   "label": "Is Day Closed",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_aavq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_day_closed",
+   "fieldtype": "Check",
+   "label": "Auto Day Closed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cheque_approved_date",
+   "fieldtype": "Date",
+   "label": "Cheque Approved Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cheque_remark",
+   "fieldtype": "Data",
+   "label": "Token No./ Cheque Remark",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_reverse",
+   "fieldtype": "Check",
+   "label": "is_reverse",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "reverse_date",
+   "fieldtype": "Date",
+   "label": "Reverse Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reverse_by",
+   "fieldtype": "Read Only",
+   "label": "Reverse By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reverse_remarks",
+   "fieldtype": "Data",
+   "label": "Reverse Remarks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "netbanking_transaction_details_section",
+   "fieldtype": "Section Break",
+   "label": "UPI Transaction Details"
+  },
+  {
+   "fieldname": "upi_bank",
+   "fieldtype": "Data",
+   "label": "UPI Bank",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_vzni",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lqay",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "upi_transaction_no",
+   "fieldtype": "Data",
+   "label": "UPI Transaction No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cashdesk_id",
+   "fieldtype": "Data",
+   "label": "CashDesk ID",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "tax_code",
+   "fieldtype": "Data",
+   "label": "Payment Tax Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tax_name",
+   "fieldtype": "Data",
+   "label": "Payment Tax Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pos_section",
+   "fieldtype": "Section Break",
+   "label": "POS"
+  },
+  {
+   "fieldname": "column_break_mbln",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_xuok",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jcee",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cm_pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "cm_pos_bank_name",
+   "fieldtype": "Data",
+   "label": "POS Bank Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cm_transcation_date",
+   "fieldtype": "Data",
+   "label": "Transcation Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cm_last_4_digits_of_card",
+   "fieldtype": "Data",
+   "label": "Last 4 digits of card",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cm_upi_mobile_number",
+   "fieldtype": "Data",
+   "label": "UPI Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cm_upi_payment_gateway",
+   "fieldtype": "Data",
+   "label": "UPI Payment Gateway",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cm_upi_bank_date",
+   "fieldtype": "Data",
+   "label": "UPI Bank Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "docnumber",
+   "fieldtype": "Data",
+   "label": "Document Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_cbru",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cr_date",
+   "fieldtype": "Date",
+   "label": "Credit Date",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_fkqc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "label": "Receipt Date",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "reference",
+   "fieldtype": "Data",
+   "label": "Reference",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cashier_id",
+   "fieldtype": "Data",
+   "label": "Cashier Id",
+   "read_only": 1
+  },
+  {
+   "default": "ULB",
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "reverse_attachment",
+   "fieldtype": "Data",
+   "label": "Reverse Attachment",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.credit_type == \"NEFT\" || doc.credit_type == \"RTGS\"",
+   "fieldname": "other_payment_details_section",
+   "fieldtype": "Section Break",
+   "label": "Other Payment Details"
+  },
+  {
+   "fieldname": "other_payment_date",
+   "fieldtype": "Date",
+   "label": "Other Payment Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "other_payment_reference_number",
+   "fieldtype": "Data",
+   "label": "Other Payment Reference Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "other_payment_acc_holder_name",
+   "fieldtype": "Data",
+   "label": "Account Holder Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "other_payment_bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_rhtk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pynv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fgdl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "katta_posting_details_section",
+   "fieldtype": "Section Break",
+   "label": "Katta Posting Details"
+  },
+  {
+   "fieldname": "katta_collection_user",
+   "fieldtype": "Link",
+   "label": "Katta Collection User",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dxzq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "katta_no",
+   "fieldtype": "Data",
+   "label": "Katta No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_eggc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "katta_receipt_no",
+   "fieldtype": "Data",
+   "label": "Katta Receipt No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ytxl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "katta_receipt_date",
+   "fieldtype": "Date",
+   "label": "Katta Receipt Date",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_katta_payment",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Katta Payment",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-03-09 12:11:45.996515",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Credit Master",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

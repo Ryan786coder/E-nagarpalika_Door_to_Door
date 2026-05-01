@@ -1,0 +1,218 @@
+{
+ "actions": [],
+ "autoname": "field:transaction_id",
+ "creation": "2024-09-26 16:22:46.710153",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "document_id",
+  "transaction_id",
+  "demand_red",
+  "posting_date",
+  "column_break_flkx",
+  "payment_remarks",
+  "credit_ref",
+  "transaction_data_section",
+  "fees",
+  "column_break_gutl",
+  "penalty",
+  "amount",
+  "transaction_details_section",
+  "cash",
+  "cheque",
+  "cdate",
+  "account_holder_name",
+  "pos_reference",
+  "upi_id",
+  "column_break_eitt",
+  "upi",
+  "pos",
+  "cnumber",
+  "bank_name",
+  "card_digits",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Data",
+   "label": "Transaction ID",
+   "unique": 1
+  },
+  {
+   "fieldname": "demand_red",
+   "fieldtype": "Link",
+   "label": "Demand Ref",
+   "options": "D2D Demand Master"
+  },
+  {
+   "fieldname": "credit_ref",
+   "fieldtype": "Data",
+   "label": "Credit Ref"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "fees",
+   "fieldtype": "Data",
+   "label": "Fees"
+  },
+  {
+   "fieldname": "penalty",
+   "fieldtype": "Data",
+   "label": "Penalty"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Data",
+   "label": "Amount"
+  },
+  {
+   "fieldname": "column_break_flkx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_remarks",
+   "fieldtype": "Data",
+   "label": "Reference No"
+  },
+  {
+   "fieldname": "transaction_data_section",
+   "fieldtype": "Section Break",
+   "label": "Transaction Data"
+  },
+  {
+   "fieldname": "column_break_gutl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transaction_details_section",
+   "fieldtype": "Section Break",
+   "label": "Transaction Details"
+  },
+  {
+   "fieldname": "cdate",
+   "fieldtype": "Date",
+   "label": "Cheque Date"
+  },
+  {
+   "fieldname": "account_holder_name",
+   "fieldtype": "Data",
+   "label": "Account Holder Name"
+  },
+  {
+   "fieldname": "pos_reference",
+   "fieldtype": "Data",
+   "label": "POS Reference"
+  },
+  {
+   "fieldname": "upi_id",
+   "fieldtype": "Data",
+   "label": "UPI Id"
+  },
+  {
+   "fieldname": "column_break_eitt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cnumber",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name"
+  },
+  {
+   "fieldname": "card_digits",
+   "fieldtype": "Int",
+   "label": "Last 4 Digits of Card"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "D2D Payment",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "document_id",
+   "fieldtype": "Data",
+   "label": "Document ID"
+  },
+  {
+   "fieldname": "cash",
+   "fieldtype": "Data",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "cheque",
+   "fieldtype": "Data",
+   "label": "Cheque"
+  },
+  {
+   "fieldname": "upi",
+   "fieldtype": "Data",
+   "label": "UPI"
+  },
+  {
+   "fieldname": "pos",
+   "fieldtype": "Data",
+   "label": "Pos"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-11 17:09:35.954881",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Payment",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

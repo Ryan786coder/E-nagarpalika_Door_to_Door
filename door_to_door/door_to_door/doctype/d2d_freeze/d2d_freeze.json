@@ -1,0 +1,529 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "D2D/FZ/.##########",
+ "creation": "2025-02-11 15:04:51.978829",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "column_break_dedn",
+  "ulb_code",
+  "column_break_obkk",
+  "action_type",
+  "section_break_ozwk",
+  "old_door_to_door_id",
+  "column_break_ixdz",
+  "door_to_door_id",
+  "column_break_ixyt",
+  "details_of_applicant_section",
+  "owner_name",
+  "samagra_id",
+  "column_break_mdew",
+  "email",
+  "property_id",
+  "column_break_acbh",
+  "mobile",
+  "fathers_name",
+  "column_break_xtwf",
+  "old_property_id",
+  "aadhaar_number",
+  "connection_address_section",
+  "house_number",
+  "locality",
+  "column_break_oafc",
+  "ward",
+  "city",
+  "column_break_xduz",
+  "zone",
+  "postal_code",
+  "column_break_aghe",
+  "colony",
+  "correspondence_address_section",
+  "corresp_house_number",
+  "corresondence_locality",
+  "column_break_ecgm",
+  "corresondence_ward",
+  "corresondence_city",
+  "column_break_tzdd",
+  "corresondence_zone",
+  "corresondence_postal_code",
+  "column_break_bkzc",
+  "corresondence_colony",
+  "connection_detail_section",
+  "property_type",
+  "property_type_name",
+  "usage_factor_quality",
+  "column_break_sukz",
+  "rate_zone",
+  "column_break_osxf",
+  "connection_type",
+  "connection_type_name",
+  "column_break_pwem",
+  "usage_factor",
+  "usage_factor_name",
+  "comments_section",
+  "remark",
+  "column_break_paqb",
+  "column_break_hapb",
+  "section_break_hlgz",
+  "column_break_wgue",
+  "column_break_ijzk",
+  "column_break_qcnw",
+  "column_break_vgev",
+  "column_break_fvlz",
+  "freeze_id",
+  "unfreeze_id",
+  "column_break_ozmd",
+  "back"
+ ],
+ "fields": [
+  {
+   "fetch_from": "ulb_code.ulb_name",
+   "fieldname": "ulb",
+   "fieldtype": "Data",
+   "label": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dedn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ozwk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "old_door_to_door_id",
+   "fieldtype": "Data",
+   "label": "Old Door to Door ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ixdz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Link",
+   "label": "Door to Door ID",
+   "options": "D2D Connection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "details_of_applicant_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Applicant"
+  },
+  {
+   "fieldname": "connection_address_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Address"
+  },
+  {
+   "fieldname": "house_number",
+   "fieldtype": "Data",
+   "label": "House Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "locality",
+   "fieldtype": "Data",
+   "label": "Locality",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_oafc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_xduz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_aghe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "correspondence_address_section",
+   "fieldtype": "Section Break",
+   "label": "Correspondence Address"
+  },
+  {
+   "fieldname": "corresp_house_number",
+   "fieldtype": "Data",
+   "label": "House Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ecgm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_tzdd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bkzc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "connection_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Detail"
+  },
+  {
+   "fieldname": "usage_factor_quality",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Usage Factor Quality",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_sukz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rate_zone",
+   "fieldtype": "Link",
+   "label": "Rate Zone",
+   "options": "Rate Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_osxf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pwem",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "comments_section",
+   "fieldtype": "Section Break",
+   "label": "Comments"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remark"
+  },
+  {
+   "fieldname": "column_break_paqb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hapb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_hlgz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.action_type==\"Unfreeze\"",
+   "fieldname": "freeze_id",
+   "fieldtype": "Button",
+   "label": "Freeze"
+  },
+  {
+   "fieldname": "column_break_ijzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "back",
+   "fieldtype": "Button",
+   "label": "Back"
+  },
+  {
+   "fieldname": "column_break_wgue",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qcnw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vgev",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fvlz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ozmd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "owner_name",
+   "fieldtype": "Data",
+   "label": "Owner Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mdew",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_acbh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Data",
+   "label": "Mobile",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_xtwf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "aadhaar_number",
+   "fieldtype": "Data",
+   "label": "Aadhaar Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "label": "Samagra ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "label": "Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_property_id",
+   "fieldtype": "Data",
+   "label": "Old Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fathers_name",
+   "fieldtype": "Data",
+   "label": "Father's Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ulb_code",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_obkk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ixyt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_type",
+   "fieldtype": "Data",
+   "label": "Current Action Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City",
+   "options": "City",
+   "read_only": 1
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "options": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "corresondence_ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "corresondence_city",
+   "fieldtype": "Data",
+   "label": "City",
+   "options": "City",
+   "read_only": 1
+  },
+  {
+   "fieldname": "corresondence_zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "corresondence_colony",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "options": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Connection Type",
+   "options": "D2D Property Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Usage Factor",
+   "options": "D2D Usage Factor",
+   "read_only": 1
+  },
+  {
+   "fieldname": "corresondence_locality",
+   "fieldtype": "Data",
+   "label": "Locality",
+   "read_only": 1
+  },
+  {
+   "fieldname": "corresondence_postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Property Type",
+   "options": "D2D Property Type",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.action_type==\"Freeze\"",
+   "fieldname": "unfreeze_id",
+   "fieldtype": "Button",
+   "label": "Unfreeze"
+  },
+  {
+   "fetch_from": "property_type.connection_type_text",
+   "fieldname": "property_type_name",
+   "fieldtype": "Data",
+   "label": "Property Type",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "connection_type.connection_type_text",
+   "fieldname": "connection_type_name",
+   "fieldtype": "Data",
+   "label": "Connection Type",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "usage_factor.usage_factor_test",
+   "fieldname": "usage_factor_name",
+   "fieldtype": "Data",
+   "label": "Usage Factor",
+   "options": "D2D Usage Factor",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-09 19:41:28.650891",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Freeze",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D CMO",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Clerk",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

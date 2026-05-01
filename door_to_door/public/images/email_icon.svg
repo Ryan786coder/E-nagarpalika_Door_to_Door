@@ -1,0 +1,34 @@
+<svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_d_20518_33311)">
+<g filter="url(#filter1_d_20518_33311)">
+<circle cx="14.3039" cy="10.7814" r="9.92105" fill="#FFB4B4"/>
+</g>
+<rect x="7" y="3" width="14.88" height="14.88" fill="url(#pattern0_20518_33311)"/>
+</g>
+<defs>
+<filter id="filter0_d_20518_33311" x="2.38281" y="0.860352" width="23.8438" height="23.8418" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="1"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_20518_33311"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_20518_33311" result="shape"/>
+</filter>
+<filter id="filter1_d_20518_33311" x="0.382812" y="0.860352" width="27.8438" height="27.8418" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_20518_33311"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_20518_33311" result="shape"/>
+</filter>
+<pattern id="pattern0_20518_33311" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_20518_33311" transform="scale(0.01)"/>
+</pattern>
+<image id="image0_20518_33311" width="100" height="100" xlink:href="data:image/png;base64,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"/>
+</defs>
+</svg>

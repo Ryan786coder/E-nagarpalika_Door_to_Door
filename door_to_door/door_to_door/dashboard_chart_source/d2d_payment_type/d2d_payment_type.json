@@ -1,0 +1,13 @@
+{
+ "creation": "2024-12-13 23:18:11.093925",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart Source",
+ "idx": 0,
+ "modified": "2024-12-13 23:18:11.093925",
+ "modified_by": "Administrator",
+ "module": "door_to_door",
+ "name": "D2D Payment Type",
+ "owner": "Administrator",
+ "source_name": "D2D Payment Type",
+ "timeseries": 0
+}

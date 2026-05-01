@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2024-08-29 13:10:31.328031",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-09-19 11:06:16.364674",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "d2d-demand-search",
+ "owner": "Administrator",
+ "page_name": "d2d-demand-search",
+ "roles": [
+  {
+   "role": "Administrator"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "D2D-Search"
+}
